@@ -1038,6 +1038,7 @@ exports[`Storyshots App With Content 1`] = `
                                       .hollowLoader {
   width: 3em;
   height: 3em;
+  position: relative;
   animation: hollowBoxLoaderAnim 1.25s infinite ease-in-out;
   outline: 1px solid transparent;
 }
@@ -1046,13 +1047,13 @@ exports[`Storyshots App With Content 1`] = `
   width: 3em;
   background-color: #ECECEC;
   outline: 1px solid transparent;
-  position: fixed;
+  position: absolute;
 }
 .hollowLoader .hollowLoader__smallBox {
   height: 3em;
   width: 3em;
   background-color: #22958b; //Change to colour of background
-  position: fixed;
+  position: absolute;
   z-index: 1;
   outline: 1px solid transparent;
   animation: hollowBoxLoaderSmallBoxAnim 1.25s alternate infinite ease-in-out;
@@ -5418,6 +5419,7 @@ exports[`Storyshots GridItem With Complex Content 1`] = `
         .hollowLoader {
   width: 3em;
   height: 3em;
+  position: relative;
   animation: hollowBoxLoaderAnim 1.25s infinite ease-in-out;
   outline: 1px solid transparent;
 }
@@ -5426,13 +5428,13 @@ exports[`Storyshots GridItem With Complex Content 1`] = `
   width: 3em;
   background-color: #ECECEC;
   outline: 1px solid transparent;
-  position: fixed;
+  position: absolute;
 }
 .hollowLoader .hollowLoader__smallBox {
   height: 3em;
   width: 3em;
   background-color: #22958b; //Change to colour of background
-  position: fixed;
+  position: absolute;
   z-index: 1;
   outline: 1px solid transparent;
   animation: hollowBoxLoaderSmallBoxAnim 1.25s alternate infinite ease-in-out;
@@ -5620,6 +5622,7 @@ exports[`Storyshots Loader With Content 1`] = `
     .hollowLoader {
   width: 3em;
   height: 3em;
+  position: relative;
   animation: hollowBoxLoaderAnim 1.25s infinite ease-in-out;
   outline: 1px solid transparent;
 }
@@ -5628,13 +5631,13 @@ exports[`Storyshots Loader With Content 1`] = `
   width: 3em;
   background-color: #ECECEC;
   outline: 1px solid transparent;
-  position: fixed;
+  position: absolute;
 }
 .hollowLoader .hollowLoader__smallBox {
   height: 3em;
   width: 3em;
   background-color: #22958b; //Change to colour of background
-  position: fixed;
+  position: absolute;
   z-index: 1;
   outline: 1px solid transparent;
   animation: hollowBoxLoaderSmallBoxAnim 1.25s alternate infinite ease-in-out;
@@ -6264,6 +6267,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                   .hollowLoader {
   width: 3em;
   height: 3em;
+  position: relative;
   animation: hollowBoxLoaderAnim 1.25s infinite ease-in-out;
   outline: 1px solid transparent;
 }
@@ -6272,13 +6276,13 @@ exports[`Storyshots LoaderSelection Element 1`] = `
   width: 3em;
   background-color: #ECECEC;
   outline: 1px solid transparent;
-  position: fixed;
+  position: absolute;
 }
 .hollowLoader .hollowLoader__smallBox {
   height: 3em;
   width: 3em;
   background-color: #22958b; //Change to colour of background
-  position: fixed;
+  position: absolute;
   z-index: 1;
   outline: 1px solid transparent;
   animation: hollowBoxLoaderSmallBoxAnim 1.25s alternate infinite ease-in-out;
@@ -9536,6 +9540,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                             .hollowLoader {
   width: 3em;
   height: 3em;
+  position: relative;
   animation: hollowBoxLoaderAnim 1.25s infinite ease-in-out;
   outline: 1px solid transparent;
 }
@@ -9544,13 +9549,13 @@ exports[`Storyshots Loaders With Content 1`] = `
   width: 3em;
   background-color: #ECECEC;
   outline: 1px solid transparent;
-  position: fixed;
+  position: absolute;
 }
 .hollowLoader .hollowLoader__smallBox {
   height: 3em;
   width: 3em;
   background-color: #22958b; //Change to colour of background
-  position: fixed;
+  position: absolute;
   z-index: 1;
   outline: 1px solid transparent;
   animation: hollowBoxLoaderSmallBoxAnim 1.25s alternate infinite ease-in-out;

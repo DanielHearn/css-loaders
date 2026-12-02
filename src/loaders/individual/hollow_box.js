@@ -12,6 +12,7 @@ const hollowBoxLoader = {
     css: `.hollowLoader {
   width: 3em;
   height: 3em;
+  position: relative;
   animation: hollowBoxLoaderAnim 1.25s infinite ease-in-out;
   outline: 1px solid transparent;
 }
@@ -20,13 +21,13 @@ const hollowBoxLoader = {
   width: 3em;
   background-color: #ECECEC;
   outline: 1px solid transparent;
-  position: fixed;
+  position: absolute;
 }
 .hollowLoader .hollowLoader__smallBox {
   height: 3em;
   width: 3em;
   background-color: #22958b; //Change to colour of background
-  position: fixed;
+  position: absolute;
   z-index: 1;
   outline: 1px solid transparent;
   animation: hollowBoxLoaderSmallBoxAnim 1.25s alternate infinite ease-in-out;
@@ -67,6 +68,7 @@ $hollowBoxLoaderTiming: 1.25s;
 .hollowLoader {
   width: $hollowBoxLoaderSize;
   height: $hollowBoxLoaderSize;
+  position: relative;
   animation: hollowBoxLoaderAnim $hollowBoxLoaderDark infinite ease-in-out;
   outline: 1px solid transparent;
   &__largeBox {
@@ -74,13 +76,13 @@ $hollowBoxLoaderTiming: 1.25s;
     width: $hollowBoxLoaderSize;
     background-color: $hollowBoxLoaderLight;
     outline: 1px solid transparent;
-    position: fixed;
+    position: absolute;
   }
   &__smallBox {
     height: $hollowBoxLoaderSize;
     width: $hollowBoxLoaderSize;
     background-color: $hollhollowBoxLoaderDarkowDark;
-    position: fixed;
+    position: absolute;
     z-index: 1;
     outline: 1px solid transparent;
     animation: hollowBoxLoaderSmallBoxAnim $hollowBoxLoaderDark alternate infinite ease-in-out;
