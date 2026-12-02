@@ -5,7 +5,7 @@ const loader = {
   link: 'https://codepen.io/danhearn/pen/eYbdOvp',
   color: '#dec154',
   code: {
-    html: `<div class="roundedBarContinuousLoader">
+    html: `<div class="roundedBarContinuousLoader" role='status' aria-label='Loading'>
   <div class="roundedBarContinuousLoader__bar"></div>
   <div class="roundedBarContinuousLoader__bar"></div>
   <div class="roundedBarContinuousLoader__bar"></div>
@@ -43,6 +43,15 @@ const loader = {
   100% {
     transform: translateX(13.5em);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarContinuousLoader,
+  .roundedBarContinuousLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarContinuousLoader__bar { width: 100% !important; left: 0 !important; transform: none !important; }
 }`,
     scss: `$roundedBarContinuousLoaderTiming: 1.75s;
 $roundedBarContinuousLoaderHeight: 1.5em;
@@ -82,6 +91,15 @@ $roundedBarContinuousLoaderColor: #fefefe;
   100% {
     transform: translateX($roundedBarContinuousLoaderMaxWidth * 1.35);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarContinuousLoader,
+  .roundedBarContinuousLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarContinuousLoader__bar { width: 100% !important; left: 0 !important; transform: none !important; }
 }`,
   },
 }

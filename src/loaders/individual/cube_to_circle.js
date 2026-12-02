@@ -5,7 +5,7 @@ const cubeToCircleLoader = {
   link: 'https://codepen.io/danhearn/pen/NpBgmK',
   color: '#d74b48',
   code: {
-    html: `<div class='cubeToCircleLoader'>
+    html: `<div class='cubeToCircleLoader' role='status' aria-label='Loading'>
   <div class='cubeToCircleLoader__cube'></div>
   <div class='cubeToCircleLoader__cube'></div>
   <div class='cubeToCircleLoader__cube'></div>
@@ -82,6 +82,14 @@ const cubeToCircleLoader = {
   100% {
     border-radius: 0px;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cubeToCircleLoader,
+  .cubeToCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
       scss: `$cubeToCircleLoaderAnimXPositions: -50px, 0, 0, 50px;
 $cubeToCircleLoaderAnimYPositions: 0, 50px, -50px, 0;
@@ -117,6 +125,14 @@ $cubeToCircleLoaderAnimCubeSize: 20px;
   40% {border-radius: $cubeToCircleLoaderAnimCubeSize;}
   60% {border-radius: $cubeToCircleLoaderAnimCubeSize;}
   100% {border-radius: 0px;}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cubeToCircleLoader,
+  .cubeToCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`
   }
 }

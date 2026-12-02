@@ -4,7 +4,7 @@ const liquidLoader = {
   key: 'liquid',
   color: '#5d79c7',
   code: {
-    html: `<div class='liquidGaugeLoader'>
+    html: `<div class='liquidGaugeLoader' role='status' aria-label='Loading'>
   <div class='liquidGaugeLoader__liquid'></div>
   <div class='liquidGaugeLoader__bubble'></div>
   <div class='liquidGaugeLoader__bubble'></div>
@@ -102,6 +102,14 @@ const liquidLoader = {
   100% {
     transform: translate3d(0, -3.2em, 0) scale(1);
     opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquidGaugeLoader,
+  .liquidGaugeLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
     scss: `$liquidGaugeLoaderSize: 5em;
@@ -207,6 +215,14 @@ $liquidGaugeLoaderTiming: 5s;
   100% {
     transform: translate3d(0, -3.2em, 0) scale(1);
     opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquidGaugeLoader,
+  .liquidGaugeLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
   },

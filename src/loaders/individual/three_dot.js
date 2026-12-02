@@ -5,7 +5,7 @@ const threeDotLoader = {
   link: 'https://codepen.io/danhearn/pen/VjPpZQ',
   color: '#34bd84',
   code: {
-    html: `<div class="threeDotLoader">
+    html: `<div class="threeDotLoader" role='status' aria-label='Loading'>
     <div class="threeDotLoader__dot"></div>
     <div class="threeDotLoader__dot"></div>
     <div class="threeDotLoader__dot"></div>
@@ -49,6 +49,15 @@ const threeDotLoader = {
   100% {
     transform: scale(0);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .threeDotLoader,
+  .threeDotLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .threeDotLoader__dot { transform: scale(1) !important; }
 }`,
       scss: `$threeDotLoaderSize: 1.4em;
 $threeDotLoaderAnimDelay: 0.25s;
@@ -77,6 +86,15 @@ $threeDotLoaderAnimDelay: 0.25s;
   50% { transform: scale(1); }
   90% { transform: scale(0); }
   100% { transform: scale(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .threeDotLoader,
+  .threeDotLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .threeDotLoader__dot { transform: scale(1) !important; }
 }`
   }
 }

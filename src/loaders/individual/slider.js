@@ -5,7 +5,7 @@ const sliderLoader = {
   link: 'https://codepen.io/danhearn/pen/XXZMbY',
   color: '#714eaf',
   code: {
-    html: `<div class='sliderLoader'>
+    html: `<div class='sliderLoader' role='status' aria-label='Loading'>
   <div class='sliderLoader__rect'></div>
   <div class='sliderLoader__rect'></div>
   <div class='sliderLoader__rect'></div>
@@ -54,6 +54,14 @@ const sliderLoader = {
   100% {
     transform: scaleY(1);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sliderLoader,
+  .sliderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
       scss: `$sliderLoaderTiming: 1.4s;
 $sliderLoaderRectTiming: 0.15s;
@@ -90,6 +98,14 @@ $sliderLoaderRectWidth: 8px;
   }
   100% {
     transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sliderLoader,
+  .sliderLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`
   }

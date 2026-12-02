@@ -5,7 +5,7 @@ const twoCirclesLoader = {
   link: 'https://codepen.io/danhearn/pen/wMbVeV',
   color: '#221d2a',
   code: {
-    html: `<div class="twoCircleLoader">
+    html: `<div class="twoCircleLoader" role='status' aria-label='Loading'>
   <div class="twoCircleLoader__circle"></div>
   <div class="twoCircleLoader__circle"></div>
 </div>
@@ -43,6 +43,15 @@ const twoCirclesLoader = {
   100% {
     transform: scale(0);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .twoCircleLoader,
+  .twoCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .twoCircleLoader__circle { transform: scale(1) !important; }
 }`,
   scss: `$twoCircleLoaderSize: 4em;
 $twoCircleLoaderTiming: 3s;
@@ -81,6 +90,15 @@ $twoCircleLoaderColour2: #de4e40;
   100% {
     transform: scale(0);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .twoCircleLoader,
+  .twoCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .twoCircleLoader__circle { transform: scale(1) !important; }
 }`
   }
 }

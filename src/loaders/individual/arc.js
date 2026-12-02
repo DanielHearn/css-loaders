@@ -5,7 +5,7 @@ const arcLoader = {
   link: 'https://codepen.io/danhearn/pen/vYQQoWw',
   color: '#714eaf',
   code: {
-    html: `<div class='arcLoader'>
+    html: `<div class='arcLoader' role='status' aria-label='Loading'>
   <div class='arcLoader__arc'></div>
 </div>`,
     css: `.arcLoader {
@@ -31,6 +31,14 @@ const arcLoader = {
 @keyframes arcLoaderAnim {
   100% {
     transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arcLoader,
+  .arcLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
     scss: `$arcLoaderSize: 60px;
@@ -58,6 +66,14 @@ const arcLoader = {
 @keyframes arcLoaderAnim {
   100% {
     transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arcLoader,
+  .arcLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
   },

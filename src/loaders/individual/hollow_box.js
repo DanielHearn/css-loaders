@@ -5,7 +5,7 @@ const hollowBoxLoader = {
   link: 'https://codepen.io/danhearn/pen/MvqgdM',
   color: '#22958b',
   code: {
-    html: `<div class="hollowLoader">
+    html: `<div class="hollowLoader" role='status' aria-label='Loading'>
   <div class="hollowLoader__largeBox"></div>
   <div class="hollowLoader__smallBox"></div>
 </div>`,
@@ -50,6 +50,14 @@ const hollowBoxLoader = {
     -webkit-transform: rotate(90deg);
     transform: rotate(90deg);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hollowLoader,
+  .hollowLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
       scss: `$hollowBoxLoaderSize: 3em;
 $hollowBoxLoaderLight: #ECECEC;
@@ -85,6 +93,14 @@ $hollowBoxLoaderTiming: 1.25s;
 @keyframes hollowBoxLoaderAnim {
   0% {transform: rotate(0deg);}
   100% {transform: rotate(90deg);}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hollowLoader,
+  .hollowLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`
   }
 }

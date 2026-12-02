@@ -5,7 +5,7 @@ const barWithBorderLoader = {
   link: 'https://codepen.io/danhearn/pen/ZExPaqM',
   color: '#4c4ea9',
   code: {
-    html: `<div class="barWithBorderLoader">
+    html: `<div class="barWithBorderLoader" role='status' aria-label='Loading'>
   <div class="barWithBorderLoader__bar"></div>
 </div>`,
 css: `.barWithBorderLoader {
@@ -42,6 +42,15 @@ css: `.barWithBorderLoader {
     transform: scaleX(1);
     opacity: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBorderLoader,
+  .barWithBorderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBorderLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
 }`,
       scss: `$barWithBorderLoaderTiming: 2.5s;
 $barWithBorderLoaderHeight: 1.5em;
@@ -82,6 +91,15 @@ $barWithBorderLoaderColor: #fefefe;
     transform: scaleX(1);
     opacity: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBorderLoader,
+  .barWithBorderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBorderLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
 }`
   }
 }

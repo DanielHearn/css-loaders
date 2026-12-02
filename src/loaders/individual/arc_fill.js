@@ -5,7 +5,7 @@ const loader = {
   link: 'https://codepen.io/danhearn/pen/qBLamNq',
   color: '#4eaeaf',
   code: {
-    html: `<div class='arcFillLoader'>
+    html: `<div class='arcFillLoader' role='status' aria-label='Loading'>
   <div class='arcFillLoader__arc'></div>
   <div class='arcFillLoader__background'></div>
   <div class='arcFillLoader__background arcFillLoader__background--2'></div>
@@ -54,6 +54,14 @@ const loader = {
   100% {
     transform: rotate(360deg);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arcFillLoader,
+  .arcFillLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
     scss: `$arcFillLoaderSize: 60px;
 
@@ -100,6 +108,14 @@ const loader = {
 @keyframes arcFillLoaderAnim {
   100% {
     transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arcFillLoader,
+  .arcFillLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
   },

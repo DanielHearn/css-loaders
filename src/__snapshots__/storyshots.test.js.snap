@@ -13,15 +13,406 @@ exports[`Storyshots App With Content 1`] = `
       CSS Loaders
     </span>
     <div
-      className="nav_subtitle"
+      className="nav_tools"
     >
-      By 
-      <a
-        className="link"
-        href="https://danielhearn.co.uk"
+      <button
+        aria-controls="loader-changelog"
+        aria-expanded={false}
+        className="nav_changelog_button"
+        onClick={[Function]}
+        type="button"
       >
-        Daniel Hearn
-      </a>
+        Changelog
+      </button>
+      <div
+        className="nav_subtitle"
+      >
+        By 
+        <a
+          className="link"
+          href="https://danielhearn.co.uk"
+        >
+          Daniel Hearn
+        </a>
+      </div>
+      <section
+        aria-labelledby="loader-changelog-title"
+        className="nav_changelog"
+        hidden={true}
+        id="loader-changelog"
+      >
+        <h2
+          id="loader-changelog-title"
+        >
+          Loader changelog
+        </h2>
+        <ol>
+          <li>
+            <a
+              href="#/liquid"
+              onClick={[Function]}
+            >
+              Liquid
+            </a>
+            <time
+              dateTime="2026-12-02"
+            >
+              2 Dec 2026
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/pixel_dissolve"
+              onClick={[Function]}
+            >
+              Pixel Dissolve
+            </a>
+            <time
+              dateTime="2026-12-02"
+            >
+              2 Dec 2026
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/bar_with_background"
+              onClick={[Function]}
+            >
+              Bar With Background
+            </a>
+            <time
+              dateTime="2023-12-31"
+            >
+              31 Dec 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/arc_fill"
+              onClick={[Function]}
+            >
+              Arc Fill
+            </a>
+            <time
+              dateTime="2023-09-03"
+            >
+              3 Sept 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/text"
+              onClick={[Function]}
+            >
+              Text
+            </a>
+            <time
+              dateTime="2023-09-03"
+            >
+              3 Sept 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/rounded_bar"
+              onClick={[Function]}
+            >
+              Rounded Bar
+            </a>
+            <time
+              dateTime="2023-09-02"
+            >
+              2 Sept 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/rounded_bar_continuous"
+              onClick={[Function]}
+            >
+              Rounded Bar Continuous
+            </a>
+            <time
+              dateTime="2023-09-02"
+            >
+              2 Sept 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/square_plus"
+              onClick={[Function]}
+            >
+              Square Plus
+            </a>
+            <time
+              dateTime="2023-08-25"
+            >
+              25 Aug 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/image"
+              onClick={[Function]}
+            >
+              Image
+            </a>
+            <time
+              dateTime="2023-08-19"
+            >
+              19 Aug 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/aligned_stair"
+              onClick={[Function]}
+            >
+              Aligned Stair
+            </a>
+            <time
+              dateTime="2023-08-06"
+            >
+              6 Aug 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/stair"
+              onClick={[Function]}
+            >
+              Stair
+            </a>
+            <time
+              dateTime="2023-08-06"
+            >
+              6 Aug 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/arc_circle"
+              onClick={[Function]}
+            >
+              Arc Circle
+            </a>
+            <time
+              dateTime="2023-08-05"
+            >
+              5 Aug 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/arc"
+              onClick={[Function]}
+            >
+              Arc
+            </a>
+            <time
+              dateTime="2023-07-30"
+            >
+              30 Jul 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/double_arc"
+              onClick={[Function]}
+            >
+              Double Arc
+            </a>
+            <time
+              dateTime="2023-07-30"
+            >
+              30 Jul 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/circle_rotate"
+              onClick={[Function]}
+            >
+              Circle Rotate
+            </a>
+            <time
+              dateTime="2023-01-11"
+            >
+              11 Jan 2023
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/cube_to_circle"
+              onClick={[Function]}
+            >
+              Cube to Circle
+            </a>
+            <time
+              dateTime="2022-08-24"
+            >
+              24 Aug 2022
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/three_dot"
+              onClick={[Function]}
+            >
+              Three Dot
+            </a>
+            <time
+              dateTime="2022-08-23"
+            >
+              23 Aug 2022
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/vertical"
+              onClick={[Function]}
+            >
+              Vertical
+            </a>
+            <time
+              dateTime="2022-08-23"
+            >
+              23 Aug 2022
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/bar_with_border"
+              onClick={[Function]}
+            >
+              Bar with Border
+            </a>
+            <time
+              dateTime="2022-08-22"
+            >
+              22 Aug 2022
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/dual_orbit"
+              onClick={[Function]}
+            >
+              Dual Orbit
+            </a>
+            <time
+              dateTime="2022-08-22"
+            >
+              22 Aug 2022
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/single_orbit"
+              onClick={[Function]}
+            >
+              Single Orbit
+            </a>
+            <time
+              dateTime="2022-08-22"
+            >
+              22 Aug 2022
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/bar"
+              onClick={[Function]}
+            >
+              Bar
+            </a>
+            <time
+              dateTime="2020-06-10"
+            >
+              10 Jun 2020
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/heartbeat"
+              onClick={[Function]}
+            >
+              Heartbeat
+            </a>
+            <time
+              dateTime="2020-06-10"
+            >
+              10 Jun 2020
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/hollow_box"
+              onClick={[Function]}
+            >
+              Hollow Box
+            </a>
+            <time
+              dateTime="2020-06-10"
+            >
+              10 Jun 2020
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/pulse"
+              onClick={[Function]}
+            >
+              Pulse
+            </a>
+            <time
+              dateTime="2020-06-10"
+            >
+              10 Jun 2020
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/slider"
+              onClick={[Function]}
+            >
+              Slider
+            </a>
+            <time
+              dateTime="2020-06-10"
+            >
+              10 Jun 2020
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/square"
+              onClick={[Function]}
+            >
+              Square
+            </a>
+            <time
+              dateTime="2020-06-10"
+            >
+              10 Jun 2020
+            </time>
+          </li>
+          <li>
+            <a
+              href="#/two_circles"
+              onClick={[Function]}
+            >
+              Two Circles
+            </a>
+            <time
+              dateTime="2020-06-10"
+            >
+              10 Jun 2020
+            </time>
+          </li>
+        </ol>
+      </section>
     </div>
   </nav>
   <div
@@ -138,7 +529,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/square"
+                                href="#/square"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -206,11 +597,19 @@ exports[`Storyshots App With Content 1`] = `
     opacity: 1;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .squareLoader,
+  .squareLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='squareLoader'>
+                                          "__html": "<div class='squareLoader' role='status' aria-label='Loading'>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
@@ -242,7 +641,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/square_plus"
+                                href="#/square_plus"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -359,11 +758,19 @@ exports[`Storyshots App With Content 1`] = `
     opacity: 0.25;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .squarePlusLoader,
+  .squarePlusLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='squarePlusLoader'>
+                                          "__html": "<div class='squarePlusLoader' role='status' aria-label='Loading'>
   <div class='squarePlus'></div>
   <div class='squarePlus'></div>
   <div class='squarePlus'></div>
@@ -395,7 +802,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/heartbeat"
+                                href="#/heartbeat"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -447,11 +854,20 @@ exports[`Storyshots App With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .heartbeatLoader,
+  .heartbeatLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .heartbeatLoader__pulse { transform: scale(1) !important; opacity: 1 !important; }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"heartbeatLoader\\">
+                                          "__html": "<div class=\\"heartbeatLoader\\" role='status' aria-label='Loading'>
   <div class=\\"heartbeatLoader__pulse\\"></div>
   <div class=\\"heartbeatLoader__pulse\\"></div>
 </div>",
@@ -481,7 +897,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/slider"
+                                href="#/slider"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -548,11 +964,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: scaleY(1);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .sliderLoader,
+  .sliderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='sliderLoader'>
+                                          "__html": "<div class='sliderLoader' role='status' aria-label='Loading'>
   <div class='sliderLoader__rect'></div>
   <div class='sliderLoader__rect'></div>
   <div class='sliderLoader__rect'></div>
@@ -586,7 +1010,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/hollow_box"
+                                href="#/hollow_box"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -653,11 +1077,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: rotate(90deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .hollowLoader,
+  .hollowLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"hollowLoader\\">
+                                          "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -687,7 +1119,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/pulse"
+                                href="#/pulse"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -729,11 +1161,19 @@ exports[`Storyshots App With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .pulseLoader,
+  .pulseLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='pulseLoader'></div>
+                                          "__html": "<div class='pulseLoader' role='status' aria-label='Loading'></div>
     ",
                                         }
                                       }
@@ -761,7 +1201,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/bar"
+                                href="#/bar"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -820,11 +1260,20 @@ exports[`Storyshots App With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barLoader,
+  .barLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"barLoader\\">
+                                          "__html": "<div class=\\"barLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barLoader__bar\\"></div>
 </div>",
                                         }
@@ -853,7 +1302,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/bar_with_border"
+                                href="#/bar_with_border"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -913,11 +1362,20 @@ exports[`Storyshots App With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBorderLoader,
+  .barWithBorderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBorderLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"barWithBorderLoader\\">
+                                          "__html": "<div class=\\"barWithBorderLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barWithBorderLoader__bar\\"></div>
 </div>",
                                         }
@@ -946,7 +1404,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/bar_with_background"
+                                href="#/bar_with_background"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1008,11 +1466,20 @@ exports[`Storyshots App With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBackgroundLoader,
+  .barWithBackgroundLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBackgroundLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"barWithBackgroundLoader\\">
+                                          "__html": "<div class=\\"barWithBackgroundLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barWithBackgroundLoader__bar\\"></div>
   <div class=\\"barWithBackgroundLoader__barbackground\\"></div>
 </div>",
@@ -1042,7 +1509,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/rounded_bar"
+                                href="#/rounded_bar"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1100,11 +1567,20 @@ exports[`Storyshots App With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarLoader,
+  .roundedBarLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"roundedBarLoader\\">
+                                          "__html": "<div class=\\"roundedBarLoader\\" role='status' aria-label='Loading'>
   <div class=\\"roundedBarLoader__bar\\"></div>
 </div>",
                                         }
@@ -1133,7 +1609,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/rounded_bar_continuous"
+                                href="#/rounded_bar_continuous"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1192,11 +1668,20 @@ exports[`Storyshots App With Content 1`] = `
     transform: translateX(13.5em);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarContinuousLoader,
+  .roundedBarContinuousLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarContinuousLoader__bar { width: 100% !important; left: 0 !important; transform: none !important; }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"roundedBarContinuousLoader\\">
+                                          "__html": "<div class=\\"roundedBarContinuousLoader\\" role='status' aria-label='Loading'>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
@@ -1227,7 +1712,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/two_circles"
+                                href="#/two_circles"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1286,11 +1771,20 @@ exports[`Storyshots App With Content 1`] = `
     transform: scale(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .twoCircleLoader,
+  .twoCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .twoCircleLoader__circle { transform: scale(1) !important; }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"twoCircleLoader\\">
+                                          "__html": "<div class=\\"twoCircleLoader\\" role='status' aria-label='Loading'>
   <div class=\\"twoCircleLoader__circle\\"></div>
   <div class=\\"twoCircleLoader__circle\\"></div>
 </div>
@@ -1321,7 +1815,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/single_orbit"
+                                href="#/single_orbit"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1376,11 +1870,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: rotate(360deg) translate(-3em) rotate(-360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .singleOrbitLoader,
+  .singleOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"singleOrbitLoader\\">
+                                          "__html": "<div class=\\"singleOrbitLoader\\" role='status' aria-label='Loading'>
   <div class=\\"singleOrbitLoader__circle\\"></div>
   <div class=\\"singleOrbitLoader__orbit\\"></div>
 </div>",
@@ -1410,7 +1912,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/dual_orbit"
+                                href="#/dual_orbit"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1471,11 +1973,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: rotate(360deg) translate(-3em) rotate(-360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .dualOrbitLoader,
+  .dualOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"dualOrbitLoader\\">
+                                          "__html": "<div class=\\"dualOrbitLoader\\" role='status' aria-label='Loading'>
   <div class=\\"dualOrbitLoader__circle\\"></div>
   <div class=\\"dualOrbitLoader__orbit\\"></div>
   <div class=\\"dualOrbitLoader__orbit2\\">
@@ -1508,7 +2018,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/vertical"
+                                href="#/vertical"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1554,11 +2064,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: translate(0, -2.5em);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .verticalLoader,
+  .verticalLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"verticalLoader\\"></div>",
+                                          "__html": "<div class=\\"verticalLoader\\" role='status' aria-label='Loading'></div>",
                                         }
                                       }
                                     />
@@ -1585,7 +2103,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/three_dot"
+                                href="#/three_dot"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1650,11 +2168,20 @@ exports[`Storyshots App With Content 1`] = `
     transform: scale(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .threeDotLoader,
+  .threeDotLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .threeDotLoader__dot { transform: scale(1) !important; }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"threeDotLoader\\">
+                                          "__html": "<div class=\\"threeDotLoader\\" role='status' aria-label='Loading'>
     <div class=\\"threeDotLoader__dot\\"></div>
     <div class=\\"threeDotLoader__dot\\"></div>
     <div class=\\"threeDotLoader__dot\\"></div>
@@ -1685,7 +2212,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/cube_to_circle"
+                                href="#/cube_to_circle"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1782,11 +2309,19 @@ exports[`Storyshots App With Content 1`] = `
     border-radius: 0px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .cubeToCircleLoader,
+  .cubeToCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='cubeToCircleLoader'>
+                                          "__html": "<div class='cubeToCircleLoader' role='status' aria-label='Loading'>
   <div class='cubeToCircleLoader__cube'></div>
   <div class='cubeToCircleLoader__cube'></div>
   <div class='cubeToCircleLoader__cube'></div>
@@ -1818,7 +2353,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/circle_rotate"
+                                href="#/circle_rotate"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1869,11 +2404,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: rotate(90deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .circleRotateLoader,
+  .circleRotateLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='circleRotateLoader'>
+                                          "__html": "<div class='circleRotateLoader' role='status' aria-label='Loading'>
   <div class='circleRotateLoader__cube'></div>
   <div class='circleRotateLoader__cube'></div>
   <div class='circleRotateLoader__cube'></div>
@@ -1905,7 +2448,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/arc"
+                                href="#/arc"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -1955,11 +2498,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcLoader,
+  .arcLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='arcLoader'>
+                                          "__html": "<div class='arcLoader' role='status' aria-label='Loading'>
   <div class='arcLoader__arc'></div>
 </div>",
                                         }
@@ -1988,7 +2539,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/arc_fill"
+                                href="#/arc_fill"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -2058,11 +2609,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcFillLoader,
+  .arcFillLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='arcFillLoader'>
+                                          "__html": "<div class='arcFillLoader' role='status' aria-label='Loading'>
   <div class='arcFillLoader__arc'></div>
   <div class='arcFillLoader__background'></div>
   <div class='arcFillLoader__background arcFillLoader__background--2'></div>
@@ -2093,7 +2652,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/arc_circle"
+                                href="#/arc_circle"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -2152,11 +2711,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcCircleLoader,
+  .arcCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='arcCircleLoader'>
+                                          "__html": "<div class='arcCircleLoader' role='status' aria-label='Loading'>
   <div class='arcCircleLoader__arc'></div>
   <div class='arcCircleLoader__circle'></div>
 </div>",
@@ -2186,7 +2753,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/double_arc"
+                                href="#/double_arc"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -2252,11 +2819,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: rotate(180deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .doubleArcLoader,
+  .doubleArcLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='doubleArcLoader'>
+                                          "__html": "<div class='doubleArcLoader' role='status' aria-label='Loading'>
   <div class='doubleArcLoader__arc'></div>
   <div class='doubleArcLoader__arc doubleArcLoader__arc--large'></div>
 </div>",
@@ -2286,7 +2861,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/stair"
+                                href="#/stair"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -2355,11 +2930,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .stairLoader,
+  .stairLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='stairLoader'>
+                                          "__html": "<div class='stairLoader' role='status' aria-label='Loading'>
   <div class='stairLoader__line'></div>
   <div class='stairLoader__line'></div>
   <div class='stairLoader__line'></div>
@@ -2390,7 +2973,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/aligned_stair"
+                                href="#/aligned_stair"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -2462,11 +3045,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .alignedStairLoader,
+  .alignedStairLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='alignedStairLoader'>
+                                          "__html": "<div class='alignedStairLoader' role='status' aria-label='Loading'>
   <div class='alignedStairLoader__line'></div>
   <div class='alignedStairLoader__line'></div>
   <div class='alignedStairLoader__line'></div>
@@ -2498,7 +3089,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/image"
+                                href="#/image"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -2568,11 +3159,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: 0.9;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .imageLoader,
+  .imageLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"imageLoader\\">
+                                          "__html": "<div class=\\"imageLoader\\" role='status' aria-label='Loading'>
   <div class=\\"imageLoader__landscape\\"></div>
   <div class=\\"imageLoader__sun\\"></div>
 </div>",
@@ -2602,7 +3201,7 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
-                                href="/text"
+                                href="#/text"
                                 onClick={[Function]}
                                 style={
                                   Object {
@@ -2661,11 +3260,19 @@ exports[`Storyshots App With Content 1`] = `
     transform: 0.8;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .textLoader,
+  .textLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                                     </style>
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"textLoader\\">
+                                          "__html": "<div class=\\"textLoader\\" role='status' aria-label='Loading'>
   <div class=\\"textLoader__title\\"></div>
   <div class=\\"textLoader__text\\"></div>
   <div class=\\"textLoader__text\\"></div>
@@ -2688,6 +3295,294 @@ exports[`Storyshots App With Content 1`] = `
                                     }
                                   >
                                     Text
+                                  </p>
+                                </div>
+                              </a>
+                            </div>
+                            <div
+                              className="grid_item "
+                              onClick={[Function]}
+                            >
+                              <a
+                                href="#/liquid"
+                                onClick={[Function]}
+                                style={
+                                  Object {
+                                    "margin": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="loader_container"
+                                  style={
+                                    Object {
+                                      "alignItems": "center",
+                                      "background": "#5d79c7",
+                                      "display": "flex",
+                                      "flex": "1",
+                                      "height": "10em",
+                                      "justifyContent": "center",
+                                    }
+                                  }
+                                >
+                                  <div
+                                    className="loader"
+                                  >
+                                    <style>
+                                      .liquidGaugeLoader {
+  width: 5em;
+  height: 5em;
+  position: relative;
+  overflow: hidden;
+  border: 0.18em solid white;
+  border-radius: 50%;
+}
+.liquidGaugeLoader__liquid {
+  width: 140%;
+  height: 38%;
+  position: absolute;
+  left: -20%;
+  bottom: -1%;
+  background: white;
+  will-change: height;
+  animation: liquidGaugeLoaderLevel 6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.liquidGaugeLoader__liquid::before {
+  content: '';
+  width: 100%;
+  height: 2em;
+  position: absolute;
+  left: 0;
+  top: -1.15em;
+  border-radius: 50%;
+  background: white;
+  will-change: transform;
+  animation: liquidGaugeLoaderWave 3.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.liquidGaugeLoader__bubble {
+  width: 0.42em;
+  height: 0.42em;
+  position: absolute;
+  bottom: 0.35em;
+  left: 1.05em;
+  border: 0.08em solid white;
+  border-radius: 50%;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: liquidGaugeLoaderBubble 3.6s cubic-bezier(0.33, 0.1, 0.67, 0.9) infinite;
+}
+.liquidGaugeLoader__bubble:nth-child(3) {
+  left: 2.35em;
+  animation-delay: 1.2s;
+  animation-duration: 4s;
+}
+.liquidGaugeLoader__bubble:nth-child(4) {
+  left: 3.65em;
+  animation-delay: 2.4s;
+  animation-duration: 3.4s;
+}
+@keyframes liquidGaugeLoaderLevel {
+  0%,
+  100% {
+    height: 25%;
+  }
+  25% {
+    height: 46%;
+  }
+  50% {
+    height: 58%;
+  }
+  75% {
+    height: 46%;
+  }
+}
+@keyframes liquidGaugeLoaderWave {
+  0% {
+    transform: translate3d(-8%, 0, 0) scaleY(0.65);
+  }
+  50% {
+    transform: translate3d(8%, 0, 0) scaleY(1);
+  }
+  100% {
+    transform: translate3d(-8%, 0, 0) scaleY(0.65);
+  }
+}
+@keyframes liquidGaugeLoaderBubble {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.65;
+  }
+  70% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(0, -3.2em, 0) scale(1);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquidGaugeLoader,
+  .liquidGaugeLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                                    </style>
+                                    <div
+                                      dangerouslySetInnerHTML={
+                                        Object {
+                                          "__html": "<div class='liquidGaugeLoader' role='status' aria-label='Loading'>
+  <div class='liquidGaugeLoader__liquid'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+</div>",
+                                        }
+                                      }
+                                    />
+                                  </div>
+                                </div>
+                                <div
+                                  className="grid_item_title"
+                                >
+                                  <p
+                                    className="text bold"
+                                    style={
+                                      Object {
+                                        "margin": 0,
+                                      }
+                                    }
+                                  >
+                                    Liquid
+                                  </p>
+                                </div>
+                              </a>
+                            </div>
+                            <div
+                              className="grid_item "
+                              onClick={[Function]}
+                            >
+                              <a
+                                href="#/pixel_dissolve"
+                                onClick={[Function]}
+                                style={
+                                  Object {
+                                    "margin": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="loader_container"
+                                  style={
+                                    Object {
+                                      "alignItems": "center",
+                                      "background": "#b94f87",
+                                      "display": "flex",
+                                      "flex": "1",
+                                      "height": "10em",
+                                      "justifyContent": "center",
+                                    }
+                                  }
+                                >
+                                  <div
+                                    className="loader"
+                                  >
+                                    <style>
+                                      .pixelDissolveLoader {
+  width: 4.5em;
+  height: 4.5em;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 0.12em;
+}
+.pixelDissolveLoader span {
+  background: white;
+  border-radius: 0.08em;
+  will-change: transform, opacity;
+  animation: pixelDissolveRipple 2.88s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+.pixelDissolveLoader span:nth-child(8),
+.pixelDissolveLoader span:nth-child(12),
+.pixelDissolveLoader span:nth-child(14),
+.pixelDissolveLoader span:nth-child(18) {
+  animation-delay: 0.144s;
+}
+.pixelDissolveLoader span:nth-child(7),
+.pixelDissolveLoader span:nth-child(9),
+.pixelDissolveLoader span:nth-child(17),
+.pixelDissolveLoader span:nth-child(19) {
+  animation-delay: 0.216s;
+}
+.pixelDissolveLoader span:nth-child(3),
+.pixelDissolveLoader span:nth-child(11),
+.pixelDissolveLoader span:nth-child(15),
+.pixelDissolveLoader span:nth-child(23) {
+  animation-delay: 0.288s;
+}
+.pixelDissolveLoader span:nth-child(2),
+.pixelDissolveLoader span:nth-child(4),
+.pixelDissolveLoader span:nth-child(6),
+.pixelDissolveLoader span:nth-child(10),
+.pixelDissolveLoader span:nth-child(16),
+.pixelDissolveLoader span:nth-child(20),
+.pixelDissolveLoader span:nth-child(22),
+.pixelDissolveLoader span:nth-child(24) {
+  animation-delay: 0.36s;
+}
+.pixelDissolveLoader span:nth-child(1),
+.pixelDissolveLoader span:nth-child(5),
+.pixelDissolveLoader span:nth-child(21),
+.pixelDissolveLoader span:nth-child(25) {
+  animation-delay: 0.432s;
+}
+@keyframes pixelDissolveRipple {
+  0%, 15%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  40%, 65% {
+    transform: scale(0.2);
+    opacity: 0.12;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pixelDissolveLoader span {
+    animation: none;
+  }
+}
+                                    </style>
+                                    <div
+                                      dangerouslySetInnerHTML={
+                                        Object {
+                                          "__html": "<div class='pixelDissolveLoader' role='status' aria-label='Loading'>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+</div>",
+                                        }
+                                      }
+                                    />
+                                  </div>
+                                </div>
+                                <div
+                                  className="grid_item_title"
+                                >
+                                  <p
+                                    className="text bold"
+                                    style={
+                                      Object {
+                                        "margin": 0,
+                                      }
+                                    }
+                                  >
+                                    Pixel Dissolve
                                   </p>
                                 </div>
                               </a>
@@ -4153,6 +5048,212 @@ exports[`Storyshots CodeBlock With Content 1`] = `
         >
           }
         </span>
+        
+
+
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#07a",
+            }
+          }
+        >
+          <span
+            className="token rule"
+            style={Object {}}
+          >
+            @media
+          </span>
+           
+          <span
+            className="token"
+            style={
+              Object {
+                "color": "#999",
+              }
+            }
+          >
+            (
+          </span>
+          <span
+            className="token"
+            style={
+              Object {
+                "color": "#905",
+              }
+            }
+          >
+            prefers-reduced-motion
+          </span>
+          <span
+            className="token"
+            style={
+              Object {
+                "color": "#999",
+              }
+            }
+          >
+            :
+          </span>
+           reduce
+          <span
+            className="token"
+            style={
+              Object {
+                "color": "#999",
+              }
+            }
+          >
+            )
+          </span>
+        </span>
+         
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#999",
+            }
+          }
+        >
+          {
+        </span>
+        
+  
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#690",
+            }
+          }
+        >
+          .squareLoader,
+  .squareLoader * 
+        </span>
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#999",
+            }
+          }
+        >
+          {
+        </span>
+        
+    
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#905",
+            }
+          }
+        >
+          animation
+        </span>
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#999",
+            }
+          }
+        >
+          :
+        </span>
+         none 
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#e90",
+              "fontWeight": "bold",
+            }
+          }
+        >
+          !important
+        </span>
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#999",
+            }
+          }
+        >
+          ;
+        </span>
+        
+    
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#905",
+            }
+          }
+        >
+          transition
+        </span>
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#999",
+            }
+          }
+        >
+          :
+        </span>
+         none 
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#e90",
+              "fontWeight": "bold",
+            }
+          }
+        >
+          !important
+        </span>
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#999",
+            }
+          }
+        >
+          ;
+        </span>
+        
+  
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#999",
+            }
+          }
+        >
+          }
+        </span>
+        
+
+        <span
+          className="token"
+          style={
+            Object {
+              "color": "#999",
+            }
+          }
+        >
+          }
+        </span>
       </code>
     </pre>
   </div>
@@ -4356,11 +5457,19 @@ exports[`Storyshots GridItem With Complex Content 1`] = `
     transform: rotate(90deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .hollowLoader,
+  .hollowLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
       </style>
       <div
         dangerouslySetInnerHTML={
           Object {
-            "__html": "<div class=\\"hollowLoader\\">
+            "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -4550,11 +5659,19 @@ exports[`Storyshots Loader With Content 1`] = `
     transform: rotate(90deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .hollowLoader,
+  .hollowLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
   </style>
   <div
     dangerouslySetInnerHTML={
       Object {
-        "__html": "<div class=\\"hollowLoader\\">
+        "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -4706,11 +5823,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     opacity: 1;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .squareLoader,
+  .squareLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='squareLoader'>
+                      "__html": "<div class='squareLoader' role='status' aria-label='Loading'>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
@@ -4859,11 +5984,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     opacity: 0.25;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .squarePlusLoader,
+  .squarePlusLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='squarePlusLoader'>
+                      "__html": "<div class='squarePlusLoader' role='status' aria-label='Loading'>
   <div class='squarePlus'></div>
   <div class='squarePlus'></div>
   <div class='squarePlus'></div>
@@ -4947,11 +6080,20 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .heartbeatLoader,
+  .heartbeatLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .heartbeatLoader__pulse { transform: scale(1) !important; opacity: 1 !important; }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"heartbeatLoader\\">
+                      "__html": "<div class=\\"heartbeatLoader\\" role='status' aria-label='Loading'>
   <div class=\\"heartbeatLoader__pulse\\"></div>
   <div class=\\"heartbeatLoader__pulse\\"></div>
 </div>",
@@ -5048,11 +6190,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: scaleY(1);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .sliderLoader,
+  .sliderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='sliderLoader'>
+                      "__html": "<div class='sliderLoader' role='status' aria-label='Loading'>
   <div class='sliderLoader__rect'></div>
   <div class='sliderLoader__rect'></div>
   <div class='sliderLoader__rect'></div>
@@ -5153,11 +6303,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: rotate(90deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .hollowLoader,
+  .hollowLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"hollowLoader\\">
+                      "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -5229,11 +6387,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .pulseLoader,
+  .pulseLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='pulseLoader'></div>
+                      "__html": "<div class='pulseLoader' role='status' aria-label='Loading'></div>
     ",
                     }
                   }
@@ -5320,11 +6486,20 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barLoader,
+  .barLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"barLoader\\">
+                      "__html": "<div class=\\"barLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barLoader__bar\\"></div>
 </div>",
                     }
@@ -5413,11 +6588,20 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBorderLoader,
+  .barWithBorderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBorderLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"barWithBorderLoader\\">
+                      "__html": "<div class=\\"barWithBorderLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barWithBorderLoader__bar\\"></div>
 </div>",
                     }
@@ -5508,11 +6692,20 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBackgroundLoader,
+  .barWithBackgroundLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBackgroundLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"barWithBackgroundLoader\\">
+                      "__html": "<div class=\\"barWithBackgroundLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barWithBackgroundLoader__bar\\"></div>
   <div class=\\"barWithBackgroundLoader__barbackground\\"></div>
 </div>",
@@ -5600,11 +6793,20 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarLoader,
+  .roundedBarLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"roundedBarLoader\\">
+                      "__html": "<div class=\\"roundedBarLoader\\" role='status' aria-label='Loading'>
   <div class=\\"roundedBarLoader__bar\\"></div>
 </div>",
                     }
@@ -5692,11 +6894,20 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: translateX(13.5em);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarContinuousLoader,
+  .roundedBarContinuousLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarContinuousLoader__bar { width: 100% !important; left: 0 !important; transform: none !important; }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"roundedBarContinuousLoader\\">
+                      "__html": "<div class=\\"roundedBarContinuousLoader\\" role='status' aria-label='Loading'>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
@@ -5786,11 +6997,20 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: scale(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .twoCircleLoader,
+  .twoCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .twoCircleLoader__circle { transform: scale(1) !important; }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"twoCircleLoader\\">
+                      "__html": "<div class=\\"twoCircleLoader\\" role='status' aria-label='Loading'>
   <div class=\\"twoCircleLoader__circle\\"></div>
   <div class=\\"twoCircleLoader__circle\\"></div>
 </div>
@@ -5876,11 +7096,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: rotate(360deg) translate(-3em) rotate(-360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .singleOrbitLoader,
+  .singleOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"singleOrbitLoader\\">
+                      "__html": "<div class=\\"singleOrbitLoader\\" role='status' aria-label='Loading'>
   <div class=\\"singleOrbitLoader__circle\\"></div>
   <div class=\\"singleOrbitLoader__orbit\\"></div>
 </div>",
@@ -5971,11 +7199,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: rotate(360deg) translate(-3em) rotate(-360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .dualOrbitLoader,
+  .dualOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"dualOrbitLoader\\">
+                      "__html": "<div class=\\"dualOrbitLoader\\" role='status' aria-label='Loading'>
   <div class=\\"dualOrbitLoader__circle\\"></div>
   <div class=\\"dualOrbitLoader__orbit\\"></div>
   <div class=\\"dualOrbitLoader__orbit2\\">
@@ -6054,11 +7290,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: translate(0, -2.5em);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .verticalLoader,
+  .verticalLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"verticalLoader\\"></div>",
+                      "__html": "<div class=\\"verticalLoader\\" role='status' aria-label='Loading'></div>",
                     }
                   }
                 />
@@ -6150,11 +7394,20 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: scale(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .threeDotLoader,
+  .threeDotLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .threeDotLoader__dot { transform: scale(1) !important; }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"threeDotLoader\\">
+                      "__html": "<div class=\\"threeDotLoader\\" role='status' aria-label='Loading'>
     <div class=\\"threeDotLoader__dot\\"></div>
     <div class=\\"threeDotLoader__dot\\"></div>
     <div class=\\"threeDotLoader__dot\\"></div>
@@ -6282,11 +7535,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     border-radius: 0px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .cubeToCircleLoader,
+  .cubeToCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='cubeToCircleLoader'>
+                      "__html": "<div class='cubeToCircleLoader' role='status' aria-label='Loading'>
   <div class='cubeToCircleLoader__cube'></div>
   <div class='cubeToCircleLoader__cube'></div>
   <div class='cubeToCircleLoader__cube'></div>
@@ -6369,11 +7630,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: rotate(90deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .circleRotateLoader,
+  .circleRotateLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='circleRotateLoader'>
+                      "__html": "<div class='circleRotateLoader' role='status' aria-label='Loading'>
   <div class='circleRotateLoader__cube'></div>
   <div class='circleRotateLoader__cube'></div>
   <div class='circleRotateLoader__cube'></div>
@@ -6455,11 +7724,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcLoader,
+  .arcLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='arcLoader'>
+                      "__html": "<div class='arcLoader' role='status' aria-label='Loading'>
   <div class='arcLoader__arc'></div>
 </div>",
                     }
@@ -6558,11 +7835,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcFillLoader,
+  .arcFillLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='arcFillLoader'>
+                      "__html": "<div class='arcFillLoader' role='status' aria-label='Loading'>
   <div class='arcFillLoader__arc'></div>
   <div class='arcFillLoader__background'></div>
   <div class='arcFillLoader__background arcFillLoader__background--2'></div>
@@ -6652,11 +7937,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcCircleLoader,
+  .arcCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='arcCircleLoader'>
+                      "__html": "<div class='arcCircleLoader' role='status' aria-label='Loading'>
   <div class='arcCircleLoader__arc'></div>
   <div class='arcCircleLoader__circle'></div>
 </div>",
@@ -6752,11 +8045,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: rotate(180deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .doubleArcLoader,
+  .doubleArcLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='doubleArcLoader'>
+                      "__html": "<div class='doubleArcLoader' role='status' aria-label='Loading'>
   <div class='doubleArcLoader__arc'></div>
   <div class='doubleArcLoader__arc doubleArcLoader__arc--large'></div>
 </div>",
@@ -6855,11 +8156,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .stairLoader,
+  .stairLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='stairLoader'>
+                      "__html": "<div class='stairLoader' role='status' aria-label='Loading'>
   <div class='stairLoader__line'></div>
   <div class='stairLoader__line'></div>
   <div class='stairLoader__line'></div>
@@ -6962,11 +8271,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .alignedStairLoader,
+  .alignedStairLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='alignedStairLoader'>
+                      "__html": "<div class='alignedStairLoader' role='status' aria-label='Loading'>
   <div class='alignedStairLoader__line'></div>
   <div class='alignedStairLoader__line'></div>
   <div class='alignedStairLoader__line'></div>
@@ -7068,11 +8385,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: 0.9;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .imageLoader,
+  .imageLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"imageLoader\\">
+                      "__html": "<div class=\\"imageLoader\\" role='status' aria-label='Loading'>
   <div class=\\"imageLoader__landscape\\"></div>
   <div class=\\"imageLoader__sun\\"></div>
 </div>",
@@ -7161,11 +8486,19 @@ exports[`Storyshots LoaderSelection Element 1`] = `
     transform: 0.8;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .textLoader,
+  .textLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                 </style>
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"textLoader\\">
+                      "__html": "<div class=\\"textLoader\\" role='status' aria-label='Loading'>
   <div class=\\"textLoader__title\\"></div>
   <div class=\\"textLoader__text\\"></div>
   <div class=\\"textLoader__text\\"></div>
@@ -7188,6 +8521,294 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 }
               >
                 Text
+              </p>
+            </div>
+          </a>
+        </div>
+        <div
+          className="grid_item "
+          onClick={[Function]}
+        >
+          <a
+            href="/liquid"
+            onClick={[Function]}
+            style={
+              Object {
+                "margin": 0,
+              }
+            }
+          >
+            <div
+              className="loader_container"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "background": "#5d79c7",
+                  "display": "flex",
+                  "flex": "1",
+                  "height": "10em",
+                  "justifyContent": "center",
+                }
+              }
+            >
+              <div
+                className="loader"
+              >
+                <style>
+                  .liquidGaugeLoader {
+  width: 5em;
+  height: 5em;
+  position: relative;
+  overflow: hidden;
+  border: 0.18em solid white;
+  border-radius: 50%;
+}
+.liquidGaugeLoader__liquid {
+  width: 140%;
+  height: 38%;
+  position: absolute;
+  left: -20%;
+  bottom: -1%;
+  background: white;
+  will-change: height;
+  animation: liquidGaugeLoaderLevel 6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.liquidGaugeLoader__liquid::before {
+  content: '';
+  width: 100%;
+  height: 2em;
+  position: absolute;
+  left: 0;
+  top: -1.15em;
+  border-radius: 50%;
+  background: white;
+  will-change: transform;
+  animation: liquidGaugeLoaderWave 3.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.liquidGaugeLoader__bubble {
+  width: 0.42em;
+  height: 0.42em;
+  position: absolute;
+  bottom: 0.35em;
+  left: 1.05em;
+  border: 0.08em solid white;
+  border-radius: 50%;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: liquidGaugeLoaderBubble 3.6s cubic-bezier(0.33, 0.1, 0.67, 0.9) infinite;
+}
+.liquidGaugeLoader__bubble:nth-child(3) {
+  left: 2.35em;
+  animation-delay: 1.2s;
+  animation-duration: 4s;
+}
+.liquidGaugeLoader__bubble:nth-child(4) {
+  left: 3.65em;
+  animation-delay: 2.4s;
+  animation-duration: 3.4s;
+}
+@keyframes liquidGaugeLoaderLevel {
+  0%,
+  100% {
+    height: 25%;
+  }
+  25% {
+    height: 46%;
+  }
+  50% {
+    height: 58%;
+  }
+  75% {
+    height: 46%;
+  }
+}
+@keyframes liquidGaugeLoaderWave {
+  0% {
+    transform: translate3d(-8%, 0, 0) scaleY(0.65);
+  }
+  50% {
+    transform: translate3d(8%, 0, 0) scaleY(1);
+  }
+  100% {
+    transform: translate3d(-8%, 0, 0) scaleY(0.65);
+  }
+}
+@keyframes liquidGaugeLoaderBubble {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.65;
+  }
+  70% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(0, -3.2em, 0) scale(1);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquidGaugeLoader,
+  .liquidGaugeLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                </style>
+                <div
+                  dangerouslySetInnerHTML={
+                    Object {
+                      "__html": "<div class='liquidGaugeLoader' role='status' aria-label='Loading'>
+  <div class='liquidGaugeLoader__liquid'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+</div>",
+                    }
+                  }
+                />
+              </div>
+            </div>
+            <div
+              className="grid_item_title"
+            >
+              <p
+                className="text bold"
+                style={
+                  Object {
+                    "margin": 0,
+                  }
+                }
+              >
+                Liquid
+              </p>
+            </div>
+          </a>
+        </div>
+        <div
+          className="grid_item "
+          onClick={[Function]}
+        >
+          <a
+            href="/pixel_dissolve"
+            onClick={[Function]}
+            style={
+              Object {
+                "margin": 0,
+              }
+            }
+          >
+            <div
+              className="loader_container"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "background": "#b94f87",
+                  "display": "flex",
+                  "flex": "1",
+                  "height": "10em",
+                  "justifyContent": "center",
+                }
+              }
+            >
+              <div
+                className="loader"
+              >
+                <style>
+                  .pixelDissolveLoader {
+  width: 4.5em;
+  height: 4.5em;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 0.12em;
+}
+.pixelDissolveLoader span {
+  background: white;
+  border-radius: 0.08em;
+  will-change: transform, opacity;
+  animation: pixelDissolveRipple 2.88s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+.pixelDissolveLoader span:nth-child(8),
+.pixelDissolveLoader span:nth-child(12),
+.pixelDissolveLoader span:nth-child(14),
+.pixelDissolveLoader span:nth-child(18) {
+  animation-delay: 0.144s;
+}
+.pixelDissolveLoader span:nth-child(7),
+.pixelDissolveLoader span:nth-child(9),
+.pixelDissolveLoader span:nth-child(17),
+.pixelDissolveLoader span:nth-child(19) {
+  animation-delay: 0.216s;
+}
+.pixelDissolveLoader span:nth-child(3),
+.pixelDissolveLoader span:nth-child(11),
+.pixelDissolveLoader span:nth-child(15),
+.pixelDissolveLoader span:nth-child(23) {
+  animation-delay: 0.288s;
+}
+.pixelDissolveLoader span:nth-child(2),
+.pixelDissolveLoader span:nth-child(4),
+.pixelDissolveLoader span:nth-child(6),
+.pixelDissolveLoader span:nth-child(10),
+.pixelDissolveLoader span:nth-child(16),
+.pixelDissolveLoader span:nth-child(20),
+.pixelDissolveLoader span:nth-child(22),
+.pixelDissolveLoader span:nth-child(24) {
+  animation-delay: 0.36s;
+}
+.pixelDissolveLoader span:nth-child(1),
+.pixelDissolveLoader span:nth-child(5),
+.pixelDissolveLoader span:nth-child(21),
+.pixelDissolveLoader span:nth-child(25) {
+  animation-delay: 0.432s;
+}
+@keyframes pixelDissolveRipple {
+  0%, 15%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  40%, 65% {
+    transform: scale(0.2);
+    opacity: 0.12;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pixelDissolveLoader span {
+    animation: none;
+  }
+}
+                </style>
+                <div
+                  dangerouslySetInnerHTML={
+                    Object {
+                      "__html": "<div class='pixelDissolveLoader' role='status' aria-label='Loading'>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+</div>",
+                    }
+                  }
+                />
+              </div>
+            </div>
+            <div
+              className="grid_item_title"
+            >
+              <p
+                className="text bold"
+                style={
+                  Object {
+                    "margin": 0,
+                  }
+                }
+              >
+                Pixel Dissolve
               </p>
             </div>
           </a>
@@ -7295,11 +8916,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 1;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .squareLoader,
+  .squareLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
           </style>
           <div
             dangerouslySetInnerHTML={
               Object {
-                "__html": "<div class='squareLoader'>
+                "__html": "<div class='squareLoader' role='status' aria-label='Loading'>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
@@ -7466,11 +9095,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 1;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .squareLoader,
+  .squareLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='squareLoader'>
+                                "__html": "<div class='squareLoader' role='status' aria-label='Loading'>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
@@ -7619,11 +9256,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 0.25;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .squarePlusLoader,
+  .squarePlusLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='squarePlusLoader'>
+                                "__html": "<div class='squarePlusLoader' role='status' aria-label='Loading'>
   <div class='squarePlus'></div>
   <div class='squarePlus'></div>
   <div class='squarePlus'></div>
@@ -7707,11 +9352,20 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .heartbeatLoader,
+  .heartbeatLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .heartbeatLoader__pulse { transform: scale(1) !important; opacity: 1 !important; }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"heartbeatLoader\\">
+                                "__html": "<div class=\\"heartbeatLoader\\" role='status' aria-label='Loading'>
   <div class=\\"heartbeatLoader__pulse\\"></div>
   <div class=\\"heartbeatLoader__pulse\\"></div>
 </div>",
@@ -7808,11 +9462,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: scaleY(1);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .sliderLoader,
+  .sliderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='sliderLoader'>
+                                "__html": "<div class='sliderLoader' role='status' aria-label='Loading'>
   <div class='sliderLoader__rect'></div>
   <div class='sliderLoader__rect'></div>
   <div class='sliderLoader__rect'></div>
@@ -7913,11 +9575,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: rotate(90deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .hollowLoader,
+  .hollowLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"hollowLoader\\">
+                                "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -7989,11 +9659,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .pulseLoader,
+  .pulseLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='pulseLoader'></div>
+                                "__html": "<div class='pulseLoader' role='status' aria-label='Loading'></div>
     ",
                               }
                             }
@@ -8080,11 +9758,20 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barLoader,
+  .barLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"barLoader\\">
+                                "__html": "<div class=\\"barLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barLoader__bar\\"></div>
 </div>",
                               }
@@ -8173,11 +9860,20 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBorderLoader,
+  .barWithBorderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBorderLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"barWithBorderLoader\\">
+                                "__html": "<div class=\\"barWithBorderLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barWithBorderLoader__bar\\"></div>
 </div>",
                               }
@@ -8268,11 +9964,20 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBackgroundLoader,
+  .barWithBackgroundLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBackgroundLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"barWithBackgroundLoader\\">
+                                "__html": "<div class=\\"barWithBackgroundLoader\\" role='status' aria-label='Loading'>
   <div class=\\"barWithBackgroundLoader__bar\\"></div>
   <div class=\\"barWithBackgroundLoader__barbackground\\"></div>
 </div>",
@@ -8360,11 +10065,20 @@ exports[`Storyshots Loaders With Content 1`] = `
     opacity: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarLoader,
+  .roundedBarLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"roundedBarLoader\\">
+                                "__html": "<div class=\\"roundedBarLoader\\" role='status' aria-label='Loading'>
   <div class=\\"roundedBarLoader__bar\\"></div>
 </div>",
                               }
@@ -8452,11 +10166,20 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: translateX(13.5em);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarContinuousLoader,
+  .roundedBarContinuousLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarContinuousLoader__bar { width: 100% !important; left: 0 !important; transform: none !important; }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"roundedBarContinuousLoader\\">
+                                "__html": "<div class=\\"roundedBarContinuousLoader\\" role='status' aria-label='Loading'>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
@@ -8546,11 +10269,20 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: scale(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .twoCircleLoader,
+  .twoCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .twoCircleLoader__circle { transform: scale(1) !important; }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"twoCircleLoader\\">
+                                "__html": "<div class=\\"twoCircleLoader\\" role='status' aria-label='Loading'>
   <div class=\\"twoCircleLoader__circle\\"></div>
   <div class=\\"twoCircleLoader__circle\\"></div>
 </div>
@@ -8636,11 +10368,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: rotate(360deg) translate(-3em) rotate(-360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .singleOrbitLoader,
+  .singleOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"singleOrbitLoader\\">
+                                "__html": "<div class=\\"singleOrbitLoader\\" role='status' aria-label='Loading'>
   <div class=\\"singleOrbitLoader__circle\\"></div>
   <div class=\\"singleOrbitLoader__orbit\\"></div>
 </div>",
@@ -8731,11 +10471,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: rotate(360deg) translate(-3em) rotate(-360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .dualOrbitLoader,
+  .dualOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"dualOrbitLoader\\">
+                                "__html": "<div class=\\"dualOrbitLoader\\" role='status' aria-label='Loading'>
   <div class=\\"dualOrbitLoader__circle\\"></div>
   <div class=\\"dualOrbitLoader__orbit\\"></div>
   <div class=\\"dualOrbitLoader__orbit2\\">
@@ -8814,11 +10562,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: translate(0, -2.5em);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .verticalLoader,
+  .verticalLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"verticalLoader\\"></div>",
+                                "__html": "<div class=\\"verticalLoader\\" role='status' aria-label='Loading'></div>",
                               }
                             }
                           />
@@ -8910,11 +10666,20 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: scale(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .threeDotLoader,
+  .threeDotLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .threeDotLoader__dot { transform: scale(1) !important; }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"threeDotLoader\\">
+                                "__html": "<div class=\\"threeDotLoader\\" role='status' aria-label='Loading'>
     <div class=\\"threeDotLoader__dot\\"></div>
     <div class=\\"threeDotLoader__dot\\"></div>
     <div class=\\"threeDotLoader__dot\\"></div>
@@ -9042,11 +10807,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     border-radius: 0px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .cubeToCircleLoader,
+  .cubeToCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='cubeToCircleLoader'>
+                                "__html": "<div class='cubeToCircleLoader' role='status' aria-label='Loading'>
   <div class='cubeToCircleLoader__cube'></div>
   <div class='cubeToCircleLoader__cube'></div>
   <div class='cubeToCircleLoader__cube'></div>
@@ -9129,11 +10902,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: rotate(90deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .circleRotateLoader,
+  .circleRotateLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='circleRotateLoader'>
+                                "__html": "<div class='circleRotateLoader' role='status' aria-label='Loading'>
   <div class='circleRotateLoader__cube'></div>
   <div class='circleRotateLoader__cube'></div>
   <div class='circleRotateLoader__cube'></div>
@@ -9215,11 +10996,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcLoader,
+  .arcLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='arcLoader'>
+                                "__html": "<div class='arcLoader' role='status' aria-label='Loading'>
   <div class='arcLoader__arc'></div>
 </div>",
                               }
@@ -9318,11 +11107,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcFillLoader,
+  .arcFillLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='arcFillLoader'>
+                                "__html": "<div class='arcFillLoader' role='status' aria-label='Loading'>
   <div class='arcFillLoader__arc'></div>
   <div class='arcFillLoader__background'></div>
   <div class='arcFillLoader__background arcFillLoader__background--2'></div>
@@ -9412,11 +11209,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: rotate(360deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcCircleLoader,
+  .arcCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='arcCircleLoader'>
+                                "__html": "<div class='arcCircleLoader' role='status' aria-label='Loading'>
   <div class='arcCircleLoader__arc'></div>
   <div class='arcCircleLoader__circle'></div>
 </div>",
@@ -9512,11 +11317,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: rotate(180deg);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .doubleArcLoader,
+  .doubleArcLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='doubleArcLoader'>
+                                "__html": "<div class='doubleArcLoader' role='status' aria-label='Loading'>
   <div class='doubleArcLoader__arc'></div>
   <div class='doubleArcLoader__arc doubleArcLoader__arc--large'></div>
 </div>",
@@ -9615,11 +11428,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .stairLoader,
+  .stairLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='stairLoader'>
+                                "__html": "<div class='stairLoader' role='status' aria-label='Loading'>
   <div class='stairLoader__line'></div>
   <div class='stairLoader__line'></div>
   <div class='stairLoader__line'></div>
@@ -9722,11 +11543,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: 0;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .alignedStairLoader,
+  .alignedStairLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='alignedStairLoader'>
+                                "__html": "<div class='alignedStairLoader' role='status' aria-label='Loading'>
   <div class='alignedStairLoader__line'></div>
   <div class='alignedStairLoader__line'></div>
   <div class='alignedStairLoader__line'></div>
@@ -9828,11 +11657,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: 0.9;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .imageLoader,
+  .imageLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"imageLoader\\">
+                                "__html": "<div class=\\"imageLoader\\" role='status' aria-label='Loading'>
   <div class=\\"imageLoader__landscape\\"></div>
   <div class=\\"imageLoader__sun\\"></div>
 </div>",
@@ -9921,11 +11758,19 @@ exports[`Storyshots Loaders With Content 1`] = `
     transform: 0.8;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .textLoader,
+  .textLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
                           </style>
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"textLoader\\">
+                                "__html": "<div class=\\"textLoader\\" role='status' aria-label='Loading'>
   <div class=\\"textLoader__title\\"></div>
   <div class=\\"textLoader__text\\"></div>
   <div class=\\"textLoader__text\\"></div>
@@ -9948,6 +11793,294 @@ exports[`Storyshots Loaders With Content 1`] = `
                           }
                         >
                           Text
+                        </p>
+                      </div>
+                    </a>
+                  </div>
+                  <div
+                    className="grid_item "
+                    onClick={[Function]}
+                  >
+                    <a
+                      href="/liquid"
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "margin": 0,
+                        }
+                      }
+                    >
+                      <div
+                        className="loader_container"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "background": "#5d79c7",
+                            "display": "flex",
+                            "flex": "1",
+                            "height": "10em",
+                            "justifyContent": "center",
+                          }
+                        }
+                      >
+                        <div
+                          className="loader"
+                        >
+                          <style>
+                            .liquidGaugeLoader {
+  width: 5em;
+  height: 5em;
+  position: relative;
+  overflow: hidden;
+  border: 0.18em solid white;
+  border-radius: 50%;
+}
+.liquidGaugeLoader__liquid {
+  width: 140%;
+  height: 38%;
+  position: absolute;
+  left: -20%;
+  bottom: -1%;
+  background: white;
+  will-change: height;
+  animation: liquidGaugeLoaderLevel 6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.liquidGaugeLoader__liquid::before {
+  content: '';
+  width: 100%;
+  height: 2em;
+  position: absolute;
+  left: 0;
+  top: -1.15em;
+  border-radius: 50%;
+  background: white;
+  will-change: transform;
+  animation: liquidGaugeLoaderWave 3.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.liquidGaugeLoader__bubble {
+  width: 0.42em;
+  height: 0.42em;
+  position: absolute;
+  bottom: 0.35em;
+  left: 1.05em;
+  border: 0.08em solid white;
+  border-radius: 50%;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: liquidGaugeLoaderBubble 3.6s cubic-bezier(0.33, 0.1, 0.67, 0.9) infinite;
+}
+.liquidGaugeLoader__bubble:nth-child(3) {
+  left: 2.35em;
+  animation-delay: 1.2s;
+  animation-duration: 4s;
+}
+.liquidGaugeLoader__bubble:nth-child(4) {
+  left: 3.65em;
+  animation-delay: 2.4s;
+  animation-duration: 3.4s;
+}
+@keyframes liquidGaugeLoaderLevel {
+  0%,
+  100% {
+    height: 25%;
+  }
+  25% {
+    height: 46%;
+  }
+  50% {
+    height: 58%;
+  }
+  75% {
+    height: 46%;
+  }
+}
+@keyframes liquidGaugeLoaderWave {
+  0% {
+    transform: translate3d(-8%, 0, 0) scaleY(0.65);
+  }
+  50% {
+    transform: translate3d(8%, 0, 0) scaleY(1);
+  }
+  100% {
+    transform: translate3d(-8%, 0, 0) scaleY(0.65);
+  }
+}
+@keyframes liquidGaugeLoaderBubble {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.65;
+  }
+  70% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(0, -3.2em, 0) scale(1);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquidGaugeLoader,
+  .liquidGaugeLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                          </style>
+                          <div
+                            dangerouslySetInnerHTML={
+                              Object {
+                                "__html": "<div class='liquidGaugeLoader' role='status' aria-label='Loading'>
+  <div class='liquidGaugeLoader__liquid'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+  <div class='liquidGaugeLoader__bubble'></div>
+</div>",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                      <div
+                        className="grid_item_title"
+                      >
+                        <p
+                          className="text bold"
+                          style={
+                            Object {
+                              "margin": 0,
+                            }
+                          }
+                        >
+                          Liquid
+                        </p>
+                      </div>
+                    </a>
+                  </div>
+                  <div
+                    className="grid_item "
+                    onClick={[Function]}
+                  >
+                    <a
+                      href="/pixel_dissolve"
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "margin": 0,
+                        }
+                      }
+                    >
+                      <div
+                        className="loader_container"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "background": "#b94f87",
+                            "display": "flex",
+                            "flex": "1",
+                            "height": "10em",
+                            "justifyContent": "center",
+                          }
+                        }
+                      >
+                        <div
+                          className="loader"
+                        >
+                          <style>
+                            .pixelDissolveLoader {
+  width: 4.5em;
+  height: 4.5em;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 0.12em;
+}
+.pixelDissolveLoader span {
+  background: white;
+  border-radius: 0.08em;
+  will-change: transform, opacity;
+  animation: pixelDissolveRipple 2.88s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+.pixelDissolveLoader span:nth-child(8),
+.pixelDissolveLoader span:nth-child(12),
+.pixelDissolveLoader span:nth-child(14),
+.pixelDissolveLoader span:nth-child(18) {
+  animation-delay: 0.144s;
+}
+.pixelDissolveLoader span:nth-child(7),
+.pixelDissolveLoader span:nth-child(9),
+.pixelDissolveLoader span:nth-child(17),
+.pixelDissolveLoader span:nth-child(19) {
+  animation-delay: 0.216s;
+}
+.pixelDissolveLoader span:nth-child(3),
+.pixelDissolveLoader span:nth-child(11),
+.pixelDissolveLoader span:nth-child(15),
+.pixelDissolveLoader span:nth-child(23) {
+  animation-delay: 0.288s;
+}
+.pixelDissolveLoader span:nth-child(2),
+.pixelDissolveLoader span:nth-child(4),
+.pixelDissolveLoader span:nth-child(6),
+.pixelDissolveLoader span:nth-child(10),
+.pixelDissolveLoader span:nth-child(16),
+.pixelDissolveLoader span:nth-child(20),
+.pixelDissolveLoader span:nth-child(22),
+.pixelDissolveLoader span:nth-child(24) {
+  animation-delay: 0.36s;
+}
+.pixelDissolveLoader span:nth-child(1),
+.pixelDissolveLoader span:nth-child(5),
+.pixelDissolveLoader span:nth-child(21),
+.pixelDissolveLoader span:nth-child(25) {
+  animation-delay: 0.432s;
+}
+@keyframes pixelDissolveRipple {
+  0%, 15%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  40%, 65% {
+    transform: scale(0.2);
+    opacity: 0.12;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pixelDissolveLoader span {
+    animation: none;
+  }
+}
+                          </style>
+                          <div
+                            dangerouslySetInnerHTML={
+                              Object {
+                                "__html": "<div class='pixelDissolveLoader' role='status' aria-label='Loading'>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+</div>",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                      <div
+                        className="grid_item_title"
+                      >
+                        <p
+                          className="text bold"
+                          style={
+                            Object {
+                              "margin": 0,
+                            }
+                          }
+                        >
+                          Pixel Dissolve
                         </p>
                       </div>
                     </a>
@@ -10180,6 +12313,108 @@ exports[`Storyshots Loaders With Content 1`] = `
                       '
                     </span>
                     squareLoader
+                    <span
+                      className="token"
+                      style={
+                        Object {
+                          "color": "#999",
+                        }
+                      }
+                    >
+                      '
+                    </span>
+                  </span>
+                   
+                  <span
+                    className="token"
+                    style={
+                      Object {
+                        "color": "#690",
+                      }
+                    }
+                  >
+                    role
+                  </span>
+                  <span
+                    className="token"
+                    style={
+                      Object {
+                        "color": "#07a",
+                      }
+                    }
+                  >
+                    <span
+                      className="token"
+                      style={
+                        Object {
+                          "color": "#999",
+                        }
+                      }
+                    >
+                      =
+                    </span>
+                    <span
+                      className="token"
+                      style={
+                        Object {
+                          "color": "#999",
+                        }
+                      }
+                    >
+                      '
+                    </span>
+                    status
+                    <span
+                      className="token"
+                      style={
+                        Object {
+                          "color": "#999",
+                        }
+                      }
+                    >
+                      '
+                    </span>
+                  </span>
+                   
+                  <span
+                    className="token"
+                    style={
+                      Object {
+                        "color": "#690",
+                      }
+                    }
+                  >
+                    aria-label
+                  </span>
+                  <span
+                    className="token"
+                    style={
+                      Object {
+                        "color": "#07a",
+                      }
+                    }
+                  >
+                    <span
+                      className="token"
+                      style={
+                        Object {
+                          "color": "#999",
+                        }
+                      }
+                    >
+                      =
+                    </span>
+                    <span
+                      className="token"
+                      style={
+                        Object {
+                          "color": "#999",
+                        }
+                      }
+                    >
+                      '
+                    </span>
+                    Loading
                     <span
                       className="token"
                       style={
@@ -10949,15 +13184,406 @@ exports[`Storyshots Nav With Content 1`] = `
     CSS Loaders
   </span>
   <div
-    className="nav_subtitle"
+    className="nav_tools"
   >
-    By 
-    <a
-      className="link"
-      href="https://danielhearn.co.uk"
+    <button
+      aria-controls="loader-changelog"
+      aria-expanded={false}
+      className="nav_changelog_button"
+      onClick={[Function]}
+      type="button"
     >
-      Daniel Hearn
-    </a>
+      Changelog
+    </button>
+    <div
+      className="nav_subtitle"
+    >
+      By 
+      <a
+        className="link"
+        href="https://danielhearn.co.uk"
+      >
+        Daniel Hearn
+      </a>
+    </div>
+    <section
+      aria-labelledby="loader-changelog-title"
+      className="nav_changelog"
+      hidden={true}
+      id="loader-changelog"
+    >
+      <h2
+        id="loader-changelog-title"
+      >
+        Loader changelog
+      </h2>
+      <ol>
+        <li>
+          <a
+            href="/liquid"
+            onClick={[Function]}
+          >
+            Liquid
+          </a>
+          <time
+            dateTime="2026-12-02"
+          >
+            2 Dec 2026
+          </time>
+        </li>
+        <li>
+          <a
+            href="/pixel_dissolve"
+            onClick={[Function]}
+          >
+            Pixel Dissolve
+          </a>
+          <time
+            dateTime="2026-12-02"
+          >
+            2 Dec 2026
+          </time>
+        </li>
+        <li>
+          <a
+            href="/bar_with_background"
+            onClick={[Function]}
+          >
+            Bar With Background
+          </a>
+          <time
+            dateTime="2023-12-31"
+          >
+            31 Dec 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/arc_fill"
+            onClick={[Function]}
+          >
+            Arc Fill
+          </a>
+          <time
+            dateTime="2023-09-03"
+          >
+            3 Sept 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/text"
+            onClick={[Function]}
+          >
+            Text
+          </a>
+          <time
+            dateTime="2023-09-03"
+          >
+            3 Sept 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/rounded_bar"
+            onClick={[Function]}
+          >
+            Rounded Bar
+          </a>
+          <time
+            dateTime="2023-09-02"
+          >
+            2 Sept 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/rounded_bar_continuous"
+            onClick={[Function]}
+          >
+            Rounded Bar Continuous
+          </a>
+          <time
+            dateTime="2023-09-02"
+          >
+            2 Sept 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/square_plus"
+            onClick={[Function]}
+          >
+            Square Plus
+          </a>
+          <time
+            dateTime="2023-08-25"
+          >
+            25 Aug 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/image"
+            onClick={[Function]}
+          >
+            Image
+          </a>
+          <time
+            dateTime="2023-08-19"
+          >
+            19 Aug 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/aligned_stair"
+            onClick={[Function]}
+          >
+            Aligned Stair
+          </a>
+          <time
+            dateTime="2023-08-06"
+          >
+            6 Aug 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/stair"
+            onClick={[Function]}
+          >
+            Stair
+          </a>
+          <time
+            dateTime="2023-08-06"
+          >
+            6 Aug 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/arc_circle"
+            onClick={[Function]}
+          >
+            Arc Circle
+          </a>
+          <time
+            dateTime="2023-08-05"
+          >
+            5 Aug 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/arc"
+            onClick={[Function]}
+          >
+            Arc
+          </a>
+          <time
+            dateTime="2023-07-30"
+          >
+            30 Jul 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/double_arc"
+            onClick={[Function]}
+          >
+            Double Arc
+          </a>
+          <time
+            dateTime="2023-07-30"
+          >
+            30 Jul 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/circle_rotate"
+            onClick={[Function]}
+          >
+            Circle Rotate
+          </a>
+          <time
+            dateTime="2023-01-11"
+          >
+            11 Jan 2023
+          </time>
+        </li>
+        <li>
+          <a
+            href="/cube_to_circle"
+            onClick={[Function]}
+          >
+            Cube to Circle
+          </a>
+          <time
+            dateTime="2022-08-24"
+          >
+            24 Aug 2022
+          </time>
+        </li>
+        <li>
+          <a
+            href="/three_dot"
+            onClick={[Function]}
+          >
+            Three Dot
+          </a>
+          <time
+            dateTime="2022-08-23"
+          >
+            23 Aug 2022
+          </time>
+        </li>
+        <li>
+          <a
+            href="/vertical"
+            onClick={[Function]}
+          >
+            Vertical
+          </a>
+          <time
+            dateTime="2022-08-23"
+          >
+            23 Aug 2022
+          </time>
+        </li>
+        <li>
+          <a
+            href="/bar_with_border"
+            onClick={[Function]}
+          >
+            Bar with Border
+          </a>
+          <time
+            dateTime="2022-08-22"
+          >
+            22 Aug 2022
+          </time>
+        </li>
+        <li>
+          <a
+            href="/dual_orbit"
+            onClick={[Function]}
+          >
+            Dual Orbit
+          </a>
+          <time
+            dateTime="2022-08-22"
+          >
+            22 Aug 2022
+          </time>
+        </li>
+        <li>
+          <a
+            href="/single_orbit"
+            onClick={[Function]}
+          >
+            Single Orbit
+          </a>
+          <time
+            dateTime="2022-08-22"
+          >
+            22 Aug 2022
+          </time>
+        </li>
+        <li>
+          <a
+            href="/bar"
+            onClick={[Function]}
+          >
+            Bar
+          </a>
+          <time
+            dateTime="2020-06-10"
+          >
+            10 Jun 2020
+          </time>
+        </li>
+        <li>
+          <a
+            href="/heartbeat"
+            onClick={[Function]}
+          >
+            Heartbeat
+          </a>
+          <time
+            dateTime="2020-06-10"
+          >
+            10 Jun 2020
+          </time>
+        </li>
+        <li>
+          <a
+            href="/hollow_box"
+            onClick={[Function]}
+          >
+            Hollow Box
+          </a>
+          <time
+            dateTime="2020-06-10"
+          >
+            10 Jun 2020
+          </time>
+        </li>
+        <li>
+          <a
+            href="/pulse"
+            onClick={[Function]}
+          >
+            Pulse
+          </a>
+          <time
+            dateTime="2020-06-10"
+          >
+            10 Jun 2020
+          </time>
+        </li>
+        <li>
+          <a
+            href="/slider"
+            onClick={[Function]}
+          >
+            Slider
+          </a>
+          <time
+            dateTime="2020-06-10"
+          >
+            10 Jun 2020
+          </time>
+        </li>
+        <li>
+          <a
+            href="/square"
+            onClick={[Function]}
+          >
+            Square
+          </a>
+          <time
+            dateTime="2020-06-10"
+          >
+            10 Jun 2020
+          </time>
+        </li>
+        <li>
+          <a
+            href="/two_circles"
+            onClick={[Function]}
+          >
+            Two Circles
+          </a>
+          <time
+            dateTime="2020-06-10"
+          >
+            10 Jun 2020
+          </time>
+        </li>
+      </ol>
+    </section>
   </div>
 </nav>
 `;
@@ -11262,7 +13888,7 @@ exports[`Storyshots Tabs With Content 1`] = `
   <div
     className="tabs_content"
   >
-    &lt;div class="hollowLoader"&gt;
+    &lt;div class="hollowLoader" role='status' aria-label='Loading'&gt;
   &lt;div class="hollowLoader__largeBox"&gt;&lt;/div&gt;
   &lt;div class="hollowLoader__smallBox"&gt;&lt;/div&gt;
 &lt;/div&gt;

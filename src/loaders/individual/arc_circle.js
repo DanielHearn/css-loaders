@@ -5,7 +5,7 @@ const arcCircleLoader = {
   link: 'https://codepen.io/danhearn/pen/oNQVdVd',
   color: '#4ca98b',
   code: {
-    html: `<div class='arcCircleLoader'>
+    html: `<div class='arcCircleLoader' role='status' aria-label='Loading'>
   <div class='arcCircleLoader__arc'></div>
   <div class='arcCircleLoader__circle'></div>
 </div>`,
@@ -42,6 +42,14 @@ const arcCircleLoader = {
   100% {
     transform: rotate(360deg);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arcCircleLoader,
+  .arcCircleLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
     scss: `$arcCircleLoaderSize: 60px;
 
@@ -77,6 +85,14 @@ const arcCircleLoader = {
 @keyframes arcCircleLoaderAnim {
   100% {
     transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arcCircleLoader,
+  .arcCircleLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
   },

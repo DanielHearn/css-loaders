@@ -5,7 +5,7 @@ const singleOrbitLoader = {
   link: 'https://codepen.io/danhearn/pen/BarbJGO',
   color: '#b6596c',
   code: {
-    html: `<div class="singleOrbitLoader">
+    html: `<div class="singleOrbitLoader" role='status' aria-label='Loading'>
   <div class="singleOrbitLoader__circle"></div>
   <div class="singleOrbitLoader__orbit"></div>
 </div>`,
@@ -37,6 +37,14 @@ const singleOrbitLoader = {
   }
   to {
     transform: rotate(360deg) translate(-3em) rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .singleOrbitLoader,
+  .singleOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
       scss: `$singleOrbitLoaderSize: 3em;
@@ -70,6 +78,14 @@ $singleOrbitLoaderColor: #fefefe;
   }
   to {
     transform: rotate(360deg) translate(-$singleOrbitLoaderSize) rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .singleOrbitLoader,
+  .singleOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`
   }

@@ -5,7 +5,7 @@ const barLoader = {
   link: 'https://codepen.io/danhearn/pen/abMvNqV',
   color: '#3cb4e6',
   code: {
-    html: `<div class="barWithBackgroundLoader">
+    html: `<div class="barWithBackgroundLoader" role='status' aria-label='Loading'>
   <div class="barWithBackgroundLoader__bar"></div>
   <div class="barWithBackgroundLoader__barbackground"></div>
 </div>`,
@@ -45,6 +45,15 @@ const barLoader = {
     transform: scaleX(1);
     opacity: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBackgroundLoader,
+  .barWithBackgroundLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBackgroundLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
 }`,
     scss: `$barWithBackgroundAnimTiming: 2.5s;
 $barWithBackgroundAnimHeight: 1.5em;
@@ -87,6 +96,15 @@ $barWithBackgroundAnimColor: #fefefe;
     transform: scaleX(1);
     opacity: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barWithBackgroundLoader,
+  .barWithBackgroundLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .barWithBackgroundLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
 }`,
   },
 }

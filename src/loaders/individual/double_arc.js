@@ -5,7 +5,7 @@ const doubleArcLoader = {
   link: 'https://codepen.io/danhearn/pen/BaGGXJo',
   color: '#fda95a',
   code: {
-    html: `<div class='doubleArcLoader'>
+    html: `<div class='doubleArcLoader' role='status' aria-label='Loading'>
   <div class='doubleArcLoader__arc'></div>
   <div class='doubleArcLoader__arc doubleArcLoader__arc--large'></div>
 </div>`,
@@ -48,6 +48,14 @@ const doubleArcLoader = {
   }
   100% {
     transform: rotate(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doubleArcLoader,
+  .doubleArcLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
     scss: `$doubleArcLoaderSize: 60px;
@@ -92,6 +100,14 @@ const doubleArcLoader = {
   }
   100% {
     transform: rotate(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doubleArcLoader,
+  .doubleArcLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
   },

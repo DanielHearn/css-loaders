@@ -5,7 +5,7 @@ const loader = {
   link: 'https://codepen.io/danhearn/pen/PoXGmNe',
   color: '#af4e73',
   code: {
-    html: `<div class="textLoader">
+    html: `<div class="textLoader" role='status' aria-label='Loading'>
   <div class="textLoader__title"></div>
   <div class="textLoader__text"></div>
   <div class="textLoader__text"></div>
@@ -44,6 +44,14 @@ const loader = {
   100% {
     transform: 0.8;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .textLoader,
+  .textLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
     scss: `$textLoaderSize: 100px;
 
@@ -79,6 +87,14 @@ const loader = {
   }
   100% {
     transform: 0.8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .textLoader,
+  .textLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
   },

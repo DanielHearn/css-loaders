@@ -5,7 +5,7 @@ const loader = {
   link: 'https://codepen.io/danhearn/pen/ZEVbXxr',
   color: '#cf4a70',
   code: {
-    html: `<div class='squarePlusLoader'>
+    html: `<div class='squarePlusLoader' role='status' aria-label='Loading'>
   <div class='squarePlus'></div>
   <div class='squarePlus'></div>
   <div class='squarePlus'></div>
@@ -102,6 +102,14 @@ const loader = {
   100% {
     opacity: 0.25;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .squarePlusLoader,
+  .squarePlusLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
     scss: `$squarePlusLoaderSize: 6em;
 
@@ -156,6 +164,14 @@ const loader = {
   45% {opacity: 1;}
   90% {opacity: 0.25;}
   100% {opacity: 0.25;}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .squarePlusLoader,
+  .squarePlusLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
   },
 }

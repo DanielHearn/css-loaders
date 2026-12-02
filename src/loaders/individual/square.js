@@ -5,7 +5,7 @@ const squareLoader = {
   link: 'https://codepen.io/danhearn/pen/YWNGYR',
   color: '#d74b48',
   code: {
-    html: `<div class='squareLoader'>
+    html: `<div class='squareLoader' role='status' aria-label='Loading'>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
   <div class='squareLoader__square'></div>
@@ -53,6 +53,14 @@ const squareLoader = {
   100% {
     opacity: 1;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .squareLoader,
+  .squareLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
     scss: `$squareTiming: 0.3s;
 $squareSize: 4em;
@@ -80,6 +88,14 @@ $squareSize: 4em;
   50% {opacity: 0;}
   90% {opacity: 1;}
   100% {opacity: 1;}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .squareLoader,
+  .squareLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`
   }
 }

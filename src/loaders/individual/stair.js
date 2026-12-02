@@ -5,7 +5,7 @@ const stairLoader = {
   link: 'https://codepen.io/danhearn/pen/oNQVdVd',
   color: '#4c89a9',
   code: {
-    html: `<div class='stairLoader'>
+    html: `<div class='stairLoader' role='status' aria-label='Loading'>
   <div class='stairLoader__line'></div>
   <div class='stairLoader__line'></div>
   <div class='stairLoader__line'></div>
@@ -53,6 +53,14 @@ const stairLoader = {
   100% {
     transform: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stairLoader,
+  .stairLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
     scss: `$stairLoaderSize: 60px;
 
@@ -98,6 +106,14 @@ const stairLoader = {
   }
   100% {
     transform: 0
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stairLoader,
+  .stairLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
   },

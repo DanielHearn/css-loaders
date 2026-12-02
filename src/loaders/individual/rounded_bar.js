@@ -5,7 +5,7 @@ const loader = {
   link: 'https://codepen.io/danhearn/pen/oNJzvBw',
   color: '#54dea0',
   code: {
-    html: `<div class="roundedBarLoader">
+    html: `<div class="roundedBarLoader" role='status' aria-label='Loading'>
   <div class="roundedBarLoader__bar"></div>
 </div>`,
     css: `.roundedBarLoader {
@@ -40,6 +40,15 @@ const loader = {
     transform: scaleX(1);
     opacity: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarLoader,
+  .roundedBarLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
 }`,
     scss: `$roundedBarLoaderTiming: 2.5s;
 $roundedBarLoaderHeight: 1.5em;
@@ -78,6 +87,15 @@ $roundedBarLoaderColor: #fefefe;
     transform: scaleX(1);
     opacity: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarLoader,
+  .roundedBarLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarLoader__bar { opacity: 1 !important; transform: scaleX(1) !important; }
 }`,
   },
 }

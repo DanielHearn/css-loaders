@@ -5,7 +5,7 @@ const heartbeatLoader = {
   link: 'https://codepen.io/danhearn/pen/xLJvam',
   color: '#9a40a9',
   code: {
-    html: `<div class="heartbeatLoader">
+    html: `<div class="heartbeatLoader" role='status' aria-label='Loading'>
   <div class="heartbeatLoader__pulse"></div>
   <div class="heartbeatLoader__pulse"></div>
 </div>`,
@@ -35,6 +35,15 @@ const heartbeatLoader = {
     transform: scale(1);
     opacity: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heartbeatLoader,
+  .heartbeatLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .heartbeatLoader__pulse { transform: scale(1) !important; opacity: 1 !important; }
 }`,
     scss: `$heartbeatLoaderSize: 4em;
 $heartbeatLoaderTiming: 1.2s;
@@ -64,6 +73,15 @@ $heartbeatLoaderTiming: 1.2s;
     transform: scale(1);
     opacity: 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heartbeatLoader,
+  .heartbeatLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .heartbeatLoader__pulse { transform: scale(1) !important; opacity: 1 !important; }
 }`
   }
 }

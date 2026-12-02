@@ -5,7 +5,7 @@ const imageLoader = {
   link: 'https://codepen.io/danhearn/pen/PoXoxPa',
   color: '#4a79cf',
   code: {
-    html: `<div class="imageLoader">
+    html: `<div class="imageLoader" role='status' aria-label='Loading'>
   <div class="imageLoader__landscape"></div>
   <div class="imageLoader__sun"></div>
 </div>`,
@@ -53,6 +53,14 @@ const imageLoader = {
   100% {
     transform: 0.9;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .imageLoader,
+  .imageLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
     scss: `$imageLoaderSize: 100px;
 
@@ -99,6 +107,14 @@ const imageLoader = {
   }
   100% {
     transform: 0.9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .imageLoader,
+  .imageLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`,
   },

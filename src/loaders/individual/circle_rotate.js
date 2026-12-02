@@ -5,7 +5,7 @@ const cubeToCircleLoader = {
   link: 'https://codepen.io/danhearn/pen/OJwmjwz',
   color: '#9f3755',
   code: {
-    html: `<div class='circleRotateLoader'>
+    html: `<div class='circleRotateLoader' role='status' aria-label='Loading'>
   <div class='circleRotateLoader__cube'></div>
   <div class='circleRotateLoader__cube'></div>
   <div class='circleRotateLoader__cube'></div>
@@ -36,6 +36,14 @@ const cubeToCircleLoader = {
   100% {
     transform: rotate(90deg);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .circleRotateLoader,
+  .circleRotateLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
       scss: `$circleRotateLoaderCubeSize: 20px;
 
@@ -61,7 +69,15 @@ const cubeToCircleLoader = {
   0% {transform: rotate(0deg)}
   90% {transform: rotate(90deg)}
   100% {transform: rotate(90deg)}
-} `
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .circleRotateLoader,
+  .circleRotateLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}`
   }
 }
 export default cubeToCircleLoader

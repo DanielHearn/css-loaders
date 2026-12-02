@@ -5,7 +5,7 @@ const dualOrbitLoader = {
   link: 'https://codepen.io/danhearn/pen/ZExPMEV',
   color: '#b6599b',
   code: {
-    html: `<div class="dualOrbitLoader">
+    html: `<div class="dualOrbitLoader" role='status' aria-label='Loading'>
   <div class="dualOrbitLoader__circle"></div>
   <div class="dualOrbitLoader__orbit"></div>
   <div class="dualOrbitLoader__orbit2">
@@ -47,6 +47,14 @@ const dualOrbitLoader = {
   to {
     transform: rotate(360deg) translate(-3em) rotate(-360deg);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dualOrbitLoader,
+  .dualOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
 }`,
       scss: `$dualOrbitLoaderSize: 3em;
 $dualOrbitLoaderColor: #fefefe;
@@ -85,6 +93,14 @@ $dualOrbitLoaderColor: #fefefe;
   }
   to {
     transform: rotate(360deg) translate(-$dualOrbitLoaderSize) rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dualOrbitLoader,
+  .dualOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
   }
 }`
   }
