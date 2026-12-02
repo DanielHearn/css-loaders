@@ -16,19 +16,26 @@ import GridItem, { GridItemTitle} from './../gridItem'
 
 import './loaderSelection.scss';
 
+const sortedLoaders = loaders.slice().sort((a, b) =>
+  b.date.localeCompare(a.date) || a.name.localeCompare(b.name)
+)
+const newestLoaders = sortedLoaders.slice(0, 3)
+
 type ItemProps = {
   loader: LoaderType,
   active: boolean,
+  isNew: boolean,
   onClick: Function
 }
 
-function LoaderGridItem({loader, active, onClick} : ItemProps) {
+function LoaderGridItem({loader, active, isNew, onClick} : ItemProps) {
   const loaderLink = loader.key
 
   return (
     <GridItem active={active} onClick={(e) => {onClick(loader)}}>
       <Link to={`/${loaderLink}`} style={{margin: 0}}>
         <div className="loader_container" style={{background: loader.color, display: 'flex', alignItems: 'center', justifyContent: 'center', height: '10em', flex: '1'}}>
+          {isNew && <span className="loader_new_banner">New</span>}
           <Loader html={loader.code.html} css={loader.code.css}/>
         </div>
         <GridItemTitle>
@@ -69,7 +76,7 @@ export default function LoaderSelection({showActive = true, initialActiveLoader 
   return (
     <div className="loader_selection" ref={rootRef}>
       <FilteredGrid 
-        items={loaders}
+        items={sortedLoaders}
         columns={columns}
         searchPlaceholder="Search loaders"
         noMatchElement={(<p className="no-results">No loaders matching search term</p>)}
@@ -84,6 +91,7 @@ export default function LoaderSelection({showActive = true, initialActiveLoader 
             key={loaderLink}
             loader={loader}
             active={loaderLink === activeLoader}
+            isNew={newestLoaders.includes(loader)}
             onClick={clickLoader}/>)
         }
       }

@@ -5,6 +5,24 @@
   flex-direction: column;
   flex: 1;
   height: 100%;
+  .loader_container {
+    position: relative;
+  }
+  .loader_new_banner {
+    position: absolute;
+    z-index: 1;
+    top: 0.75rem;
+    left: 0.75rem;
+    padding: 0.3rem 0.65rem;
+    border-radius: 0.3rem;
+    background: $selected;
+    color: $white;
+    font-size: 0.75rem;
+    font-weight: $weight-bold;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    box-shadow: 0 2px 6px rgba(11, 29, 46, 0.18);
+  }
   .grid_item {
     .grid_item_title, .loader_container {
       transition: background-color $transition-time ease-in-out;
