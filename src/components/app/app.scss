@@ -9,6 +9,12 @@
   background: $page;
 }
 
+.app_reduce_motion .loader,
+.app_reduce_motion .loader * {
+  animation: none !important;
+  transition: none !important;
+}
+
 :root {
   --toastify-font-family: $font-family !important;
   --toastify-toast-min-height: 48px !important;

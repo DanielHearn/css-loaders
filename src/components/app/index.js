@@ -1,6 +1,6 @@
 // @flow
 
-import React, { Suspense, useEffect } from 'react'
+import React, { Suspense, useEffect, useState } from 'react'
 import { HashRouter as Router, Switch, Route, Redirect } from 'react-router-dom'
 import { Provider, connect } from 'react-redux'
 import { mediaQueries } from './../../constants'
@@ -39,6 +39,7 @@ function AppWrapper() {
 
 function App({ screen, setSmallScreen, setMediumScreen, setLargeScreen }) {
   const queryMatches = useMedia({ queries: mediaQueries })
+  const [reduceMotion, setReduceMotion] = useState(false)
 
   useEffect(() => {
     if (queryMatches.small && screen !== ActionTypes.SMALL_SCREEN) {
@@ -51,10 +52,19 @@ function App({ screen, setSmallScreen, setMediumScreen, setLargeScreen }) {
   }, [screen, queryMatches, setSmallScreen, setMediumScreen, setLargeScreen])
 
   return (
-    <div className={`app ${screen.toLowerCase()}`}>
+    <div className={`app ${screen.toLowerCase()}${reduceMotion ? ' app_reduce_motion' : ''}`}>
       <Nav />
       <Switch>
-        <Route path="/" component={ConnectedLoaders} />
+        <Route
+          path="/"
+          render={(routeProps) => (
+            <ConnectedLoaders
+              {...routeProps}
+              reduceMotion={reduceMotion}
+              onToggleReducedMotion={setReduceMotion}
+            />
+          )}
+        />
         <Redirect to="/" />
       </Switch>
       <ToastContainer

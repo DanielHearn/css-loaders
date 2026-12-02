@@ -19,14 +19,41 @@ import { useTitle } from './../../hooks'
 import loaders from './../../loaders'
 import { titleRoot } from './../../constants'
 import type { Loader as LoaderType } from './../../loaders'
+import './loaders.scss'
 
 import { TiMediaPlay, TiCode, TiThSmall } from "react-icons/ti";
 
 type Props = {
-  screen: $Values<typeof ScreenTypes>
+  screen: $Values<typeof ScreenTypes>,
+  reduceMotion?: boolean,
+  onToggleReducedMotion?: (reduceMotion: boolean) => void,
 }
 
-export default function Loaders({screen = ScreenTypes.LARGE_SCREEN} : Props) : Node {
+type MotionToggleProps = {
+  reduceMotion: boolean,
+  onChange: (reduceMotion: boolean) => void,
+}
+
+function MotionToggle({reduceMotion, onChange}: MotionToggleProps) {
+  return (
+    <label className="loader_motion_toggle">
+      <input
+        type="checkbox"
+        role="switch"
+        checked={reduceMotion}
+        onChange={() => onChange(!reduceMotion)}
+      />
+      <span className="loader_motion_toggle__track" aria-hidden="true" />
+      <span>Reduce motion</span>
+    </label>
+  )
+}
+
+export default function Loaders({
+  screen = ScreenTypes.LARGE_SCREEN,
+  reduceMotion = false,
+  onToggleReducedMotion,
+} : Props) : Node {
   const loaderMatch = useRouteMatch('/:loaderName');
   let loaderName = 'square'
   if (loaderMatch) {
@@ -61,6 +88,12 @@ export default function Loaders({screen = ScreenTypes.LARGE_SCREEN} : Props) : N
           content: (
             <div className="row" style={{position: 'relative', height: '100%'}}>
               <h1 className="heading text-center text-white" style={{position: 'absolute', top: '20%', width: '100%'}}>{storedLoader.name}</h1>
+              {onToggleReducedMotion && (
+                <MotionToggle
+                  reduceMotion={reduceMotion}
+                  onChange={onToggleReducedMotion}
+                />
+              )}
               <div style={{display: 'flex', flex: 1, justifyContent: 'center', alignItems: 'center', background: storedLoader.color}}>
                 <Loader html={storedLoader.code.html} css={storedLoader.code.css}/>
               </div>
@@ -106,6 +139,12 @@ export default function Loaders({screen = ScreenTypes.LARGE_SCREEN} : Props) : N
           <div className="column" style={{width: '50%', height: '100%'}}>
             <div className="row" style={{position: 'relative', height: '50%'}}>
               <h1 className="heading text-center text-white" style={{position: 'absolute', top: '20%', width: '100%'}}>{storedLoader.name}</h1>
+              {onToggleReducedMotion && (
+                <MotionToggle
+                  reduceMotion={reduceMotion}
+                  onChange={onToggleReducedMotion}
+                />
+              )}
               <div style={{display: 'flex', flex: 1, justifyContent: 'center', alignItems: 'center', background: storedLoader.color}}>
                 <Loader html={storedLoader.code.html} css={storedLoader.code.css}/>
               </div>
