@@ -1,5 +1,6 @@
 const heartbeatLoader = {
   name: 'Heartbeat',
+  date: '2020-06-10',
   key: 'heartbeat',
   link: 'https://codepen.io/danhearn/pen/xLJvam',
   color: '#9a40a9',

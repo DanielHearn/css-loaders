@@ -1,5 +1,6 @@
 const barWithBorderLoader = {
   name: 'Bar with Border',
+  date: '2022-08-22',
   key: 'bar_with_border',
   link: 'https://codepen.io/danhearn/pen/ZExPaqM',
   color: '#4c4ea9',

@@ -1,5 +1,6 @@
 const threeDotLoader = {
   name: 'Three Dot',
+  date: '2022-08-23',
   key: 'three_dot',
   link: 'https://codepen.io/danhearn/pen/VjPpZQ',
   color: '#34bd84',

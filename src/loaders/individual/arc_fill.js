@@ -1,5 +1,6 @@
 const loader = {
   name: 'Arc Fill',
+  date: '2023-09-03',
   key: 'arc_fill',
   link: 'https://codepen.io/danhearn/pen/qBLamNq',
   color: '#4eaeaf',

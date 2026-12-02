@@ -1,5 +1,6 @@
 const loader = {
   name: 'Rounded Bar',
+  date: '2023-09-02',
   key: 'rounded_bar',
   link: 'https://codepen.io/danhearn/pen/oNJzvBw',
   color: '#54dea0',

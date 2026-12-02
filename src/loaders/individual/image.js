@@ -1,5 +1,6 @@
 const imageLoader = {
   name: 'Image',
+  date: '2023-08-19',
   key: 'image',
   link: 'https://codepen.io/danhearn/pen/PoXoxPa',
   color: '#4a79cf',

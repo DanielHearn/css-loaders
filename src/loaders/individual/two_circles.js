@@ -1,5 +1,6 @@
 const twoCirclesLoader = {
   name: 'Two Circles',
+  date: '2020-06-10',
   key: 'two_circles',
   link: 'https://codepen.io/danhearn/pen/wMbVeV',
   color: '#221d2a',

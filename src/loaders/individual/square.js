@@ -1,5 +1,6 @@
 const squareLoader = {
   name: 'Square',
+  date: '2020-06-10',
   key: 'square',
   link: 'https://codepen.io/danhearn/pen/YWNGYR',
   color: '#d74b48',

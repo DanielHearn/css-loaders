@@ -1,5 +1,6 @@
 const barLoader = {
   name: 'Bar With Background',
+  date: '2023-12-31',
   key: 'bar_with_background',
   link: 'https://codepen.io/danhearn/pen/abMvNqV',
   color: '#3cb4e6',

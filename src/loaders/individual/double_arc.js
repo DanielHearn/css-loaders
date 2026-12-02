@@ -1,5 +1,6 @@
 const doubleArcLoader = {
   name: 'Double Arc',
+  date: '2023-07-30',
   key: 'double_arc',
   link: 'https://codepen.io/danhearn/pen/BaGGXJo',
   color: '#fda95a',

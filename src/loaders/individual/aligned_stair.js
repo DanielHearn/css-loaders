@@ -1,5 +1,6 @@
 const stairLoader = {
   name: 'Aligned Stair',
+  date: '2023-08-06',
   key: 'aligned_stair',
   link: 'https://codepen.io/danhearn/pen/MWzRYQw',
   color: '#8c4ca9',

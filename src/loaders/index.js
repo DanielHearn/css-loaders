@@ -41,6 +41,7 @@ import liquid_loader from './individual/liquid'
 
 export type Loader = {
   name: string,
+  date: string,
   color: string,
   code: {
     html: string,

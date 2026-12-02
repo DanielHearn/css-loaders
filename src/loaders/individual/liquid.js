@@ -1,5 +1,6 @@
 const liquidLoader = {
   name: 'Liquid',
+  date: '2026-12-02',
   key: 'liquid',
   color: '#5d79c7',
   code: {
