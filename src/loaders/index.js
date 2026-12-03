@@ -28,6 +28,7 @@ import rounded_bar_continuous_loader from './individual/rounded_bar_continuous'
 import text_loader from './individual/text'
 import liquid_loader from './individual/liquid'
 import pixel_dissolve_loader from './individual/pixel_dissolve'
+import infinite_maze_loader from './individual/infinite_maze'
 
 // Formatting for css loader objects
 /* {
@@ -80,6 +81,7 @@ const loaders: Array<Loader> = [
   text_loader,
   liquid_loader,
   pixel_dissolve_loader,
+  infinite_maze_loader,
 ]
 
 export default loaders
