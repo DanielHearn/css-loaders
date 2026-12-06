@@ -49,6 +49,19 @@ exports[`Storyshots App With Content 1`] = `
         <ol>
           <li>
             <a
+              href="#/retro_tunnel"
+              onClick={[Function]}
+            >
+              Retro Tunnel
+            </a>
+            <time
+              dateTime="2026-12-06"
+            >
+              6 Dec 2026
+            </time>
+          </li>
+          <li>
+            <a
               href="#/infinite_maze"
               onClick={[Function]}
             >
@@ -542,6 +555,150 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
+                                href="#/retro_tunnel"
+                                onClick={[Function]}
+                                style={
+                                  Object {
+                                    "margin": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="loader_container"
+                                  style={
+                                    Object {
+                                      "alignItems": "center",
+                                      "background": "#4969b1",
+                                      "display": "flex",
+                                      "flex": "1",
+                                      "height": "10em",
+                                      "justifyContent": "center",
+                                    }
+                                  }
+                                >
+                                  <span
+                                    className="loader_new_banner"
+                                  >
+                                    New
+                                  </span>
+                                  <div
+                                    className="loader"
+                                  >
+                                    <style>
+                                      .retroTunnelLoader {
+  width: 5.5em;
+  height: 5.5em;
+  position: relative;
+}
+.retroTunnelLoader__ring {
+  position: absolute;
+  border: 0.12em solid white;
+  border-radius: 0.4em;
+  animation: retroTunnelPulse 1.8s ease-in-out infinite;
+}
+.retroTunnelLoader__ring:nth-child(1) {
+  inset: 0;
+}
+.retroTunnelLoader__ring:nth-child(2) {
+  inset: 10%;
+  animation-delay: 0.14s;
+}
+.retroTunnelLoader__ring:nth-child(3) {
+  inset: 20%;
+  animation-delay: 0.28s;
+}
+.retroTunnelLoader__ring:nth-child(4) {
+  inset: 30%;
+  animation-delay: 0.42s;
+}
+.retroTunnelLoader__ring:nth-child(5) {
+  inset: 40%;
+  animation-delay: 0.56s;
+}
+.retroTunnelLoader__core {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.42em;
+  height: 0.42em;
+  border-radius: 50%;
+  background: white;
+  transform: translate(-50%, -50%);
+  animation: retroTunnelCorePulse 1.8s ease-in-out 0.7s infinite;
+}
+@keyframes retroTunnelPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(0.78);
+  }
+}
+@keyframes retroTunnelCorePulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.78);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .retroTunnelLoader,
+  .retroTunnelLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .retroTunnelLoader__ring,
+  .retroTunnelLoader__core {
+    opacity: 1;
+    animation: none;
+  }
+  .retroTunnelLoader__core {
+    transform: translate(-50%, -50%);
+  }
+}
+                                    </style>
+                                    <div
+                                      dangerouslySetInnerHTML={
+                                        Object {
+                                          "__html": "<div class='retroTunnelLoader' role='status' aria-label='Loading'>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__core' aria-hidden='true'></span>
+</div>",
+                                        }
+                                      }
+                                    />
+                                  </div>
+                                </div>
+                                <div
+                                  className="grid_item_title"
+                                >
+                                  <p
+                                    className="text bold"
+                                    style={
+                                      Object {
+                                        "margin": 0,
+                                      }
+                                    }
+                                  >
+                                    Retro Tunnel
+                                  </p>
+                                </div>
+                              </a>
+                            </div>
+                            <div
+                              className="grid_item "
+                              onClick={[Function]}
+                            >
+                              <a
                                 href="#/infinite_maze"
                                 onClick={[Function]}
                                 style={
@@ -837,11 +994,6 @@ exports[`Storyshots App With Content 1`] = `
                                     }
                                   }
                                 >
-                                  <span
-                                    className="loader_new_banner"
-                                  >
-                                    New
-                                  </span>
                                   <div
                                     className="loader"
                                   >
@@ -5887,6 +6039,150 @@ exports[`Storyshots LoaderSelection Element 1`] = `
           onClick={[Function]}
         >
           <a
+            href="/retro_tunnel"
+            onClick={[Function]}
+            style={
+              Object {
+                "margin": 0,
+              }
+            }
+          >
+            <div
+              className="loader_container"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "background": "#4969b1",
+                  "display": "flex",
+                  "flex": "1",
+                  "height": "10em",
+                  "justifyContent": "center",
+                }
+              }
+            >
+              <span
+                className="loader_new_banner"
+              >
+                New
+              </span>
+              <div
+                className="loader"
+              >
+                <style>
+                  .retroTunnelLoader {
+  width: 5.5em;
+  height: 5.5em;
+  position: relative;
+}
+.retroTunnelLoader__ring {
+  position: absolute;
+  border: 0.12em solid white;
+  border-radius: 0.4em;
+  animation: retroTunnelPulse 1.8s ease-in-out infinite;
+}
+.retroTunnelLoader__ring:nth-child(1) {
+  inset: 0;
+}
+.retroTunnelLoader__ring:nth-child(2) {
+  inset: 10%;
+  animation-delay: 0.14s;
+}
+.retroTunnelLoader__ring:nth-child(3) {
+  inset: 20%;
+  animation-delay: 0.28s;
+}
+.retroTunnelLoader__ring:nth-child(4) {
+  inset: 30%;
+  animation-delay: 0.42s;
+}
+.retroTunnelLoader__ring:nth-child(5) {
+  inset: 40%;
+  animation-delay: 0.56s;
+}
+.retroTunnelLoader__core {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.42em;
+  height: 0.42em;
+  border-radius: 50%;
+  background: white;
+  transform: translate(-50%, -50%);
+  animation: retroTunnelCorePulse 1.8s ease-in-out 0.7s infinite;
+}
+@keyframes retroTunnelPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(0.78);
+  }
+}
+@keyframes retroTunnelCorePulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.78);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .retroTunnelLoader,
+  .retroTunnelLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .retroTunnelLoader__ring,
+  .retroTunnelLoader__core {
+    opacity: 1;
+    animation: none;
+  }
+  .retroTunnelLoader__core {
+    transform: translate(-50%, -50%);
+  }
+}
+                </style>
+                <div
+                  dangerouslySetInnerHTML={
+                    Object {
+                      "__html": "<div class='retroTunnelLoader' role='status' aria-label='Loading'>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__core' aria-hidden='true'></span>
+</div>",
+                    }
+                  }
+                />
+              </div>
+            </div>
+            <div
+              className="grid_item_title"
+            >
+              <p
+                className="text bold"
+                style={
+                  Object {
+                    "margin": 0,
+                  }
+                }
+              >
+                Retro Tunnel
+              </p>
+            </div>
+          </a>
+        </div>
+        <div
+          className="grid_item "
+          onClick={[Function]}
+        >
+          <a
             href="/infinite_maze"
             onClick={[Function]}
             style={
@@ -6182,11 +6478,6 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 }
               }
             >
-              <span
-                className="loader_new_banner"
-              >
-                New
-              </span>
               <div
                 className="loader"
               >
@@ -9276,6 +9567,150 @@ exports[`Storyshots Loaders With Content 1`] = `
                     onClick={[Function]}
                   >
                     <a
+                      href="/retro_tunnel"
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "margin": 0,
+                        }
+                      }
+                    >
+                      <div
+                        className="loader_container"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "background": "#4969b1",
+                            "display": "flex",
+                            "flex": "1",
+                            "height": "10em",
+                            "justifyContent": "center",
+                          }
+                        }
+                      >
+                        <span
+                          className="loader_new_banner"
+                        >
+                          New
+                        </span>
+                        <div
+                          className="loader"
+                        >
+                          <style>
+                            .retroTunnelLoader {
+  width: 5.5em;
+  height: 5.5em;
+  position: relative;
+}
+.retroTunnelLoader__ring {
+  position: absolute;
+  border: 0.12em solid white;
+  border-radius: 0.4em;
+  animation: retroTunnelPulse 1.8s ease-in-out infinite;
+}
+.retroTunnelLoader__ring:nth-child(1) {
+  inset: 0;
+}
+.retroTunnelLoader__ring:nth-child(2) {
+  inset: 10%;
+  animation-delay: 0.14s;
+}
+.retroTunnelLoader__ring:nth-child(3) {
+  inset: 20%;
+  animation-delay: 0.28s;
+}
+.retroTunnelLoader__ring:nth-child(4) {
+  inset: 30%;
+  animation-delay: 0.42s;
+}
+.retroTunnelLoader__ring:nth-child(5) {
+  inset: 40%;
+  animation-delay: 0.56s;
+}
+.retroTunnelLoader__core {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.42em;
+  height: 0.42em;
+  border-radius: 50%;
+  background: white;
+  transform: translate(-50%, -50%);
+  animation: retroTunnelCorePulse 1.8s ease-in-out 0.7s infinite;
+}
+@keyframes retroTunnelPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(0.78);
+  }
+}
+@keyframes retroTunnelCorePulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.78);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .retroTunnelLoader,
+  .retroTunnelLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .retroTunnelLoader__ring,
+  .retroTunnelLoader__core {
+    opacity: 1;
+    animation: none;
+  }
+  .retroTunnelLoader__core {
+    transform: translate(-50%, -50%);
+  }
+}
+                          </style>
+                          <div
+                            dangerouslySetInnerHTML={
+                              Object {
+                                "__html": "<div class='retroTunnelLoader' role='status' aria-label='Loading'>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
+  <span class='retroTunnelLoader__core' aria-hidden='true'></span>
+</div>",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                      <div
+                        className="grid_item_title"
+                      >
+                        <p
+                          className="text bold"
+                          style={
+                            Object {
+                              "margin": 0,
+                            }
+                          }
+                        >
+                          Retro Tunnel
+                        </p>
+                      </div>
+                    </a>
+                  </div>
+                  <div
+                    className="grid_item "
+                    onClick={[Function]}
+                  >
+                    <a
                       href="/infinite_maze"
                       onClick={[Function]}
                       style={
@@ -9571,11 +10006,6 @@ exports[`Storyshots Loaders With Content 1`] = `
                           }
                         }
                       >
-                        <span
-                          className="loader_new_banner"
-                        >
-                          New
-                        </span>
                         <div
                           className="loader"
                         >
@@ -13583,6 +14013,19 @@ exports[`Storyshots Nav With Content 1`] = `
         Loader changelog
       </h2>
       <ol>
+        <li>
+          <a
+            href="/retro_tunnel"
+            onClick={[Function]}
+          >
+            Retro Tunnel
+          </a>
+          <time
+            dateTime="2026-12-06"
+          >
+            6 Dec 2026
+          </time>
+        </li>
         <li>
           <a
             href="/infinite_maze"

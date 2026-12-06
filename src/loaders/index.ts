@@ -28,6 +28,7 @@ import text_loader from './individual/text'
 import liquid_loader from './individual/liquid'
 import pixel_dissolve_loader from './individual/pixel_dissolve'
 import infinite_maze_loader from './individual/infinite_maze'
+import retro_tunnel_loader from './individual/retro_tunnel'
 
 // Formatting for css loader objects
 /* {
@@ -83,6 +84,7 @@ const loaders: Loader[] = [
   liquid_loader,
   pixel_dissolve_loader,
   infinite_maze_loader,
+  retro_tunnel_loader,
 ]
 
 export default loaders
