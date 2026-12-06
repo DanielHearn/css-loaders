@@ -49,6 +49,19 @@ exports[`Storyshots App With Content 1`] = `
         <ol>
           <li>
             <a
+              href="#/circular_pixel_dissolve"
+              onClick={[Function]}
+            >
+              Circular Pixel Dissolve
+            </a>
+            <time
+              dateTime="2026-12-06"
+            >
+              6 Dec 2026
+            </time>
+          </li>
+          <li>
+            <a
               href="#/retro_tunnel"
               onClick={[Function]}
             >
@@ -555,6 +568,162 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
+                                href="#/circular_pixel_dissolve"
+                                onClick={[Function]}
+                                style={
+                                  Object {
+                                    "margin": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="loader_container"
+                                  style={
+                                    Object {
+                                      "alignItems": "center",
+                                      "background": "#b94f87",
+                                      "display": "flex",
+                                      "flex": "1",
+                                      "height": "10em",
+                                      "justifyContent": "center",
+                                    }
+                                  }
+                                >
+                                  <span
+                                    className="loader_new_banner"
+                                  >
+                                    New
+                                  </span>
+                                  <div
+                                    className="loader"
+                                  >
+                                    <style>
+                                      .circularPixelDissolveLoader {
+  width: 5em;
+  height: 5em;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  gap: 0.1em;
+}
+.circularPixelDissolveLoader span {
+  background: white;
+  border-radius: 0.08em;
+  animation: circularPixelDissolveRipple 2.4s ease-in-out infinite;
+}
+.circularPixelDissolveLoader span:nth-child(1),
+.circularPixelDissolveLoader span:nth-child(2),
+.circularPixelDissolveLoader span:nth-child(6),
+.circularPixelDissolveLoader span:nth-child(7),
+.circularPixelDissolveLoader span:nth-child(8),
+.circularPixelDissolveLoader span:nth-child(14),
+.circularPixelDissolveLoader span:nth-child(36),
+.circularPixelDissolveLoader span:nth-child(42),
+.circularPixelDissolveLoader span:nth-child(43),
+.circularPixelDissolveLoader span:nth-child(44),
+.circularPixelDissolveLoader span:nth-child(48),
+.circularPixelDissolveLoader span:nth-child(49) {
+  visibility: hidden;
+}
+.circularPixelDissolveLoader span:nth-child(25) {
+  animation-delay: 0s;
+}
+.circularPixelDissolveLoader span:nth-child(17),
+.circularPixelDissolveLoader span:nth-child(18),
+.circularPixelDissolveLoader span:nth-child(19),
+.circularPixelDissolveLoader span:nth-child(24),
+.circularPixelDissolveLoader span:nth-child(26),
+.circularPixelDissolveLoader span:nth-child(31),
+.circularPixelDissolveLoader span:nth-child(32),
+.circularPixelDissolveLoader span:nth-child(33) {
+  animation-delay: 0.12s;
+}
+.circularPixelDissolveLoader span:nth-child(9),
+.circularPixelDissolveLoader span:nth-child(10),
+.circularPixelDissolveLoader span:nth-child(11),
+.circularPixelDissolveLoader span:nth-child(12),
+.circularPixelDissolveLoader span:nth-child(13),
+.circularPixelDissolveLoader span:nth-child(16),
+.circularPixelDissolveLoader span:nth-child(20),
+.circularPixelDissolveLoader span:nth-child(23),
+.circularPixelDissolveLoader span:nth-child(27),
+.circularPixelDissolveLoader span:nth-child(30),
+.circularPixelDissolveLoader span:nth-child(34),
+.circularPixelDissolveLoader span:nth-child(37),
+.circularPixelDissolveLoader span:nth-child(38),
+.circularPixelDissolveLoader span:nth-child(39),
+.circularPixelDissolveLoader span:nth-child(40),
+.circularPixelDissolveLoader span:nth-child(41) {
+  animation-delay: 0.24s;
+}
+.circularPixelDissolveLoader span:nth-child(3),
+.circularPixelDissolveLoader span:nth-child(4),
+.circularPixelDissolveLoader span:nth-child(5),
+.circularPixelDissolveLoader span:nth-child(15),
+.circularPixelDissolveLoader span:nth-child(21),
+.circularPixelDissolveLoader span:nth-child(22),
+.circularPixelDissolveLoader span:nth-child(28),
+.circularPixelDissolveLoader span:nth-child(29),
+.circularPixelDissolveLoader span:nth-child(35),
+.circularPixelDissolveLoader span:nth-child(45),
+.circularPixelDissolveLoader span:nth-child(46),
+.circularPixelDissolveLoader span:nth-child(47) {
+  animation-delay: 0.36s;
+}
+@keyframes circularPixelDissolveRipple {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.2);
+    opacity: 0.12;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .circularPixelDissolveLoader span {
+    animation: none;
+  }
+}
+                                    </style>
+                                    <div
+                                      dangerouslySetInnerHTML={
+                                        Object {
+                                          "__html": "<div class='circularPixelDissolveLoader' role='status' aria-label='Loading'>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+</div>",
+                                        }
+                                      }
+                                    />
+                                  </div>
+                                </div>
+                                <div
+                                  className="grid_item_title"
+                                >
+                                  <p
+                                    className="text bold"
+                                    style={
+                                      Object {
+                                        "margin": 0,
+                                      }
+                                    }
+                                  >
+                                    Circular Pixel Dissolve
+                                  </p>
+                                </div>
+                              </a>
+                            </div>
+                            <div
+                              className="grid_item "
+                              onClick={[Function]}
+                            >
+                              <a
                                 href="#/retro_tunnel"
                                 onClick={[Function]}
                                 style={
@@ -826,11 +995,6 @@ exports[`Storyshots App With Content 1`] = `
                                     }
                                   }
                                 >
-                                  <span
-                                    className="loader_new_banner"
-                                  >
-                                    New
-                                  </span>
                                   <div
                                     className="loader"
                                   >
@@ -6039,6 +6203,162 @@ exports[`Storyshots LoaderSelection Element 1`] = `
           onClick={[Function]}
         >
           <a
+            href="/circular_pixel_dissolve"
+            onClick={[Function]}
+            style={
+              Object {
+                "margin": 0,
+              }
+            }
+          >
+            <div
+              className="loader_container"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "background": "#b94f87",
+                  "display": "flex",
+                  "flex": "1",
+                  "height": "10em",
+                  "justifyContent": "center",
+                }
+              }
+            >
+              <span
+                className="loader_new_banner"
+              >
+                New
+              </span>
+              <div
+                className="loader"
+              >
+                <style>
+                  .circularPixelDissolveLoader {
+  width: 5em;
+  height: 5em;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  gap: 0.1em;
+}
+.circularPixelDissolveLoader span {
+  background: white;
+  border-radius: 0.08em;
+  animation: circularPixelDissolveRipple 2.4s ease-in-out infinite;
+}
+.circularPixelDissolveLoader span:nth-child(1),
+.circularPixelDissolveLoader span:nth-child(2),
+.circularPixelDissolveLoader span:nth-child(6),
+.circularPixelDissolveLoader span:nth-child(7),
+.circularPixelDissolveLoader span:nth-child(8),
+.circularPixelDissolveLoader span:nth-child(14),
+.circularPixelDissolveLoader span:nth-child(36),
+.circularPixelDissolveLoader span:nth-child(42),
+.circularPixelDissolveLoader span:nth-child(43),
+.circularPixelDissolveLoader span:nth-child(44),
+.circularPixelDissolveLoader span:nth-child(48),
+.circularPixelDissolveLoader span:nth-child(49) {
+  visibility: hidden;
+}
+.circularPixelDissolveLoader span:nth-child(25) {
+  animation-delay: 0s;
+}
+.circularPixelDissolveLoader span:nth-child(17),
+.circularPixelDissolveLoader span:nth-child(18),
+.circularPixelDissolveLoader span:nth-child(19),
+.circularPixelDissolveLoader span:nth-child(24),
+.circularPixelDissolveLoader span:nth-child(26),
+.circularPixelDissolveLoader span:nth-child(31),
+.circularPixelDissolveLoader span:nth-child(32),
+.circularPixelDissolveLoader span:nth-child(33) {
+  animation-delay: 0.12s;
+}
+.circularPixelDissolveLoader span:nth-child(9),
+.circularPixelDissolveLoader span:nth-child(10),
+.circularPixelDissolveLoader span:nth-child(11),
+.circularPixelDissolveLoader span:nth-child(12),
+.circularPixelDissolveLoader span:nth-child(13),
+.circularPixelDissolveLoader span:nth-child(16),
+.circularPixelDissolveLoader span:nth-child(20),
+.circularPixelDissolveLoader span:nth-child(23),
+.circularPixelDissolveLoader span:nth-child(27),
+.circularPixelDissolveLoader span:nth-child(30),
+.circularPixelDissolveLoader span:nth-child(34),
+.circularPixelDissolveLoader span:nth-child(37),
+.circularPixelDissolveLoader span:nth-child(38),
+.circularPixelDissolveLoader span:nth-child(39),
+.circularPixelDissolveLoader span:nth-child(40),
+.circularPixelDissolveLoader span:nth-child(41) {
+  animation-delay: 0.24s;
+}
+.circularPixelDissolveLoader span:nth-child(3),
+.circularPixelDissolveLoader span:nth-child(4),
+.circularPixelDissolveLoader span:nth-child(5),
+.circularPixelDissolveLoader span:nth-child(15),
+.circularPixelDissolveLoader span:nth-child(21),
+.circularPixelDissolveLoader span:nth-child(22),
+.circularPixelDissolveLoader span:nth-child(28),
+.circularPixelDissolveLoader span:nth-child(29),
+.circularPixelDissolveLoader span:nth-child(35),
+.circularPixelDissolveLoader span:nth-child(45),
+.circularPixelDissolveLoader span:nth-child(46),
+.circularPixelDissolveLoader span:nth-child(47) {
+  animation-delay: 0.36s;
+}
+@keyframes circularPixelDissolveRipple {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.2);
+    opacity: 0.12;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .circularPixelDissolveLoader span {
+    animation: none;
+  }
+}
+                </style>
+                <div
+                  dangerouslySetInnerHTML={
+                    Object {
+                      "__html": "<div class='circularPixelDissolveLoader' role='status' aria-label='Loading'>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+</div>",
+                    }
+                  }
+                />
+              </div>
+            </div>
+            <div
+              className="grid_item_title"
+            >
+              <p
+                className="text bold"
+                style={
+                  Object {
+                    "margin": 0,
+                  }
+                }
+              >
+                Circular Pixel Dissolve
+              </p>
+            </div>
+          </a>
+        </div>
+        <div
+          className="grid_item "
+          onClick={[Function]}
+        >
+          <a
             href="/retro_tunnel"
             onClick={[Function]}
             style={
@@ -6310,11 +6630,6 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 }
               }
             >
-              <span
-                className="loader_new_banner"
-              >
-                New
-              </span>
               <div
                 className="loader"
               >
@@ -9567,6 +9882,162 @@ exports[`Storyshots Loaders With Content 1`] = `
                     onClick={[Function]}
                   >
                     <a
+                      href="/circular_pixel_dissolve"
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "margin": 0,
+                        }
+                      }
+                    >
+                      <div
+                        className="loader_container"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "background": "#b94f87",
+                            "display": "flex",
+                            "flex": "1",
+                            "height": "10em",
+                            "justifyContent": "center",
+                          }
+                        }
+                      >
+                        <span
+                          className="loader_new_banner"
+                        >
+                          New
+                        </span>
+                        <div
+                          className="loader"
+                        >
+                          <style>
+                            .circularPixelDissolveLoader {
+  width: 5em;
+  height: 5em;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  gap: 0.1em;
+}
+.circularPixelDissolveLoader span {
+  background: white;
+  border-radius: 0.08em;
+  animation: circularPixelDissolveRipple 2.4s ease-in-out infinite;
+}
+.circularPixelDissolveLoader span:nth-child(1),
+.circularPixelDissolveLoader span:nth-child(2),
+.circularPixelDissolveLoader span:nth-child(6),
+.circularPixelDissolveLoader span:nth-child(7),
+.circularPixelDissolveLoader span:nth-child(8),
+.circularPixelDissolveLoader span:nth-child(14),
+.circularPixelDissolveLoader span:nth-child(36),
+.circularPixelDissolveLoader span:nth-child(42),
+.circularPixelDissolveLoader span:nth-child(43),
+.circularPixelDissolveLoader span:nth-child(44),
+.circularPixelDissolveLoader span:nth-child(48),
+.circularPixelDissolveLoader span:nth-child(49) {
+  visibility: hidden;
+}
+.circularPixelDissolveLoader span:nth-child(25) {
+  animation-delay: 0s;
+}
+.circularPixelDissolveLoader span:nth-child(17),
+.circularPixelDissolveLoader span:nth-child(18),
+.circularPixelDissolveLoader span:nth-child(19),
+.circularPixelDissolveLoader span:nth-child(24),
+.circularPixelDissolveLoader span:nth-child(26),
+.circularPixelDissolveLoader span:nth-child(31),
+.circularPixelDissolveLoader span:nth-child(32),
+.circularPixelDissolveLoader span:nth-child(33) {
+  animation-delay: 0.12s;
+}
+.circularPixelDissolveLoader span:nth-child(9),
+.circularPixelDissolveLoader span:nth-child(10),
+.circularPixelDissolveLoader span:nth-child(11),
+.circularPixelDissolveLoader span:nth-child(12),
+.circularPixelDissolveLoader span:nth-child(13),
+.circularPixelDissolveLoader span:nth-child(16),
+.circularPixelDissolveLoader span:nth-child(20),
+.circularPixelDissolveLoader span:nth-child(23),
+.circularPixelDissolveLoader span:nth-child(27),
+.circularPixelDissolveLoader span:nth-child(30),
+.circularPixelDissolveLoader span:nth-child(34),
+.circularPixelDissolveLoader span:nth-child(37),
+.circularPixelDissolveLoader span:nth-child(38),
+.circularPixelDissolveLoader span:nth-child(39),
+.circularPixelDissolveLoader span:nth-child(40),
+.circularPixelDissolveLoader span:nth-child(41) {
+  animation-delay: 0.24s;
+}
+.circularPixelDissolveLoader span:nth-child(3),
+.circularPixelDissolveLoader span:nth-child(4),
+.circularPixelDissolveLoader span:nth-child(5),
+.circularPixelDissolveLoader span:nth-child(15),
+.circularPixelDissolveLoader span:nth-child(21),
+.circularPixelDissolveLoader span:nth-child(22),
+.circularPixelDissolveLoader span:nth-child(28),
+.circularPixelDissolveLoader span:nth-child(29),
+.circularPixelDissolveLoader span:nth-child(35),
+.circularPixelDissolveLoader span:nth-child(45),
+.circularPixelDissolveLoader span:nth-child(46),
+.circularPixelDissolveLoader span:nth-child(47) {
+  animation-delay: 0.36s;
+}
+@keyframes circularPixelDissolveRipple {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.2);
+    opacity: 0.12;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .circularPixelDissolveLoader span {
+    animation: none;
+  }
+}
+                          </style>
+                          <div
+                            dangerouslySetInnerHTML={
+                              Object {
+                                "__html": "<div class='circularPixelDissolveLoader' role='status' aria-label='Loading'>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+</div>",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                      <div
+                        className="grid_item_title"
+                      >
+                        <p
+                          className="text bold"
+                          style={
+                            Object {
+                              "margin": 0,
+                            }
+                          }
+                        >
+                          Circular Pixel Dissolve
+                        </p>
+                      </div>
+                    </a>
+                  </div>
+                  <div
+                    className="grid_item "
+                    onClick={[Function]}
+                  >
+                    <a
                       href="/retro_tunnel"
                       onClick={[Function]}
                       style={
@@ -9838,11 +10309,6 @@ exports[`Storyshots Loaders With Content 1`] = `
                           }
                         }
                       >
-                        <span
-                          className="loader_new_banner"
-                        >
-                          New
-                        </span>
                         <div
                           className="loader"
                         >
@@ -14013,6 +14479,19 @@ exports[`Storyshots Nav With Content 1`] = `
         Loader changelog
       </h2>
       <ol>
+        <li>
+          <a
+            href="/circular_pixel_dissolve"
+            onClick={[Function]}
+          >
+            Circular Pixel Dissolve
+          </a>
+          <time
+            dateTime="2026-12-06"
+          >
+            6 Dec 2026
+          </time>
+        </li>
         <li>
           <a
             href="/retro_tunnel"
