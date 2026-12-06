@@ -12533,7 +12533,6 @@ exports[`Storyshots Loaders With Content 1`] = `
             >
               <button
                 className="button primary"
-                on={true}
                 title="Open CodePen Editor"
               >
                 CodePen 
