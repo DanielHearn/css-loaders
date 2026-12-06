@@ -1,4 +1,3 @@
-// @flow
 
 export const ScreenTypes = {
   SMALL_SCREEN: 'SMALL_SCREEN',

@@ -1,11 +1,9 @@
-// @flow
 
 import React from 'react';
-import type {Node} from 'react'
 import './scrollBox.scss';
 
 type Props = {
-  children: Node,
+  children: React.ReactNode,
   x?: boolean,
   y?: boolean
 }

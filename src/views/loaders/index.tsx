@@ -1,7 +1,5 @@
-// @flow
 
 import React from 'react';
-import type { Node } from 'react'
 import {
   useRouteMatch,
   Redirect 
@@ -24,7 +22,7 @@ import './loaders.scss'
 import { TiMediaPlay, TiCode, TiThSmall } from "react-icons/ti";
 
 type Props = {
-  screen: $Values<typeof ScreenTypes>,
+  screen: (typeof ScreenTypes)[keyof typeof ScreenTypes],
   reduceMotion?: boolean,
   onToggleReducedMotion?: (reduceMotion: boolean) => void,
 }
@@ -53,8 +51,8 @@ export default function Loaders({
   screen = ScreenTypes.LARGE_SCREEN,
   reduceMotion = false,
   onToggleReducedMotion,
-} : Props) : Node {
-  const loaderMatch = useRouteMatch('/:loaderName');
+} : Props) : JSX.Element {
+  const loaderMatch = useRouteMatch<{ loaderName: string }>('/:loaderName');
   let loaderName = 'square'
   if (loaderMatch) {
     loaderName = loaderMatch.params.loaderName;
@@ -165,7 +163,7 @@ export default function Loaders({
     }
   } else {
     return (
-      <Redirect url="/square"/>
+      <Redirect to="/square"/>
     );
   }
 }

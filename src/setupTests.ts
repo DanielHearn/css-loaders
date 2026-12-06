@@ -8,10 +8,15 @@ import Adapter from 'enzyme-adapter-react-16';
 
 configure({ adapter: new Adapter() });
 
-window.matchMedia = window.matchMedia || function() {
+window.matchMedia = window.matchMedia || function(): MediaQueryList {
   return {
     matches : false,
+    media: '',
+    onchange: null,
     addListener : function() {},
-    removeListener: function() {}
-  };
+    removeListener: function() {},
+    addEventListener: function() {},
+    removeEventListener: function() {},
+    dispatchEvent: function() { return false }
+  } as MediaQueryList;
 };

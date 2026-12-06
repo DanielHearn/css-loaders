@@ -1,4 +1,3 @@
-// @flow
 
 import React, { Suspense, useEffect, useState } from 'react'
 import { HashRouter as Router, Switch, Route, Redirect } from 'react-router-dom'
@@ -37,7 +36,7 @@ function AppWrapper() {
   )
 }
 
-function App({ screen, setSmallScreen, setMediumScreen, setLargeScreen }) {
+function App({ screen, setSmallScreen, setMediumScreen, setLargeScreen }: any) {
   const queryMatches = useMedia({ queries: mediaQueries })
   const [reduceMotion, setReduceMotion] = useState(false)
 

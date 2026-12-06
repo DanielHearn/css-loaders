@@ -6,4 +6,4 @@ export default {
   component: Loaders,
 };
 
-export const WithContent = () => <Loaders/>;
+export const WithContent = () => <Loaders screen="LARGE_SCREEN" />;

@@ -1,4 +1,4 @@
-import {slugify, unslugify, capitaliseWords, capitaliseAll, shadeColor, copyToClipboard } from './index.js'
+import {slugify, unslugify, capitaliseWords, capitaliseAll } from './index'
 
 test('Helpers slugify', () => {
   const text = 'Some example Text'

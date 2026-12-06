@@ -1,16 +1,15 @@
-// @flow
 
 import React from 'react';
-import type {Node} from 'react'
 import './gridItem.scss';
 
 type ItemProps = {
-  children: Node,
-  active: boolean
+  children: React.ReactNode,
+  active?: boolean,
+  [key: string]: unknown
 }
 
 type TitleProps = {
-  children: Node
+  children: React.ReactNode
 }
 
 export default function GridItem({

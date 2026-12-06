@@ -1,7 +1,5 @@
-// @flow
 
 import React, {useState, useEffect} from 'react';
-import type {Node} from 'react'
 import './tabs.scss';
 
 import { slugify } from './../../helpers'
@@ -9,11 +7,11 @@ import { slugify } from './../../helpers'
 type TabItem = {
   id: string,
   name: string,
-  content: Node
+  content: React.ReactNode
 }
 
 type Props = {
-  tabs: Array<TabItem>
+  tabs: TabItem[]
 }
 
 export default function Tabs({

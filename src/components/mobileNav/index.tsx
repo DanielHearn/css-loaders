@@ -1,19 +1,17 @@
-// @flow
 
 import React, {useState, useEffect} from 'react';
-import type {Node} from 'react'
 import './mobileNav.scss';
 
 type TabItem = {
-  icon: Node,
+  icon: React.ReactNode,
   id: string,
   name: string,
-  content: Node
+  content: React.ReactNode
 }
 
 type Props = {
-  tabs: Array<TabItem>,
-  defaultTab: ?TabItem
+  tabs: TabItem[],
+  defaultTab?: TabItem | null
 }
 
 export default function MobileNav({

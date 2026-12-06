@@ -1,4 +1,3 @@
-// @flow
 
 import React, { useRef } from 'react';
 import Button from './../../components/button'
@@ -32,7 +31,7 @@ export default function CodeContainer({language, code, link} : {language: string
           }}>
         <Button type="primary" title={`Copy ${capitaliseAll(language)}`}><FaRegClipboard/></Button>
       </CopyToClipboard>
-      {link && <a href={link} target='_blank' rel="noopener noreferrer" className='code_codepen'><Button type="primary" title="Open CodePen Editor" on>CodePen <FaExternalLinkAlt/></Button></a>}
+      {link && <a href={link} target='_blank' rel="noopener noreferrer" className='code_codepen'><Button type="primary" title="Open CodePen Editor">CodePen <FaExternalLinkAlt/></Button></a>}
     </div>
     <div className="content_container" ref={textAreaRef}>
       <SyntaxHighlighter language={language} style={prism} className="code_block">

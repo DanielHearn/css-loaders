@@ -1,19 +1,17 @@
-// @flow
 
 import React, { useState, useRef, useEffect } from 'react'
-import type { Node } from 'react'
 
 import Grid from './../grid'
 import SearchForm from './../searchForm'
 import './filteredGrid.scss'
 
 type Props<T> = {
-  items: Array<T>,
+  items: T[],
   columns?: number,
   searchPlaceholder?: string,
-  noMatchElement?: Node,
+  noMatchElement?: React.ReactNode,
   matchFunction?: (searchText: string, item: T) => boolean,
-  renderFunction?: (item: T) => Node,
+  renderFunction?: (item: T) => React.ReactNode,
 }
 
 export default function FilteredGrid({
@@ -24,7 +22,7 @@ export default function FilteredGrid({
   matchFunction = (searchText: string, item: string): boolean => {
     return searchText === '' || item.toLowerCase().includes(searchText.toLowerCase())
   },
-  renderFunction = (item: string): Node => <li>{item}</li>,
+  renderFunction = (item: string): React.ReactNode => <li>{item}</li>,
 }: Props<any>) {
   const [matchedItems, setMatchedItems] = useState(items)
   const inputColumns = columns <= 3 ? columns : 3
@@ -35,7 +33,7 @@ export default function FilteredGrid({
   }
 
   function filterItems(searchText: string): void {
-    const matchingItems = items.filter((item: Node): boolean => matchFunction(searchText, item))
+    const matchingItems = items.filter((item: React.ReactNode): boolean => matchFunction(searchText, item))
 
     setMatchedItems(matchingItems)
   }
@@ -66,7 +64,7 @@ export default function FilteredGrid({
         {matchedItems.length ? (
           <Grid
             columns={columns}
-            items={matchedItems.map((item: Node): Node => renderFunction(item))}
+            items={matchedItems.map((item: React.ReactNode): React.ReactNode => renderFunction(item))}
           />
         ) : (
           <Grid columns={columns} items={[noMatchElement]} />

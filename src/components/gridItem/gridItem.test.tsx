@@ -40,7 +40,7 @@ test('GridItemTitle mouseEnter and mouseLeave', () => {
   const content = <p>Content</p>
   const enterFunction = jest.fn()
   const leaveFunction = jest.fn()
-  const gridItem = shallow(<GridItem onMouseEnter={enterFunction} onMouseLeave={leaveFunction}onMouseLeave={leaveFunction}>{content}</GridItem>);
+  const gridItem = shallow(<GridItem onMouseEnter={enterFunction} onMouseLeave={leaveFunction}>{content}</GridItem>);
   gridItem.simulate("mouseenter");
   expect(enterFunction).toBeCalledTimes(1)
   expect(leaveFunction).toBeCalledTimes(0)

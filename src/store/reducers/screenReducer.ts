@@ -1,13 +1,12 @@
-// @flow
 
 import ActionTypes, { ScreenTypes } from '../actions'
 
 type stateType = {
-  screen: $Values<typeof ScreenTypes>
+  screen: (typeof ScreenTypes)[keyof typeof ScreenTypes]
 }
 
 type actionType = {
-  type: $Values<typeof ScreenTypes>
+  type: (typeof ScreenTypes)[keyof typeof ScreenTypes]
 }
 
 const initialState = {screen: ActionTypes.SMALL_SCREEN}

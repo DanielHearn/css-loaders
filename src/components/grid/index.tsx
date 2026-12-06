@@ -1,12 +1,10 @@
-// @flow
 
 import React from 'react';
-import type {Node} from 'react'
 import './grid.scss';
 
 type Props = {
-  items: Array<Node>,
-  columns: number
+  items: React.ReactNode[],
+  columns?: number
 }
 
 export default function Grid({

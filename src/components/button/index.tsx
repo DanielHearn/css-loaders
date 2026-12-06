@@ -1,12 +1,11 @@
-// @flow
 
 import React from 'react';
-import type {Node} from 'react'
 import './button.scss';
 
 type Props = {
-  type: 'primary',
-  children: Node
+  type?: 'primary',
+  children?: React.ReactNode,
+  [key: string]: unknown
 }
 
 export default function Button({

@@ -1,4 +1,3 @@
-// @flow
 
 import square_loader from './individual/square'
 import hearbeat_loader from './individual/heartbeat'
@@ -45,6 +44,8 @@ export type Loader = {
   name: string,
   date: string,
   color: string,
+  key: string,
+  link?: string,
   code: {
     html: string,
     css: string,
@@ -52,7 +53,7 @@ export type Loader = {
   },
 }
 
-const loaders: Array<Loader> = [
+const loaders: Loader[] = [
   square_loader,
   square_plus_loader,
   hearbeat_loader,

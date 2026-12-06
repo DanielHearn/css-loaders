@@ -1,7 +1,5 @@
-// @flow
 
 import React, { useState } from 'react';
-import type { Node } from 'react'
 import { Link } from 'react-router-dom'
 import loaders from '../../loaders'
 import './nav.scss';
@@ -10,7 +8,7 @@ const loaderChangelog = loaders.slice().sort((a, b) =>
   b.date.localeCompare(a.date) || a.name.localeCompare(b.name)
 )
 
-export default function Nav(): Node {
+export default function Nav(): JSX.Element {
   const [changelogOpen, setChangelogOpen] = useState(false)
 
   return (
