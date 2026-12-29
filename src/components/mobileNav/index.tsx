@@ -1,5 +1,5 @@
 
-import React, {useState, useEffect} from 'react';
+import React, {useState} from 'react';
 import './mobileNav.scss';
 
 type TabItem = {
@@ -18,13 +18,9 @@ export default function MobileNav({
   tabs,
   defaultTab = null
 } : Props) {
-  const [activeTab, setActiveTab] = useState(defaultTab || tabs[0])
-
-  useEffect(() => {
-    if (!tabs.filter(tab => tab.id === activeTab.id).length) {
-      setActiveTab(tabs[0])
-    }
-  }, [tabs, activeTab.id])
+  // Only the id is kept, so the active tab's content always comes from the latest tabs passed in.
+  const [activeId, setActiveId] = useState((defaultTab || tabs[0]).id)
+  const activeTab = tabs.find(tab => tab.id === activeId) || tabs[0]
 
   return (
     <div className="mobile_nav_container">
@@ -37,7 +33,7 @@ export default function MobileNav({
             <button 
               className={`mobile_nav_tab ${tab.id === activeTab.id ? 'active' : ''}`}
               key={tab.id}
-              onClick={() => {setActiveTab(tab)}}
+              onClick={() => {setActiveId(tab.id)}}
               >
               <div className="mobile_nav_tab_icon">
                 {tab.icon}

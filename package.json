@@ -3,10 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
+    "@codemirror/commands": "^6.0.0",
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-html": "^6.4.12",
+    "@codemirror/lang-less": "^6.0.2",
+    "@codemirror/lang-sass": "^6.0.2",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.5",
     "@storybook/addon-storyshots": "6.5.16",
     "@testing-library/jest-dom": "^4.2.4",
     "@testing-library/react": "^9.3.2",
     "@testing-library/user-event": "^7.1.2",
+    "codemirror": "^6.0.2",
+    "less": "^4.9.1",
     "react": "^16.13.1",
     "react-app-polyfill": "^1.0.6",
     "react-copy-to-clipboard": "^5.0.2",
@@ -16,11 +25,10 @@
     "react-redux": "^7.2.0",
     "react-router-dom": "^5.2.0",
     "react-scripts": "5.0.1",
-    "react-syntax-highlighter": "^12.2.1",
     "react-test-renderer": "^16.13.1",
     "react-toastify": "8.0.0",
     "redux": "^4.0.5",
-    "sass": "^1.54.5",
+    "sass": "^1.109.0",
     "source-map-explorer": "^2.4.2"
   },
   "homepage": "https://danielhearn.co.uk/css-loaders/",
@@ -65,11 +73,11 @@
     "@types/react-dom": "16.9.0",
     "@types/react-redux": "7.1.25",
     "@types/react-router-dom": "5.3.3",
-    "@types/react-syntax-highlighter": "13.5.2",
     "@types/react-test-renderer": "16.9.7",
     "cypress": "^4.9.0",
     "enzyme": "^3.11.0",
     "enzyme-adapter-react-16": "^1.15.2",
+    "postcss": "^8",
     "react-testing-library": "^8.0.1",
     "typescript": "~4.9.5"
   },
@@ -77,5 +85,11 @@
     "@babel/helper-plugin-utils": "7.29.17",
     "@types/react": "16.9.35",
     "@types/react-dom": "16.9.0"
+  },
+  "jest": {
+    "transformIgnorePatterns": [
+      "[/\\\\]node_modules[/\\\\](?!(@codemirror|@lezer|@marijn|codemirror|crelt|style-mod|w3c-keyname|less|parse-node-version|copy-anything|is-what)[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$",
+      "^.+\\.module\\.(css|sass|scss)$"
+    ]
   }
 }

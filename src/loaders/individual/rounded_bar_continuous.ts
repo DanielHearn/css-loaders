@@ -5,7 +5,7 @@ const loader = {
   link: 'https://codepen.io/danhearn/pen/eYbdOvp',
   color: '#dec154',
   code: {
-    html: `<div class="roundedBarContinuousLoader" role='status' aria-label='Loading'>
+    html: `<div class="roundedBarContinuousLoader" role="status" aria-label="Loading">
   <div class="roundedBarContinuousLoader__bar"></div>
   <div class="roundedBarContinuousLoader__bar"></div>
   <div class="roundedBarContinuousLoader__bar"></div>
@@ -101,6 +101,102 @@ $roundedBarContinuousLoaderColor: #fefefe;
   }
   .roundedBarContinuousLoader__bar { width: 100% !important; left: 0 !important; transform: none !important; }
 }`,
+    sass: `@use "sass:math"
+
+$roundedBarContinuousLoaderTiming: 1.75s
+$roundedBarContinuousLoaderHeight: 1.5em
+$roundedBarContinuousLoaderMaxWidth: 10em
+$roundedBarContinuousLoaderColor: #fefefe
+
+.roundedBarContinuousLoader
+  width: $roundedBarContinuousLoaderMaxWidth
+  border: 0.25em solid $roundedBarContinuousLoaderColor
+  border-radius: 16px
+  overflow: hidden
+  position: relative
+  height: $roundedBarContinuousLoaderHeight
+  .roundedBarContinuousLoader__bar
+    position: absolute
+    top: 0
+    left: -($roundedBarContinuousLoaderMaxWidth * 0.30)
+    width: 25%
+    height: 104%
+    height: $roundedBarContinuousLoaderHeight
+    background: $roundedBarContinuousLoaderColor
+    animation: roundedBarContinuousLoaderAnim $roundedBarContinuousLoaderTiming infinite linear
+    transform-origin: 0% 50%
+    &:nth-child(1)
+      animation-delay: math.div($roundedBarContinuousLoaderTiming, 3)
+    &:nth-child(2)
+      animation-delay: math.div($roundedBarContinuousLoaderTiming, 3) * 2
+
+@keyframes roundedBarContinuousLoaderAnim
+  0%
+    transform: translateX(0)
+  100%
+    transform: translateX($roundedBarContinuousLoaderMaxWidth * 1.35)
+
+@media (prefers-reduced-motion: reduce)
+  .roundedBarContinuousLoader,
+  .roundedBarContinuousLoader *
+    animation: none !important
+    transition: none !important
+  .roundedBarContinuousLoader__bar
+    width: 100% !important
+    left: 0 !important
+    transform: none !important`,
+    less: `@roundedBarContinuousLoaderTiming: 1.75s;
+@roundedBarContinuousLoaderHeight: 1.5em;
+@roundedBarContinuousLoaderMaxWidth: 10em;
+@roundedBarContinuousLoaderColor: #fefefe;
+
+.roundedBarContinuousLoader {
+  width: @roundedBarContinuousLoaderMaxWidth;
+  border: 0.25em solid @roundedBarContinuousLoaderColor;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  height: @roundedBarContinuousLoaderHeight;
+  .roundedBarContinuousLoader__bar {
+    position: absolute;
+    top: 0;
+    left: -(@roundedBarContinuousLoaderMaxWidth * 0.30);
+    width: 25%;
+    height: 104%;
+    height: @roundedBarContinuousLoaderHeight;
+    background: @roundedBarContinuousLoaderColor;
+    animation: roundedBarContinuousLoaderAnim @roundedBarContinuousLoaderTiming infinite linear;
+    transform-origin: 0% 50%;
+    &:nth-child(1) {
+      animation-delay: (@roundedBarContinuousLoaderTiming / 3);
+    }
+    &:nth-child(2) {
+      animation-delay: (@roundedBarContinuousLoaderTiming / 3) * 2;
+    }
+  }
+}
+
+@keyframes roundedBarContinuousLoaderAnim {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(@roundedBarContinuousLoaderMaxWidth * 1.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roundedBarContinuousLoader,
+  .roundedBarContinuousLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .roundedBarContinuousLoader__bar {
+    width: 100% !important;
+    left: 0 !important;
+    transform: none !important;
+  }
+}`
   },
 }
 export default loader

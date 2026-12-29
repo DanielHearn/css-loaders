@@ -49,6 +49,19 @@ exports[`Storyshots App With Content 1`] = `
         <ol>
           <li>
             <a
+              href="#/bounce"
+              onClick={[Function]}
+            >
+              Bounce
+            </a>
+            <time
+              dateTime="2026-12-29"
+            >
+              29 Dec 2026
+            </time>
+          </li>
+          <li>
+            <a
               href="#/circular_pixel_dissolve"
               onClick={[Function]}
             >
@@ -568,6 +581,131 @@ exports[`Storyshots App With Content 1`] = `
                               onClick={[Function]}
                             >
                               <a
+                                href="#/bounce"
+                                onClick={[Function]}
+                                style={
+                                  Object {
+                                    "margin": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="loader_container"
+                                  style={
+                                    Object {
+                                      "alignItems": "center",
+                                      "background": "#e8a33d",
+                                      "display": "flex",
+                                      "flex": "1",
+                                      "height": "10em",
+                                      "justifyContent": "center",
+                                    }
+                                  }
+                                >
+                                  <span
+                                    className="loader_new_banner"
+                                  >
+                                    New
+                                  </span>
+                                  <div
+                                    className="loader"
+                                  >
+                                    <style>
+                                      .bounceLoader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 5.6em;
+  height: 3em;
+  margin: 0 auto;
+}
+.bounceLoader__dot {
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 50%;
+  background-color: white;
+  transform-origin: 50% 100%;
+  animation: bounceAnim 1.2s infinite;
+}
+.bounceLoader__dot:nth-child(1) {
+  animation-delay: 0s;
+}
+.bounceLoader__dot:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.bounceLoader__dot:nth-child(3) {
+  animation-delay: 0.24s;
+}
+.bounceLoader__dot:nth-child(4) {
+  animation-delay: 0.36s;
+}
+@keyframes bounceAnim {
+  0% {
+    transform: translateY(0) scale(1, 1);
+  }
+  12% {
+    transform: translateY(0) scale(1.15, 0.85);
+  }
+  35% {
+    transform: translateY(-2.2em) scale(0.93, 1.07);
+  }
+  55% {
+    transform: translateY(0) scale(1.1, 0.9);
+  }
+  68% {
+    transform: translateY(-0.6em) scale(1, 1);
+  }
+  80% {
+    transform: translateY(0) scale(1.03, 0.97);
+  }
+  88%, 100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bounceLoader,
+  .bounceLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                                    </style>
+                                    <div
+                                      dangerouslySetInnerHTML={
+                                        Object {
+                                          "__html": "<div class=\\"bounceLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+</div>",
+                                        }
+                                      }
+                                    />
+                                  </div>
+                                </div>
+                                <div
+                                  className="grid_item_title"
+                                >
+                                  <p
+                                    className="text bold"
+                                    style={
+                                      Object {
+                                        "margin": 0,
+                                      }
+                                    }
+                                  >
+                                    Bounce
+                                  </p>
+                                </div>
+                              </a>
+                            </div>
+                            <div
+                              className="grid_item "
+                              onClick={[Function]}
+                            >
+                              <a
                                 href="#/circular_pixel_dissolve"
                                 onClick={[Function]}
                                 style={
@@ -689,14 +827,56 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='circularPixelDissolveLoader' role='status' aria-label='Loading'>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+                                          "__html": "<div class=\\"circularPixelDissolveLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
 </div>",
                                         }
                                       }
@@ -834,13 +1014,13 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='retroTunnelLoader' role='status' aria-label='Loading'>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__core' aria-hidden='true'></span>
+                                          "__html": "<div class=\\"retroTunnelLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__core\\" aria-hidden=\\"true\\"></span>
 </div>",
                                         }
                                       }
@@ -889,11 +1069,6 @@ exports[`Storyshots App With Content 1`] = `
                                     }
                                   }
                                 >
-                                  <span
-                                    className="loader_new_banner"
-                                  >
-                                    New
-                                  </span>
                                   <div
                                     className="loader"
                                   >
@@ -942,10 +1117,17 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='infiniteMazeLoader' role='status' aria-label='Loading'>
-  <svg class='infiniteMazeLoader__svg' viewBox='0 0 100 100' aria-hidden='true'>
-    <path class='infiniteMazeLoader__track' d='M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86' />
-    <path class='infiniteMazeLoader__trace' pathLength='100' d='M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86' />
+                                          "__html": "<div class=\\"infiniteMazeLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <svg class=\\"infiniteMazeLoader__svg\\" viewBox=\\"0 0 100 100\\" aria-hidden=\\"true\\">
+    <path
+      class=\\"infiniteMazeLoader__track\\"
+      d=\\"M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86\\"
+    />
+    <path
+      class=\\"infiniteMazeLoader__trace\\"
+      pathLength=\\"100\\"
+      d=\\"M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86\\"
+    />
   </svg>
 </div>",
                                         }
@@ -1105,11 +1287,11 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='liquidGaugeLoader' role='status' aria-label='Loading'>
-  <div class='liquidGaugeLoader__liquid'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
+                                          "__html": "<div class=\\"liquidGaugeLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"liquidGaugeLoader__liquid\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
 </div>",
                                         }
                                       }
@@ -1229,12 +1411,32 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='pixelDissolveLoader' role='status' aria-label='Loading'>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+                                          "__html": "<div class=\\"pixelDissolveLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
 </div>",
                                         }
                                       }
@@ -1337,7 +1539,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"barWithBackgroundLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"barWithBackgroundLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barWithBackgroundLoader__bar\\"></div>
   <div class=\\"barWithBackgroundLoader__barbackground\\"></div>
 </div>",
@@ -1449,10 +1651,10 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='arcFillLoader' role='status' aria-label='Loading'>
-  <div class='arcFillLoader__arc'></div>
-  <div class='arcFillLoader__background'></div>
-  <div class='arcFillLoader__background arcFillLoader__background--2'></div>
+                                          "__html": "<div class=\\"arcFillLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcFillLoader__arc\\"></div>
+  <div class=\\"arcFillLoader__background\\"></div>
+  <div class=\\"arcFillLoader__background arcFillLoader__background--2\\"></div>
 </div>",
                                         }
                                       }
@@ -1551,7 +1753,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"textLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"textLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"textLoader__title\\"></div>
   <div class=\\"textLoader__text\\"></div>
   <div class=\\"textLoader__text\\"></div>
@@ -1654,7 +1856,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"roundedBarLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"roundedBarLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"roundedBarLoader__bar\\"></div>
 </div>",
                                         }
@@ -1755,7 +1957,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"roundedBarContinuousLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"roundedBarContinuousLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
@@ -1915,11 +2117,11 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='squarePlusLoader' role='status' aria-label='Loading'>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
+                                          "__html": "<div class=\\"squarePlusLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
 </div>",
                                         }
                                       }
@@ -2029,7 +2231,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"imageLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"imageLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"imageLoader__landscape\\"></div>
   <div class=\\"imageLoader__sun\\"></div>
 </div>",
@@ -2143,12 +2345,11 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='alignedStairLoader' role='status' aria-label='Loading'>
-  <div class='alignedStairLoader__line'></div>
-  <div class='alignedStairLoader__line'></div>
-  <div class='alignedStairLoader__line'></div>
-</div>
-",
+                                          "__html": "<div class=\\"alignedStairLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"alignedStairLoader__line\\"></div>
+  <div class=\\"alignedStairLoader__line\\"></div>
+  <div class=\\"alignedStairLoader__line\\"></div>
+</div>",
                                         }
                                       }
                                     />
@@ -2256,10 +2457,10 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='stairLoader' role='status' aria-label='Loading'>
-  <div class='stairLoader__line'></div>
-  <div class='stairLoader__line'></div>
-  <div class='stairLoader__line'></div>
+                                          "__html": "<div class=\\"stairLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"stairLoader__line\\"></div>
+  <div class=\\"stairLoader__line\\"></div>
+  <div class=\\"stairLoader__line\\"></div>
 </div>",
                                         }
                                       }
@@ -2358,9 +2559,9 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='arcCircleLoader' role='status' aria-label='Loading'>
-  <div class='arcCircleLoader__arc'></div>
-  <div class='arcCircleLoader__circle'></div>
+                                          "__html": "<div class=\\"arcCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcCircleLoader__arc\\"></div>
+  <div class=\\"arcCircleLoader__circle\\"></div>
 </div>",
                                         }
                                       }
@@ -2450,8 +2651,8 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='arcLoader' role='status' aria-label='Loading'>
-  <div class='arcLoader__arc'></div>
+                                          "__html": "<div class=\\"arcLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcLoader__arc\\"></div>
 </div>",
                                         }
                                       }
@@ -2557,9 +2758,9 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='doubleArcLoader' role='status' aria-label='Loading'>
-  <div class='doubleArcLoader__arc'></div>
-  <div class='doubleArcLoader__arc doubleArcLoader__arc--large'></div>
+                                          "__html": "<div class=\\"doubleArcLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"doubleArcLoader__arc\\"></div>
+  <div class=\\"doubleArcLoader__arc doubleArcLoader__arc--large\\"></div>
 </div>",
                                         }
                                       }
@@ -2650,11 +2851,11 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='circleRotateLoader' role='status' aria-label='Loading'>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
+                                          "__html": "<div class=\\"circleRotateLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
 </div>",
                                         }
                                       }
@@ -2791,11 +2992,11 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='cubeToCircleLoader' role='status' aria-label='Loading'>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
+                                          "__html": "<div class=\\"cubeToCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
 </div>",
                                         }
                                       }
@@ -2901,11 +3102,11 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"threeDotLoader\\" role='status' aria-label='Loading'>
-    <div class=\\"threeDotLoader__dot\\"></div>
-    <div class=\\"threeDotLoader__dot\\"></div>
-    <div class=\\"threeDotLoader__dot\\"></div>
-  </div>",
+                                          "__html": "<div class=\\"threeDotLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"threeDotLoader__dot\\"></div>
+  <div class=\\"threeDotLoader__dot\\"></div>
+  <div class=\\"threeDotLoader__dot\\"></div>
+</div>",
                                         }
                                       }
                                     />
@@ -2990,7 +3191,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"verticalLoader\\" role='status' aria-label='Loading'></div>",
+                                          "__html": "<div class=\\"verticalLoader\\" role=\\"status\\" aria-label=\\"Loading\\"></div>",
                                         }
                                       }
                                     />
@@ -3090,7 +3291,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"barWithBorderLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"barWithBorderLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barWithBorderLoader__bar\\"></div>
 </div>",
                                         }
@@ -3192,7 +3393,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"dualOrbitLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"dualOrbitLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"dualOrbitLoader__circle\\"></div>
   <div class=\\"dualOrbitLoader__orbit\\"></div>
   <div class=\\"dualOrbitLoader__orbit2\\">
@@ -3292,7 +3493,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"singleOrbitLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"singleOrbitLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"singleOrbitLoader__circle\\"></div>
   <div class=\\"singleOrbitLoader__orbit\\"></div>
 </div>",
@@ -3394,7 +3595,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"barLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"barLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barLoader__bar\\"></div>
 </div>",
                                         }
@@ -3488,7 +3689,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"heartbeatLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"heartbeatLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"heartbeatLoader__pulse\\"></div>
   <div class=\\"heartbeatLoader__pulse\\"></div>
 </div>",
@@ -3598,7 +3799,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"hollowLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -3682,8 +3883,7 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='pulseLoader' role='status' aria-label='Loading'></div>
-    ",
+                                          "__html": "<div class=\\"pulseLoader\\" role=\\"status\\" aria-label=\\"Loading\\"></div>",
                                         }
                                       }
                                     />
@@ -3789,14 +3989,13 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='sliderLoader' role='status' aria-label='Loading'>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-</div>
-        ",
+                                          "__html": "<div class=\\"sliderLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+</div>",
                                         }
                                       }
                                     />
@@ -3903,11 +4102,11 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class='squareLoader' role='status' aria-label='Loading'>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
+                                          "__html": "<div class=\\"squareLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
 </div>",
                                         }
                                       }
@@ -4007,11 +4206,10 @@ exports[`Storyshots App With Content 1`] = `
                                     <div
                                       dangerouslySetInnerHTML={
                                         Object {
-                                          "__html": "<div class=\\"twoCircleLoader\\" role='status' aria-label='Loading'>
+                                          "__html": "<div class=\\"twoCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"twoCircleLoader__circle\\"></div>
   <div class=\\"twoCircleLoader__circle\\"></div>
-</div>
-      ",
+</div>",
                                         }
                                       }
                                     />
@@ -4272,1436 +4470,11 @@ exports[`Storyshots CodeBlock With Content 1`] = `
     </button>
   </div>
   <div
-    className="content_container"
+    className="code_content"
   >
-    <pre
+    <div
       className="code_block"
-      style={
-        Object {
-          "MozHyphens": "none",
-          "MozTabSize": "4",
-          "OTabSize": "4",
-          "WebkitHyphens": "none",
-          "background": "#f5f2f0",
-          "color": "black",
-          "fontFamily": "Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace",
-          "hyphens": "none",
-          "lineHeight": "1.5",
-          "margin": ".5em 0",
-          "msHyphens": "none",
-          "overflow": "auto",
-          "padding": "1em",
-          "tabSize": "4",
-          "textAlign": "left",
-          "textShadow": "0 1px white",
-          "whiteSpace": "pre",
-          "wordBreak": "normal",
-          "wordSpacing": "normal",
-          "wordWrap": "normal",
-        }
-      }
-    >
-      <code
-        style={
-          Object {
-            "MozHyphens": "none",
-            "MozTabSize": "4",
-            "OTabSize": "4",
-            "WebkitHyphens": "none",
-            "background": "none",
-            "color": "black",
-            "fontFamily": "Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace",
-            "hyphens": "none",
-            "lineHeight": "1.5",
-            "msHyphens": "none",
-            "tabSize": "4",
-            "textAlign": "left",
-            "textShadow": "0 1px white",
-            "whiteSpace": "pre",
-            "wordBreak": "normal",
-            "wordSpacing": "normal",
-            "wordWrap": "normal",
-          }
-        }
-      >
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          <span
-            className="token"
-            style={
-              Object {
-                "color": "#e90",
-              }
-            }
-          >
-            $squareTiming
-          </span>
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          0.3
-        </span>
-        <span
-          className="token unit"
-          style={Object {}}
-        >
-          s
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          <span
-            className="token"
-            style={
-              Object {
-                "color": "#e90",
-              }
-            }
-          >
-            $squareSize
-          </span>
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          4
-        </span>
-        <span
-          className="token unit"
-          style={Object {}}
-        >
-          em
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-
-
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          .squareLoader 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          max-width
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-            }
-          }
-        >
-          $squareSize
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          <span
-            className="token parent"
-            style={
-              Object {
-                "color": "#e90",
-                "fontWeight": "bold",
-              }
-            }
-          >
-            &
-          </span>
-          __square 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          height
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-            }
-          }
-        >
-          $squareSize
-        </span>
-        /
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          2
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          width
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-            }
-          }
-        >
-          $squareSize
-        </span>
-        /
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          2
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          background-color
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         white
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          float
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         right
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          animation
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         squareLoaderAnim 
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          3
-        </span>
-        <span
-          className="token unit"
-          style={Object {}}
-        >
-          s
-        </span>
-         infinite
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-         
-    &
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#DD4A68",
-            }
-          }
-        >
-          nth-child
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          (
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          1
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          )
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        
-      
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          float
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         left
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#07a",
-            }
-          }
-        >
-          @for
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-            }
-          }
-        >
-          $i
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#07a",
-            }
-          }
-        >
-          from
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          1 to 5 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        
-      &
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#DD4A68",
-            }
-          }
-        >
-          nth-child
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          (
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-            }
-          }
-        >
-          #{$i}
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          )
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        
-        
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          animation-delay
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-            }
-          }
-        >
-          $squareTiming
-        </span>
-        *
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-            }
-          }
-        >
-          $i
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-      
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#07a",
-            }
-          }
-        >
-          <span
-            className="token rule"
-            style={Object {}}
-          >
-            @keyframes
-          </span>
-           squareLoaderAnim
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          0% 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          opacity
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          1
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          40% 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          opacity
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          0
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          50% 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          opacity
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          0
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          90% 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          opacity
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          1
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          100% 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          opacity
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          1
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-
-
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#07a",
-            }
-          }
-        >
-          <span
-            className="token rule"
-            style={Object {}}
-          >
-            @media
-          </span>
-           
-          <span
-            className="token"
-            style={
-              Object {
-                "color": "#999",
-              }
-            }
-          >
-            (
-          </span>
-          <span
-            className="token"
-            style={
-              Object {
-                "color": "#905",
-              }
-            }
-          >
-            prefers-reduced-motion
-          </span>
-          <span
-            className="token"
-            style={
-              Object {
-                "color": "#999",
-              }
-            }
-          >
-            :
-          </span>
-           reduce
-          <span
-            className="token"
-            style={
-              Object {
-                "color": "#999",
-              }
-            }
-          >
-            )
-          </span>
-        </span>
-         
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#690",
-            }
-          }
-        >
-          .squareLoader,
-  .squareLoader * 
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          {
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          animation
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         none 
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-              "fontWeight": "bold",
-            }
-          }
-        >
-          !important
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-    
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#905",
-            }
-          }
-        >
-          transition
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          :
-        </span>
-         none 
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#e90",
-              "fontWeight": "bold",
-            }
-          }
-        >
-          !important
-        </span>
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          ;
-        </span>
-        
-  
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-        
-
-        <span
-          className="token"
-          style={
-            Object {
-              "color": "#999",
-            }
-          }
-        >
-          }
-        </span>
-      </code>
-    </pre>
+    />
   </div>
 </div>
 `;
@@ -5916,7 +4689,7 @@ exports[`Storyshots GridItem With Complex Content 1`] = `
       <div
         dangerouslySetInnerHTML={
           Object {
-            "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
+            "__html": "<div class=\\"hollowLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -6119,7 +4892,7 @@ exports[`Storyshots Loader With Content 1`] = `
   <div
     dangerouslySetInnerHTML={
       Object {
-        "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
+        "__html": "<div class=\\"hollowLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -6198,6 +4971,131 @@ exports[`Storyshots LoaderSelection Element 1`] = `
           }
         }
       >
+        <div
+          className="grid_item "
+          onClick={[Function]}
+        >
+          <a
+            href="/bounce"
+            onClick={[Function]}
+            style={
+              Object {
+                "margin": 0,
+              }
+            }
+          >
+            <div
+              className="loader_container"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "background": "#e8a33d",
+                  "display": "flex",
+                  "flex": "1",
+                  "height": "10em",
+                  "justifyContent": "center",
+                }
+              }
+            >
+              <span
+                className="loader_new_banner"
+              >
+                New
+              </span>
+              <div
+                className="loader"
+              >
+                <style>
+                  .bounceLoader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 5.6em;
+  height: 3em;
+  margin: 0 auto;
+}
+.bounceLoader__dot {
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 50%;
+  background-color: white;
+  transform-origin: 50% 100%;
+  animation: bounceAnim 1.2s infinite;
+}
+.bounceLoader__dot:nth-child(1) {
+  animation-delay: 0s;
+}
+.bounceLoader__dot:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.bounceLoader__dot:nth-child(3) {
+  animation-delay: 0.24s;
+}
+.bounceLoader__dot:nth-child(4) {
+  animation-delay: 0.36s;
+}
+@keyframes bounceAnim {
+  0% {
+    transform: translateY(0) scale(1, 1);
+  }
+  12% {
+    transform: translateY(0) scale(1.15, 0.85);
+  }
+  35% {
+    transform: translateY(-2.2em) scale(0.93, 1.07);
+  }
+  55% {
+    transform: translateY(0) scale(1.1, 0.9);
+  }
+  68% {
+    transform: translateY(-0.6em) scale(1, 1);
+  }
+  80% {
+    transform: translateY(0) scale(1.03, 0.97);
+  }
+  88%, 100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bounceLoader,
+  .bounceLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                </style>
+                <div
+                  dangerouslySetInnerHTML={
+                    Object {
+                      "__html": "<div class=\\"bounceLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+</div>",
+                    }
+                  }
+                />
+              </div>
+            </div>
+            <div
+              className="grid_item_title"
+            >
+              <p
+                className="text bold"
+                style={
+                  Object {
+                    "margin": 0,
+                  }
+                }
+              >
+                Bounce
+              </p>
+            </div>
+          </a>
+        </div>
         <div
           className="grid_item "
           onClick={[Function]}
@@ -6324,14 +5222,56 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='circularPixelDissolveLoader' role='status' aria-label='Loading'>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+                      "__html": "<div class=\\"circularPixelDissolveLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
 </div>",
                     }
                   }
@@ -6469,13 +5409,13 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='retroTunnelLoader' role='status' aria-label='Loading'>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__core' aria-hidden='true'></span>
+                      "__html": "<div class=\\"retroTunnelLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__core\\" aria-hidden=\\"true\\"></span>
 </div>",
                     }
                   }
@@ -6524,11 +5464,6 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 }
               }
             >
-              <span
-                className="loader_new_banner"
-              >
-                New
-              </span>
               <div
                 className="loader"
               >
@@ -6577,10 +5512,17 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='infiniteMazeLoader' role='status' aria-label='Loading'>
-  <svg class='infiniteMazeLoader__svg' viewBox='0 0 100 100' aria-hidden='true'>
-    <path class='infiniteMazeLoader__track' d='M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86' />
-    <path class='infiniteMazeLoader__trace' pathLength='100' d='M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86' />
+                      "__html": "<div class=\\"infiniteMazeLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <svg class=\\"infiniteMazeLoader__svg\\" viewBox=\\"0 0 100 100\\" aria-hidden=\\"true\\">
+    <path
+      class=\\"infiniteMazeLoader__track\\"
+      d=\\"M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86\\"
+    />
+    <path
+      class=\\"infiniteMazeLoader__trace\\"
+      pathLength=\\"100\\"
+      d=\\"M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86\\"
+    />
   </svg>
 </div>",
                     }
@@ -6740,11 +5682,11 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='liquidGaugeLoader' role='status' aria-label='Loading'>
-  <div class='liquidGaugeLoader__liquid'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
+                      "__html": "<div class=\\"liquidGaugeLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"liquidGaugeLoader__liquid\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
 </div>",
                     }
                   }
@@ -6864,12 +5806,32 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='pixelDissolveLoader' role='status' aria-label='Loading'>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+                      "__html": "<div class=\\"pixelDissolveLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
 </div>",
                     }
                   }
@@ -6972,7 +5934,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"barWithBackgroundLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"barWithBackgroundLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barWithBackgroundLoader__bar\\"></div>
   <div class=\\"barWithBackgroundLoader__barbackground\\"></div>
 </div>",
@@ -7084,10 +6046,10 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='arcFillLoader' role='status' aria-label='Loading'>
-  <div class='arcFillLoader__arc'></div>
-  <div class='arcFillLoader__background'></div>
-  <div class='arcFillLoader__background arcFillLoader__background--2'></div>
+                      "__html": "<div class=\\"arcFillLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcFillLoader__arc\\"></div>
+  <div class=\\"arcFillLoader__background\\"></div>
+  <div class=\\"arcFillLoader__background arcFillLoader__background--2\\"></div>
 </div>",
                     }
                   }
@@ -7186,7 +6148,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"textLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"textLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"textLoader__title\\"></div>
   <div class=\\"textLoader__text\\"></div>
   <div class=\\"textLoader__text\\"></div>
@@ -7289,7 +6251,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"roundedBarLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"roundedBarLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"roundedBarLoader__bar\\"></div>
 </div>",
                     }
@@ -7390,7 +6352,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"roundedBarContinuousLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"roundedBarContinuousLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
@@ -7550,11 +6512,11 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='squarePlusLoader' role='status' aria-label='Loading'>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
+                      "__html": "<div class=\\"squarePlusLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
 </div>",
                     }
                   }
@@ -7664,7 +6626,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"imageLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"imageLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"imageLoader__landscape\\"></div>
   <div class=\\"imageLoader__sun\\"></div>
 </div>",
@@ -7778,12 +6740,11 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='alignedStairLoader' role='status' aria-label='Loading'>
-  <div class='alignedStairLoader__line'></div>
-  <div class='alignedStairLoader__line'></div>
-  <div class='alignedStairLoader__line'></div>
-</div>
-",
+                      "__html": "<div class=\\"alignedStairLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"alignedStairLoader__line\\"></div>
+  <div class=\\"alignedStairLoader__line\\"></div>
+  <div class=\\"alignedStairLoader__line\\"></div>
+</div>",
                     }
                   }
                 />
@@ -7891,10 +6852,10 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='stairLoader' role='status' aria-label='Loading'>
-  <div class='stairLoader__line'></div>
-  <div class='stairLoader__line'></div>
-  <div class='stairLoader__line'></div>
+                      "__html": "<div class=\\"stairLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"stairLoader__line\\"></div>
+  <div class=\\"stairLoader__line\\"></div>
+  <div class=\\"stairLoader__line\\"></div>
 </div>",
                     }
                   }
@@ -7993,9 +6954,9 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='arcCircleLoader' role='status' aria-label='Loading'>
-  <div class='arcCircleLoader__arc'></div>
-  <div class='arcCircleLoader__circle'></div>
+                      "__html": "<div class=\\"arcCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcCircleLoader__arc\\"></div>
+  <div class=\\"arcCircleLoader__circle\\"></div>
 </div>",
                     }
                   }
@@ -8085,8 +7046,8 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='arcLoader' role='status' aria-label='Loading'>
-  <div class='arcLoader__arc'></div>
+                      "__html": "<div class=\\"arcLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcLoader__arc\\"></div>
 </div>",
                     }
                   }
@@ -8192,9 +7153,9 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='doubleArcLoader' role='status' aria-label='Loading'>
-  <div class='doubleArcLoader__arc'></div>
-  <div class='doubleArcLoader__arc doubleArcLoader__arc--large'></div>
+                      "__html": "<div class=\\"doubleArcLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"doubleArcLoader__arc\\"></div>
+  <div class=\\"doubleArcLoader__arc doubleArcLoader__arc--large\\"></div>
 </div>",
                     }
                   }
@@ -8285,11 +7246,11 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='circleRotateLoader' role='status' aria-label='Loading'>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
+                      "__html": "<div class=\\"circleRotateLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
 </div>",
                     }
                   }
@@ -8426,11 +7387,11 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='cubeToCircleLoader' role='status' aria-label='Loading'>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
+                      "__html": "<div class=\\"cubeToCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
 </div>",
                     }
                   }
@@ -8536,11 +7497,11 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"threeDotLoader\\" role='status' aria-label='Loading'>
-    <div class=\\"threeDotLoader__dot\\"></div>
-    <div class=\\"threeDotLoader__dot\\"></div>
-    <div class=\\"threeDotLoader__dot\\"></div>
-  </div>",
+                      "__html": "<div class=\\"threeDotLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"threeDotLoader__dot\\"></div>
+  <div class=\\"threeDotLoader__dot\\"></div>
+  <div class=\\"threeDotLoader__dot\\"></div>
+</div>",
                     }
                   }
                 />
@@ -8625,7 +7586,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"verticalLoader\\" role='status' aria-label='Loading'></div>",
+                      "__html": "<div class=\\"verticalLoader\\" role=\\"status\\" aria-label=\\"Loading\\"></div>",
                     }
                   }
                 />
@@ -8725,7 +7686,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"barWithBorderLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"barWithBorderLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barWithBorderLoader__bar\\"></div>
 </div>",
                     }
@@ -8827,7 +7788,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"dualOrbitLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"dualOrbitLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"dualOrbitLoader__circle\\"></div>
   <div class=\\"dualOrbitLoader__orbit\\"></div>
   <div class=\\"dualOrbitLoader__orbit2\\">
@@ -8927,7 +7888,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"singleOrbitLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"singleOrbitLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"singleOrbitLoader__circle\\"></div>
   <div class=\\"singleOrbitLoader__orbit\\"></div>
 </div>",
@@ -9029,7 +7990,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"barLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"barLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barLoader__bar\\"></div>
 </div>",
                     }
@@ -9123,7 +8084,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"heartbeatLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"heartbeatLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"heartbeatLoader__pulse\\"></div>
   <div class=\\"heartbeatLoader__pulse\\"></div>
 </div>",
@@ -9233,7 +8194,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"hollowLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -9317,8 +8278,7 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='pulseLoader' role='status' aria-label='Loading'></div>
-    ",
+                      "__html": "<div class=\\"pulseLoader\\" role=\\"status\\" aria-label=\\"Loading\\"></div>",
                     }
                   }
                 />
@@ -9424,14 +8384,13 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='sliderLoader' role='status' aria-label='Loading'>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-</div>
-        ",
+                      "__html": "<div class=\\"sliderLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+</div>",
                     }
                   }
                 />
@@ -9538,11 +8497,11 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class='squareLoader' role='status' aria-label='Loading'>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
+                      "__html": "<div class=\\"squareLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
 </div>",
                     }
                   }
@@ -9642,11 +8601,10 @@ exports[`Storyshots LoaderSelection Element 1`] = `
                 <div
                   dangerouslySetInnerHTML={
                     Object {
-                      "__html": "<div class=\\"twoCircleLoader\\" role='status' aria-label='Loading'>
+                      "__html": "<div class=\\"twoCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"twoCircleLoader__circle\\"></div>
   <div class=\\"twoCircleLoader__circle\\"></div>
-</div>
-      ",
+</div>",
                     }
                   }
                 />
@@ -9725,10 +8683,35 @@ exports[`Storyshots Loaders With Content 1`] = `
         }
       >
         <div
-          className="loader"
+          className="loader loader_preview"
         >
-          <style>
-            .squareLoader {
+          <iframe
+            className="loader_preview_frame"
+            sandbox=""
+            scrolling="no"
+            srcDoc="<!doctype html>
+<html>
+<head>
+<meta charset=\\"utf-8\\">
+<style>
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Manrope, sans-serif;
+  font-size: 16px;
+}
+
+</style>
+<style>
+.squareLoader {
     max-width: 4em;
 }
 .squareLoader .squareLoader__square {
@@ -9779,18 +8762,18 @@ exports[`Storyshots Loaders With Content 1`] = `
     transition: none !important;
   }
 }
-          </style>
-          <div
-            dangerouslySetInnerHTML={
-              Object {
-                "__html": "<div class='squareLoader' role='status' aria-label='Loading'>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-</div>",
-              }
-            }
+</style>
+</head>
+<body>
+<div class=\\"squareLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+</div>
+</body>
+</html>"
+            title="Loader preview"
           />
         </div>
       </div>
@@ -9877,6 +8860,131 @@ exports[`Storyshots Loaders With Content 1`] = `
                     }
                   }
                 >
+                  <div
+                    className="grid_item "
+                    onClick={[Function]}
+                  >
+                    <a
+                      href="/bounce"
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "margin": 0,
+                        }
+                      }
+                    >
+                      <div
+                        className="loader_container"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "background": "#e8a33d",
+                            "display": "flex",
+                            "flex": "1",
+                            "height": "10em",
+                            "justifyContent": "center",
+                          }
+                        }
+                      >
+                        <span
+                          className="loader_new_banner"
+                        >
+                          New
+                        </span>
+                        <div
+                          className="loader"
+                        >
+                          <style>
+                            .bounceLoader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 5.6em;
+  height: 3em;
+  margin: 0 auto;
+}
+.bounceLoader__dot {
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 50%;
+  background-color: white;
+  transform-origin: 50% 100%;
+  animation: bounceAnim 1.2s infinite;
+}
+.bounceLoader__dot:nth-child(1) {
+  animation-delay: 0s;
+}
+.bounceLoader__dot:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.bounceLoader__dot:nth-child(3) {
+  animation-delay: 0.24s;
+}
+.bounceLoader__dot:nth-child(4) {
+  animation-delay: 0.36s;
+}
+@keyframes bounceAnim {
+  0% {
+    transform: translateY(0) scale(1, 1);
+  }
+  12% {
+    transform: translateY(0) scale(1.15, 0.85);
+  }
+  35% {
+    transform: translateY(-2.2em) scale(0.93, 1.07);
+  }
+  55% {
+    transform: translateY(0) scale(1.1, 0.9);
+  }
+  68% {
+    transform: translateY(-0.6em) scale(1, 1);
+  }
+  80% {
+    transform: translateY(0) scale(1.03, 0.97);
+  }
+  88%, 100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bounceLoader,
+  .bounceLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                          </style>
+                          <div
+                            dangerouslySetInnerHTML={
+                              Object {
+                                "__html": "<div class=\\"bounceLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"bounceLoader__dot\\" aria-hidden=\\"true\\"></span>
+</div>",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                      <div
+                        className="grid_item_title"
+                      >
+                        <p
+                          className="text bold"
+                          style={
+                            Object {
+                              "margin": 0,
+                            }
+                          }
+                        >
+                          Bounce
+                        </p>
+                      </div>
+                    </a>
+                  </div>
                   <div
                     className="grid_item "
                     onClick={[Function]}
@@ -10003,14 +9111,56 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='circularPixelDissolveLoader' role='status' aria-label='Loading'>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+                                "__html": "<div class=\\"circularPixelDissolveLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
 </div>",
                               }
                             }
@@ -10148,13 +9298,13 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='retroTunnelLoader' role='status' aria-label='Loading'>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__ring' aria-hidden='true'></span>
-  <span class='retroTunnelLoader__core' aria-hidden='true'></span>
+                                "__html": "<div class=\\"retroTunnelLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__ring\\" aria-hidden=\\"true\\"></span>
+  <span class=\\"retroTunnelLoader__core\\" aria-hidden=\\"true\\"></span>
 </div>",
                               }
                             }
@@ -10203,11 +9353,6 @@ exports[`Storyshots Loaders With Content 1`] = `
                           }
                         }
                       >
-                        <span
-                          className="loader_new_banner"
-                        >
-                          New
-                        </span>
                         <div
                           className="loader"
                         >
@@ -10256,10 +9401,17 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='infiniteMazeLoader' role='status' aria-label='Loading'>
-  <svg class='infiniteMazeLoader__svg' viewBox='0 0 100 100' aria-hidden='true'>
-    <path class='infiniteMazeLoader__track' d='M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86' />
-    <path class='infiniteMazeLoader__trace' pathLength='100' d='M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86' />
+                                "__html": "<div class=\\"infiniteMazeLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <svg class=\\"infiniteMazeLoader__svg\\" viewBox=\\"0 0 100 100\\" aria-hidden=\\"true\\">
+    <path
+      class=\\"infiniteMazeLoader__track\\"
+      d=\\"M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86\\"
+    />
+    <path
+      class=\\"infiniteMazeLoader__trace\\"
+      pathLength=\\"100\\"
+      d=\\"M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86\\"
+    />
   </svg>
 </div>",
                               }
@@ -10419,11 +9571,11 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='liquidGaugeLoader' role='status' aria-label='Loading'>
-  <div class='liquidGaugeLoader__liquid'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
-  <div class='liquidGaugeLoader__bubble'></div>
+                                "__html": "<div class=\\"liquidGaugeLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"liquidGaugeLoader__liquid\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
+  <div class=\\"liquidGaugeLoader__bubble\\"></div>
 </div>",
                               }
                             }
@@ -10543,12 +9695,32 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='pixelDissolveLoader' role='status' aria-label='Loading'>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
-  <span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span><span aria-hidden='true'></span>
+                                "__html": "<div class=\\"pixelDissolveLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
+  <span aria-hidden=\\"true\\"></span>
 </div>",
                               }
                             }
@@ -10651,7 +9823,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"barWithBackgroundLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"barWithBackgroundLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barWithBackgroundLoader__bar\\"></div>
   <div class=\\"barWithBackgroundLoader__barbackground\\"></div>
 </div>",
@@ -10763,10 +9935,10 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='arcFillLoader' role='status' aria-label='Loading'>
-  <div class='arcFillLoader__arc'></div>
-  <div class='arcFillLoader__background'></div>
-  <div class='arcFillLoader__background arcFillLoader__background--2'></div>
+                                "__html": "<div class=\\"arcFillLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcFillLoader__arc\\"></div>
+  <div class=\\"arcFillLoader__background\\"></div>
+  <div class=\\"arcFillLoader__background arcFillLoader__background--2\\"></div>
 </div>",
                               }
                             }
@@ -10865,7 +10037,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"textLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"textLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"textLoader__title\\"></div>
   <div class=\\"textLoader__text\\"></div>
   <div class=\\"textLoader__text\\"></div>
@@ -10968,7 +10140,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"roundedBarLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"roundedBarLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"roundedBarLoader__bar\\"></div>
 </div>",
                               }
@@ -11069,7 +10241,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"roundedBarContinuousLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"roundedBarContinuousLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
   <div class=\\"roundedBarContinuousLoader__bar\\"></div>
@@ -11229,11 +10401,11 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='squarePlusLoader' role='status' aria-label='Loading'>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
-  <div class='squarePlus'></div>
+                                "__html": "<div class=\\"squarePlusLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
+  <div class=\\"squarePlus\\"></div>
 </div>",
                               }
                             }
@@ -11343,7 +10515,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"imageLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"imageLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"imageLoader__landscape\\"></div>
   <div class=\\"imageLoader__sun\\"></div>
 </div>",
@@ -11457,12 +10629,11 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='alignedStairLoader' role='status' aria-label='Loading'>
-  <div class='alignedStairLoader__line'></div>
-  <div class='alignedStairLoader__line'></div>
-  <div class='alignedStairLoader__line'></div>
-</div>
-",
+                                "__html": "<div class=\\"alignedStairLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"alignedStairLoader__line\\"></div>
+  <div class=\\"alignedStairLoader__line\\"></div>
+  <div class=\\"alignedStairLoader__line\\"></div>
+</div>",
                               }
                             }
                           />
@@ -11570,10 +10741,10 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='stairLoader' role='status' aria-label='Loading'>
-  <div class='stairLoader__line'></div>
-  <div class='stairLoader__line'></div>
-  <div class='stairLoader__line'></div>
+                                "__html": "<div class=\\"stairLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"stairLoader__line\\"></div>
+  <div class=\\"stairLoader__line\\"></div>
+  <div class=\\"stairLoader__line\\"></div>
 </div>",
                               }
                             }
@@ -11672,9 +10843,9 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='arcCircleLoader' role='status' aria-label='Loading'>
-  <div class='arcCircleLoader__arc'></div>
-  <div class='arcCircleLoader__circle'></div>
+                                "__html": "<div class=\\"arcCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcCircleLoader__arc\\"></div>
+  <div class=\\"arcCircleLoader__circle\\"></div>
 </div>",
                               }
                             }
@@ -11764,8 +10935,8 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='arcLoader' role='status' aria-label='Loading'>
-  <div class='arcLoader__arc'></div>
+                                "__html": "<div class=\\"arcLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"arcLoader__arc\\"></div>
 </div>",
                               }
                             }
@@ -11871,9 +11042,9 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='doubleArcLoader' role='status' aria-label='Loading'>
-  <div class='doubleArcLoader__arc'></div>
-  <div class='doubleArcLoader__arc doubleArcLoader__arc--large'></div>
+                                "__html": "<div class=\\"doubleArcLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"doubleArcLoader__arc\\"></div>
+  <div class=\\"doubleArcLoader__arc doubleArcLoader__arc--large\\"></div>
 </div>",
                               }
                             }
@@ -11964,11 +11135,11 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='circleRotateLoader' role='status' aria-label='Loading'>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
-  <div class='circleRotateLoader__cube'></div>
+                                "__html": "<div class=\\"circleRotateLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
+  <div class=\\"circleRotateLoader__cube\\"></div>
 </div>",
                               }
                             }
@@ -12105,11 +11276,11 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='cubeToCircleLoader' role='status' aria-label='Loading'>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
-  <div class='cubeToCircleLoader__cube'></div>
+                                "__html": "<div class=\\"cubeToCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
+  <div class=\\"cubeToCircleLoader__cube\\"></div>
 </div>",
                               }
                             }
@@ -12215,11 +11386,11 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"threeDotLoader\\" role='status' aria-label='Loading'>
-    <div class=\\"threeDotLoader__dot\\"></div>
-    <div class=\\"threeDotLoader__dot\\"></div>
-    <div class=\\"threeDotLoader__dot\\"></div>
-  </div>",
+                                "__html": "<div class=\\"threeDotLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"threeDotLoader__dot\\"></div>
+  <div class=\\"threeDotLoader__dot\\"></div>
+  <div class=\\"threeDotLoader__dot\\"></div>
+</div>",
                               }
                             }
                           />
@@ -12304,7 +11475,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"verticalLoader\\" role='status' aria-label='Loading'></div>",
+                                "__html": "<div class=\\"verticalLoader\\" role=\\"status\\" aria-label=\\"Loading\\"></div>",
                               }
                             }
                           />
@@ -12404,7 +11575,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"barWithBorderLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"barWithBorderLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barWithBorderLoader__bar\\"></div>
 </div>",
                               }
@@ -12506,7 +11677,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"dualOrbitLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"dualOrbitLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"dualOrbitLoader__circle\\"></div>
   <div class=\\"dualOrbitLoader__orbit\\"></div>
   <div class=\\"dualOrbitLoader__orbit2\\">
@@ -12606,7 +11777,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"singleOrbitLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"singleOrbitLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"singleOrbitLoader__circle\\"></div>
   <div class=\\"singleOrbitLoader__orbit\\"></div>
 </div>",
@@ -12708,7 +11879,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"barLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"barLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"barLoader__bar\\"></div>
 </div>",
                               }
@@ -12802,7 +11973,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"heartbeatLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"heartbeatLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"heartbeatLoader__pulse\\"></div>
   <div class=\\"heartbeatLoader__pulse\\"></div>
 </div>",
@@ -12912,7 +12083,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"hollowLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"hollowLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"hollowLoader__largeBox\\"></div>
   <div class=\\"hollowLoader__smallBox\\"></div>
 </div>",
@@ -12996,8 +12167,7 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='pulseLoader' role='status' aria-label='Loading'></div>
-    ",
+                                "__html": "<div class=\\"pulseLoader\\" role=\\"status\\" aria-label=\\"Loading\\"></div>",
                               }
                             }
                           />
@@ -13103,14 +12273,13 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='sliderLoader' role='status' aria-label='Loading'>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-</div>
-        ",
+                                "__html": "<div class=\\"sliderLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+  <div class=\\"sliderLoader__rect\\"></div>
+</div>",
                               }
                             }
                           />
@@ -13217,11 +12386,11 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class='squareLoader' role='status' aria-label='Loading'>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
+                                "__html": "<div class=\\"squareLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
+  <div class=\\"squareLoader__square\\"></div>
 </div>",
                               }
                             }
@@ -13321,11 +12490,10 @@ exports[`Storyshots Loaders With Content 1`] = `
                           <div
                             dangerouslySetInnerHTML={
                               Object {
-                                "__html": "<div class=\\"twoCircleLoader\\" role='status' aria-label='Loading'>
+                                "__html": "<div class=\\"twoCircleLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
   <div class=\\"twoCircleLoader__circle\\"></div>
   <div class=\\"twoCircleLoader__circle\\"></div>
-</div>
-      ",
+</div>",
                               }
                             }
                           />
@@ -13386,6 +12554,18 @@ exports[`Storyshots Loaders With Content 1`] = `
           onClick={[Function]}
         >
           SCSS
+        </button>
+        <button
+          className="tab "
+          onClick={[Function]}
+        >
+          SASS
+        </button>
+        <button
+          className="tab "
+          onClick={[Function]}
+        >
+          LESS
         </button>
       </div>
       <div
@@ -13454,817 +12634,11 @@ exports[`Storyshots Loaders With Content 1`] = `
             </a>
           </div>
           <div
-            className="content_container"
+            className="code_content"
           >
-            <pre
+            <div
               className="code_block"
-              style={
-                Object {
-                  "MozHyphens": "none",
-                  "MozTabSize": "4",
-                  "OTabSize": "4",
-                  "WebkitHyphens": "none",
-                  "background": "#f5f2f0",
-                  "color": "black",
-                  "fontFamily": "Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace",
-                  "hyphens": "none",
-                  "lineHeight": "1.5",
-                  "margin": ".5em 0",
-                  "msHyphens": "none",
-                  "overflow": "auto",
-                  "padding": "1em",
-                  "tabSize": "4",
-                  "textAlign": "left",
-                  "textShadow": "0 1px white",
-                  "whiteSpace": "pre",
-                  "wordBreak": "normal",
-                  "wordSpacing": "normal",
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              <code
-                style={
-                  Object {
-                    "MozHyphens": "none",
-                    "MozTabSize": "4",
-                    "OTabSize": "4",
-                    "WebkitHyphens": "none",
-                    "background": "none",
-                    "color": "black",
-                    "fontFamily": "Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace",
-                    "hyphens": "none",
-                    "lineHeight": "1.5",
-                    "msHyphens": "none",
-                    "tabSize": "4",
-                    "textAlign": "left",
-                    "textShadow": "0 1px white",
-                    "whiteSpace": "pre",
-                    "wordBreak": "normal",
-                    "wordSpacing": "normal",
-                    "wordWrap": "normal",
-                  }
-                }
-              >
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;
-                    </span>
-                    div
-                  </span>
-                   
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#690",
-                      }
-                    }
-                  >
-                    class
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#07a",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      =
-                    </span>
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                    squareLoader
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                  </span>
-                   
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#690",
-                      }
-                    }
-                  >
-                    role
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#07a",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      =
-                    </span>
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                    status
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                  </span>
-                   
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#690",
-                      }
-                    }
-                  >
-                    aria-label
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#07a",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      =
-                    </span>
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                    Loading
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                
-  
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;
-                    </span>
-                    div
-                  </span>
-                   
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#690",
-                      }
-                    }
-                  >
-                    class
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#07a",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      =
-                    </span>
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                    squareLoader__square
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;/
-                    </span>
-                    div
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                
-  
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;
-                    </span>
-                    div
-                  </span>
-                   
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#690",
-                      }
-                    }
-                  >
-                    class
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#07a",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      =
-                    </span>
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                    squareLoader__square
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;/
-                    </span>
-                    div
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                
-  
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;
-                    </span>
-                    div
-                  </span>
-                   
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#690",
-                      }
-                    }
-                  >
-                    class
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#07a",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      =
-                    </span>
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                    squareLoader__square
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;/
-                    </span>
-                    div
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                
-  
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;
-                    </span>
-                    div
-                  </span>
-                   
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#690",
-                      }
-                    }
-                  >
-                    class
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#07a",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      =
-                    </span>
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                    squareLoader__square
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      '
-                    </span>
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;/
-                    </span>
-                    div
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-                
-
-                <span
-                  className="token"
-                  style={
-                    Object {
-                      "color": "#905",
-                    }
-                  }
-                >
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#905",
-                      }
-                    }
-                  >
-                    <span
-                      className="token"
-                      style={
-                        Object {
-                          "color": "#999",
-                        }
-                      }
-                    >
-                      &lt;/
-                    </span>
-                    div
-                  </span>
-                  <span
-                    className="token"
-                    style={
-                      Object {
-                        "color": "#999",
-                      }
-                    }
-                  >
-                    &gt;
-                  </span>
-                </span>
-              </code>
-            </pre>
+            />
           </div>
         </div>
       </div>
@@ -14479,6 +12853,19 @@ exports[`Storyshots Nav With Content 1`] = `
         Loader changelog
       </h2>
       <ol>
+        <li>
+          <a
+            href="/bounce"
+            onClick={[Function]}
+          >
+            Bounce
+          </a>
+          <time
+            dateTime="2026-12-29"
+          >
+            29 Dec 2026
+          </time>
+        </li>
         <li>
           <a
             href="/circular_pixel_dissolve"
@@ -15184,11 +13571,23 @@ exports[`Storyshots Tabs With Content 1`] = `
     >
       SCSS
     </button>
+    <button
+      className="tab "
+      onClick={[Function]}
+    >
+      SASS
+    </button>
+    <button
+      className="tab "
+      onClick={[Function]}
+    >
+      LESS
+    </button>
   </div>
   <div
     className="tabs_content"
   >
-    &lt;div class="hollowLoader" role='status' aria-label='Loading'&gt;
+    &lt;div class="hollowLoader" role="status" aria-label="Loading"&gt;
   &lt;div class="hollowLoader__largeBox"&gt;&lt;/div&gt;
   &lt;div class="hollowLoader__smallBox"&gt;&lt;/div&gt;
 &lt;/div&gt;

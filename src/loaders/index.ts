@@ -39,7 +39,9 @@ import bounce_loader from './individual/bounce'
   code: {
     html: `HTML`,
     css: `CSS`,
-    scss: `SCSS`
+    scss: `SCSS`,
+    sass: `SASS`,
+    less: `LESS`
   }
 } */
 
@@ -53,6 +55,8 @@ export type Loader = {
     html: string,
     css: string,
     scss: string,
+    sass: string,
+    less: string,
   },
 }
 

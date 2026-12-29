@@ -44,6 +44,39 @@
         }
       }
     }
+    // A dropdown tab: looks like a tab, but shows a menu of stylesheet languages.
+    .tab_dropdown {
+      display: flex;
+      flex: 1;
+      max-width: 120px;
+      position: relative;
+      .tab_select {
+        width: 100%;
+        appearance: none;
+        -webkit-appearance: none;
+        text-align-last: center;
+        // Equal on both sides so the label stays centred, with room for the arrow.
+        padding-left: 1.6em;
+        padding-right: 1.6em;
+        border-top: 0;
+        border-left: 0;
+        border-radius: 0;
+        option {
+          color: $darker;
+          background: $white;
+        }
+      }
+      // Drawn over the select, and lets clicks through to it.
+      .tab_dropdown_arrow {
+        position: absolute;
+        right: 0.8em;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 0.7em;
+        color: $white;
+        pointer-events: none;
+      }
+    }
   }
   .tabs_content {
     display: flex;

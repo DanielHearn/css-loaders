@@ -5,11 +5,11 @@ const squareLoader = {
   link: 'https://codepen.io/danhearn/pen/YWNGYR',
   color: '#d74b48',
   code: {
-    html: `<div class='squareLoader' role='status' aria-label='Loading'>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
-  <div class='squareLoader__square'></div>
+    html: `<div class="squareLoader" role="status" aria-label="Loading">
+  <div class="squareLoader__square"></div>
+  <div class="squareLoader__square"></div>
+  <div class="squareLoader__square"></div>
+  <div class="squareLoader__square"></div>
 </div>`,
     css: `.squareLoader {
     max-width: 4em;
@@ -88,6 +88,89 @@ $squareSize: 4em;
   50% {opacity: 0;}
   90% {opacity: 1;}
   100% {opacity: 1;}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .squareLoader,
+  .squareLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}`,
+    sass: `@use "sass:math"
+
+$squareTiming: 0.3s
+$squareSize: 4em
+
+.squareLoader
+  max-width: $squareSize
+  &__square
+    height: math.div($squareSize, 2)
+    width: math.div($squareSize, 2)
+    background-color: white
+    float: right
+    animation: squareLoaderAnim 3s infinite
+    &:nth-child(1)
+      float: left
+    @for $i from 1 through 4
+      &:nth-child(#{$i})
+        animation-delay: $squareTiming * $i
+
+@keyframes squareLoaderAnim
+  0%
+    opacity: 1
+  40%
+    opacity: 0
+  50%
+    opacity: 0
+  90%
+    opacity: 1
+  100%
+    opacity: 1
+
+@media (prefers-reduced-motion: reduce)
+  .squareLoader,
+  .squareLoader *
+    animation: none !important
+    transition: none !important`,
+    less: `@squareTiming: 0.3s;
+@squareSize: 4em;
+
+.squareLoader {
+  max-width: @squareSize;
+  &__square {
+    height: (@squareSize / 2);
+    width: (@squareSize / 2);
+    background-color: white;
+    float: right;
+    animation: squareLoaderAnim 3s infinite;
+    &:nth-child(1) {
+      float: left;
+    }
+    each(range(4), {
+      &:nth-child(@{value}) {
+        animation-delay: @squareTiming * @value;
+      }
+    });
+  }
+}
+
+@keyframes squareLoaderAnim {
+  0% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

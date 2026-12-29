@@ -5,10 +5,10 @@ const stairLoader = {
   link: 'https://codepen.io/danhearn/pen/oNQVdVd',
   color: '#4c89a9',
   code: {
-    html: `<div class='stairLoader' role='status' aria-label='Loading'>
-  <div class='stairLoader__line'></div>
-  <div class='stairLoader__line'></div>
-  <div class='stairLoader__line'></div>
+    html: `<div class="stairLoader" role="status" aria-label="Loading">
+  <div class="stairLoader__line"></div>
+  <div class="stairLoader__line"></div>
+  <div class="stairLoader__line"></div>
 </div>`,
     css: `.stairLoader {
   width: 60px;
@@ -116,6 +116,103 @@ const stairLoader = {
     transition: none !important;
   }
 }`,
+    sass: `@use "sass:math"
+
+$stairLoaderSize: 60px
+
+.stairLoader
+  width: $stairLoaderSize
+  height: $stairLoaderSize
+  position: relative
+  display: flex
+  flex-direction: column
+  align-items: center
+  justify-content: center
+  &__line
+    background: white
+    display: inline-block
+    height: math.div($stairLoaderSize, 4)
+    width: 100%
+    margin: math.div($stairLoaderSize, 16)
+    animation: stairLoaderAnim 1.5s linear infinite
+    &:nth-child(1)
+      animation-delay: 0.15s
+    &:nth-child(2)
+      animation-delay: 0.3s
+    &:nth-child(3)
+      animation-delay: 0.45s
+
+@keyframes stairLoaderAnim
+  0%
+    transform: 0
+  25%
+    transform: translate(math.div(-$stairLoaderSize, 2))
+  50%
+    transform: 0
+  75%
+    transform: translate(math.div($stairLoaderSize, 2))
+  100%
+    transform: 0
+
+@media (prefers-reduced-motion: reduce)
+  .stairLoader,
+  .stairLoader *
+    animation: none !important
+    transition: none !important`,
+    less: `@stairLoaderSize: 60px;
+
+.stairLoader {
+  width: @stairLoaderSize;
+  height: @stairLoaderSize;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  &__line {
+    background: white;
+    display: inline-block;
+    height: (@stairLoaderSize / 4);
+    width: 100%;
+    margin: (@stairLoaderSize / 16);
+    animation: stairLoaderAnim 1.5s linear infinite;
+    &:nth-child(1) {
+      animation-delay: 0.15s;
+    }
+    &:nth-child(2) {
+      animation-delay: 0.3s;
+    }
+    &:nth-child(3) {
+      animation-delay: 0.45s;
+    }
+  }
+}
+
+@keyframes stairLoaderAnim {
+  0% {
+    transform: 0;
+  }
+  25% {
+    transform: translate(-(@stairLoaderSize / 2));
+  }
+  50% {
+    transform: 0;
+  }
+  75% {
+    transform: translate((@stairLoaderSize / 2));
+  }
+  100% {
+    transform: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stairLoader,
+  .stairLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}`
   },
 }
 export default stairLoader

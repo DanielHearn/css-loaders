@@ -5,14 +5,13 @@ const sliderLoader = {
   link: 'https://codepen.io/danhearn/pen/XXZMbY',
   color: '#714eaf',
   code: {
-    html: `<div class='sliderLoader' role='status' aria-label='Loading'>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-  <div class='sliderLoader__rect'></div>
-</div>
-        `,
+    html: `<div class="sliderLoader" role="status" aria-label="Loading">
+  <div class="sliderLoader__rect"></div>
+  <div class="sliderLoader__rect"></div>
+  <div class="sliderLoader__rect"></div>
+  <div class="sliderLoader__rect"></div>
+  <div class="sliderLoader__rect"></div>
+</div>`,
     css: `.sliderLoader {
   display: flex;
   justify-content: center;
@@ -86,6 +85,87 @@ $sliderLoaderRectWidth: 8px;
     }
   }
 }
+@keyframes sliderLoaderAnim {
+  0% {
+    transform: scaleY(1);
+  }
+  25% {
+    transform: scaleY(3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sliderLoader,
+  .sliderLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}`,
+    sass: `$sliderLoaderTiming: 1.4s
+$sliderLoaderRectTiming: 0.15s
+$sliderLoaderRectHeight: 20px
+$sliderLoaderRectWidth: 8px
+
+.sliderLoader
+  display: flex
+  justify-content: center
+  align-items: center
+  &__rect
+    height: $sliderLoaderRectHeight
+    width: $sliderLoaderRectWidth
+    background-color: white
+    display: inline-block
+    animation: sliderLoaderAnim $sliderLoaderTiming ease-in-out infinite
+    margin-right: 4px
+    @for $i from 1 through 5
+      &:nth-child(#{$i})
+        animation-delay: $sliderLoaderRectTiming * $i
+
+@keyframes sliderLoaderAnim
+  0%
+    transform: scaleY(1)
+  25%
+    transform: scaleY(3)
+  50%
+    transform: scaleY(1)
+  100%
+    transform: scaleY(1)
+
+@media (prefers-reduced-motion: reduce)
+  .sliderLoader,
+  .sliderLoader *
+    animation: none !important
+    transition: none !important`,
+    less: `@sliderLoaderTiming: 1.4s;
+@sliderLoaderRectTiming: 0.15s;
+@sliderLoaderRectHeight: 20px;
+@sliderLoaderRectWidth: 8px;
+
+.sliderLoader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  &__rect {
+    height: @sliderLoaderRectHeight;
+    width: @sliderLoaderRectWidth;
+    background-color: white;
+    display: inline-block;
+    animation: sliderLoaderAnim @sliderLoaderTiming ease-in-out infinite;
+    margin-right: 4px;
+    each(range(5), {
+      &:nth-child(@{value}) {
+        animation-delay: @sliderLoaderRectTiming * @value;
+      }
+    });
+  }
+}
+
 @keyframes sliderLoaderAnim {
   0% {
     transform: scaleY(1);

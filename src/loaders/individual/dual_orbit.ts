@@ -5,7 +5,7 @@ const dualOrbitLoader = {
   link: 'https://codepen.io/danhearn/pen/ZExPMEV',
   color: '#b6599b',
   code: {
-    html: `<div class="dualOrbitLoader" role='status' aria-label='Loading'>
+    html: `<div class="dualOrbitLoader" role="status" aria-label="Loading">
   <div class="dualOrbitLoader__circle"></div>
   <div class="dualOrbitLoader__orbit"></div>
   <div class="dualOrbitLoader__orbit2">
@@ -56,7 +56,9 @@ const dualOrbitLoader = {
     transition: none !important;
   }
 }`,
-      scss: `$dualOrbitLoaderSize: 3em;
+      scss: `@use "sass:math";
+
+$dualOrbitLoaderSize: 3em;
 $dualOrbitLoaderColor: #fefefe;
 
 .dualOrbitLoader {
@@ -73,17 +75,17 @@ $dualOrbitLoaderColor: #fefefe;
   }
   &__orbit {
     position: absolute;
-    width: $dualOrbitLoaderSize / 2;
-    height: $dualOrbitLoaderSize / 2;
+    width: math.div($dualOrbitLoaderSize, 2);
+    height: math.div($dualOrbitLoaderSize, 2);
     background-color: $dualOrbitLoaderColor;
     border-radius: $dualOrbitLoaderSize;
     animation: 2s dualOrbitLoaderanim infinite linear;
-    &2 {
-      position: absolute;
-      width: $loaderSize / 2;
-      height: $loaderSize / 2;#
-      transform: rotate(180deg);
-    }
+  }
+  &__orbit2 {
+    position: absolute;
+    width: math.div($dualOrbitLoaderSize, 2);
+    height: math.div($dualOrbitLoaderSize, 2);
+    transform: rotate(180deg);
   }
 }
 
@@ -93,6 +95,93 @@ $dualOrbitLoaderColor: #fefefe;
   }
   to {
     transform: rotate(360deg) translate(-$dualOrbitLoaderSize) rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dualOrbitLoader,
+  .dualOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}`,
+    sass: `@use "sass:math"
+
+$dualOrbitLoaderSize: 3em
+$dualOrbitLoaderColor: #fefefe
+
+.dualOrbitLoader
+  position: relative
+  top: 0
+  display: flex
+  align-items: center
+  justify-content: center
+  &__circle
+    width: $dualOrbitLoaderSize
+    height: $dualOrbitLoaderSize
+    background-color: $dualOrbitLoaderColor
+    border-radius: $dualOrbitLoaderSize
+  &__orbit
+    position: absolute
+    width: math.div($dualOrbitLoaderSize, 2)
+    height: math.div($dualOrbitLoaderSize, 2)
+    background-color: $dualOrbitLoaderColor
+    border-radius: $dualOrbitLoaderSize
+    animation: 2s dualOrbitLoaderanim infinite linear
+  &__orbit2
+    position: absolute
+    width: math.div($dualOrbitLoaderSize, 2)
+    height: math.div($dualOrbitLoaderSize, 2)
+    transform: rotate(180deg)
+
+@keyframes dualOrbitLoaderanim
+  from
+    transform: rotate(0deg) translate(-$dualOrbitLoaderSize) rotate(0deg)
+  to
+    transform: rotate(360deg) translate(-$dualOrbitLoaderSize) rotate(-360deg)
+
+@media (prefers-reduced-motion: reduce)
+  .dualOrbitLoader,
+  .dualOrbitLoader *
+    animation: none !important
+    transition: none !important`,
+    less: `@dualOrbitLoaderSize: 3em;
+@dualOrbitLoaderColor: #fefefe;
+
+.dualOrbitLoader {
+  position: relative;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &__circle {
+    width: @dualOrbitLoaderSize;
+    height: @dualOrbitLoaderSize;
+    background-color: @dualOrbitLoaderColor;
+    border-radius: @dualOrbitLoaderSize;
+  }
+  &__orbit {
+    position: absolute;
+    width: (@dualOrbitLoaderSize / 2);
+    height: (@dualOrbitLoaderSize / 2);
+    background-color: @dualOrbitLoaderColor;
+    border-radius: @dualOrbitLoaderSize;
+    animation: 2s dualOrbitLoaderanim infinite linear;
+  }
+  &__orbit2 {
+    position: absolute;
+    width: (@dualOrbitLoaderSize / 2);
+    height: (@dualOrbitLoaderSize / 2);
+    transform: rotate(180deg);
+  }
+}
+
+@keyframes dualOrbitLoaderanim {
+  from {
+    transform: rotate(0deg) translate(-@dualOrbitLoaderSize) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translate(-@dualOrbitLoaderSize) rotate(-360deg);
   }
 }
 

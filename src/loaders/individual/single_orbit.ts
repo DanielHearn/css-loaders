@@ -5,7 +5,7 @@ const singleOrbitLoader = {
   link: 'https://codepen.io/danhearn/pen/BarbJGO',
   color: '#b6596c',
   code: {
-    html: `<div class="singleOrbitLoader" role='status' aria-label='Loading'>
+    html: `<div class="singleOrbitLoader" role="status" aria-label="Loading">
   <div class="singleOrbitLoader__circle"></div>
   <div class="singleOrbitLoader__orbit"></div>
 </div>`,
@@ -78,6 +78,82 @@ $singleOrbitLoaderColor: #fefefe;
   }
   to {
     transform: rotate(360deg) translate(-$singleOrbitLoaderSize) rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .singleOrbitLoader,
+  .singleOrbitLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}`,
+    sass: `@use "sass:math"
+
+$singleOrbitLoaderSize: 3em
+$singleOrbitLoaderColor: #fefefe
+
+.singleOrbitLoader
+  position: relative
+  top: 0
+  display: flex
+  align-items: center
+  justify-content: center
+  &__circle
+    width: $singleOrbitLoaderSize
+    height: $singleOrbitLoaderSize
+    background-color: $singleOrbitLoaderColor
+    border-radius: $singleOrbitLoaderSize
+  &__orbit
+    position: absolute
+    width: math.div($singleOrbitLoaderSize, 2)
+    height: math.div($singleOrbitLoaderSize, 2)
+    background-color: $singleOrbitLoaderColor
+    border-radius: $singleOrbitLoaderSize
+    animation: 2s singleorbitloaderanim infinite linear
+
+@keyframes singleorbitloaderanim
+  from
+    transform: rotate(0deg) translate(-$singleOrbitLoaderSize) rotate(0deg)
+  to
+    transform: rotate(360deg) translate(-$singleOrbitLoaderSize) rotate(-360deg)
+
+@media (prefers-reduced-motion: reduce)
+  .singleOrbitLoader,
+  .singleOrbitLoader *
+    animation: none !important
+    transition: none !important`,
+    less: `@singleOrbitLoaderSize: 3em;
+@singleOrbitLoaderColor: #fefefe;
+
+.singleOrbitLoader {
+  position: relative;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &__circle {
+    width: @singleOrbitLoaderSize;
+    height: @singleOrbitLoaderSize;
+    background-color: @singleOrbitLoaderColor;
+    border-radius: @singleOrbitLoaderSize;
+  }
+  &__orbit {
+    position: absolute;
+    width: (@singleOrbitLoaderSize / 2);
+    height: (@singleOrbitLoaderSize / 2);
+    background-color: @singleOrbitLoaderColor;
+    border-radius: @singleOrbitLoaderSize;
+    animation: 2s singleorbitloaderanim infinite linear;
+  }
+}
+
+@keyframes singleorbitloaderanim {
+  from {
+    transform: rotate(0deg) translate(-@singleOrbitLoaderSize) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translate(-@singleOrbitLoaderSize) rotate(-360deg);
   }
 }
 
