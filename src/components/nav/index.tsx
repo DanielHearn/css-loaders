@@ -52,7 +52,7 @@ export default function Nav(): React.JSX.Element {
                 <Link to={`/${loader.key}`} onClick={() => setChangelogOpen(false)}>
                   {loader.name}
                 </Link>
-                <time dateTime={loader.date}>{new Date(`${loader.date}T00:00:00`).toLocaleDateString('en-GB', {
+                <time dateTime={loader.date}>{new Date(`${loader.date.slice(0, 10)}T00:00:00`).toLocaleDateString('en-GB', {
                   day: 'numeric',
                   month: 'short',
                   year: 'numeric',
