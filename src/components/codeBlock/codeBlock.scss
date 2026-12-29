@@ -65,17 +65,4 @@
     white-space: pre-wrap;
     word-break: break-word;
   }
-  .code_codepen {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    height: 42px;
-    button {
-      align-items: center;
-    }
-    svg {
-      font-size: 20px;
-      padding-left: 0.5em;
-    }
-  }
 }

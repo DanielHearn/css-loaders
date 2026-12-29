@@ -2,7 +2,6 @@ const sliderLoader = {
   name: 'Slider',
   date: '2020-06-10',
   key: 'slider',
-  link: 'https://codepen.io/danhearn/pen/XXZMbY',
   color: '#714eaf',
   code: {
     html: `<div class="sliderLoader" role="status" aria-label="Loading">

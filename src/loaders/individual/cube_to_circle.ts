@@ -2,7 +2,6 @@ const cubeToCircleLoader = {
   name: 'Cube to Circle',
   date: '2022-08-24',
   key: 'cube_to_circle',
-  link: 'https://codepen.io/danhearn/pen/NpBgmK',
   color: '#d74b48',
   code: {
     html: `<div class="cubeToCircleLoader" role="status" aria-label="Loading">

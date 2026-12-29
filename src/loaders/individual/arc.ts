@@ -2,7 +2,6 @@ const arcLoader = {
   name: 'Arc',
   date: '2023-07-30',
   key: 'arc',
-  link: 'https://codepen.io/danhearn/pen/vYQQoWw',
   color: '#714eaf',
   code: {
     html: `<div class="arcLoader" role="status" aria-label="Loading">

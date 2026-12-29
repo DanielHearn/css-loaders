@@ -2,7 +2,6 @@ const loader = {
   name: 'Rounded Bar Continuous',
   date: '2023-09-02',
   key: 'rounded_bar_continuous',
-  link: 'https://codepen.io/danhearn/pen/eYbdOvp',
   color: '#dec154',
   code: {
     html: `<div class="roundedBarContinuousLoader" role="status" aria-label="Loading">

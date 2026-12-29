@@ -2,7 +2,6 @@ const hollowBoxLoader = {
   name: 'Hollow Box',
   date: '2020-06-10',
   key: 'hollow_box',
-  link: 'https://codepen.io/danhearn/pen/MvqgdM',
   color: '#22958b',
   code: {
     html: `<div class="hollowLoader" role="status" aria-label="Loading">

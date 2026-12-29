@@ -2,7 +2,6 @@ const dualOrbitLoader = {
   name: 'Dual Orbit',
   date: '2022-08-22',
   key: 'dual_orbit',
-  link: 'https://codepen.io/danhearn/pen/ZExPMEV',
   color: '#b6599b',
   code: {
     html: `<div class="dualOrbitLoader" role="status" aria-label="Loading">

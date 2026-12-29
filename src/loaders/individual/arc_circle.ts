@@ -2,7 +2,6 @@ const arcCircleLoader = {
   name: 'Arc Circle',
   date: '2023-08-05',
   key: 'arc_circle',
-  link: 'https://codepen.io/danhearn/pen/oNQVdVd',
   color: '#4ca98b',
   code: {
     html: `<div class="arcCircleLoader" role="status" aria-label="Loading">

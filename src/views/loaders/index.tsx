@@ -81,7 +81,6 @@ export default function Loaders({
           key={`${storedLoader.key}_${language}`}
           language={language}
           code={draft.code[language]}
-          link={storedLoader.link}
           onChange={(code) => drafts.edit(storedLoader, language, code)}
           onReset={() => drafts.reset(storedLoader)}
           modified={draft.modified}

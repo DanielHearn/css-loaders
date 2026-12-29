@@ -2,7 +2,6 @@ const loader = {
   name: 'Text',
   date: '2023-09-03',
   key: 'text',
-  link: 'https://codepen.io/danhearn/pen/PoXGmNe',
   color: '#af4e73',
   code: {
     html: `<div class="textLoader" role="status" aria-label="Loading">

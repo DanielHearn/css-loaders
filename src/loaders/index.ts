@@ -50,7 +50,6 @@ export type Loader = {
   date: string,
   color: string,
   key: string,
-  link?: string,
   code: {
     html: string,
     css: string,

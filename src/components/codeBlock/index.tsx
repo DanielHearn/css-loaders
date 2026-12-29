@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import Button from './../../components/button'
 import { CopyToClipboard } from 'react-copy-to-clipboard';
 import { capitaliseAll } from './../../helpers'
-import { FaRegClipboard, FaExternalLinkAlt } from "react-icons/fa";
+import { FaRegClipboard } from "react-icons/fa";
 import { toast } from 'react-toastify';
 import { Annotation, Extension } from '@codemirror/state';
 import { EditorView, lineNumbers } from '@codemirror/view';
@@ -42,7 +42,6 @@ function languageExtension(language: CodeLanguage): Extension {
 type Props = {
   language: CodeLanguage,
   code: string,
-  link?: string,
   onChange?: (code: string) => void,
   onReset?: () => void,
   modified?: boolean,
@@ -52,7 +51,6 @@ type Props = {
 export default function CodeContainer({
   language,
   code,
-  link,
   onChange,
   onReset,
   modified = false,
@@ -117,7 +115,6 @@ export default function CodeContainer({
       {modified && onReset && (
         <Button type="primary" title="Reset to the original code" onClick={onReset}>Reset</Button>
       )}
-      {link && <a href={link} target='_blank' rel="noopener noreferrer" className='code_codepen'><Button type="primary" title="Open CodePen Editor">CodePen <FaExternalLinkAlt/></Button></a>}
     </div>
     <div className="code_content">
       <div className="code_block" ref={editorRef}></div>

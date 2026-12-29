@@ -2,7 +2,6 @@ const barLoader = {
   name: 'Bar',
   date: '2020-06-10',
   key: 'bar',
-  link: 'https://codepen.io/danhearn/pen/aPmjWJ',
   color: '#e6653c',
   code: {
     html: `<div class="barLoader" role="status" aria-label="Loading">

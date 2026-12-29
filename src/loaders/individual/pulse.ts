@@ -2,7 +2,6 @@ const pulseLoader = {
   name: 'Pulse',
   date: '2020-06-10',
   key: 'pulse',
-  link: 'https://codepen.io/danhearn/pen/xLJvam',
   color: '#62af65',
   code: {
     html: `<div class="pulseLoader" role="status" aria-label="Loading"></div>`,

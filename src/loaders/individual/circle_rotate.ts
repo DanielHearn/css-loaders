@@ -2,7 +2,6 @@ const cubeToCircleLoader = {
   name: 'Circle Rotate',
   date: '2023-01-11',
   key: 'circle_rotate',
-  link: 'https://codepen.io/danhearn/pen/OJwmjwz',
   color: '#9f3755',
   code: {
     html: `<div class="circleRotateLoader" role="status" aria-label="Loading">

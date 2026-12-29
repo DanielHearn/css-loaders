@@ -2,7 +2,6 @@ const loader = {
   name: 'Square Plus',
   date: '2023-08-25',
   key: 'square_plus',
-  link: 'https://codepen.io/danhearn/pen/ZEVbXxr',
   color: '#cf4a70',
   code: {
     html: `<div class="squarePlusLoader" role="status" aria-label="Loading">
