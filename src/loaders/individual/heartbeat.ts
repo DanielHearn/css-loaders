@@ -19,8 +19,8 @@ const heartbeatLoader = {
   border-radius: 50%;
   position: absolute;
   background-color: white;
-  animation: heartbeatLoaderAnim 1.2s ease-in-out infinite;
-  transform: scale(0);
+  animation: heartbeatLoaderAnim 1.2s ease-in-out infinite backwards;
+  transform: scale(1);
   outline: 1px solid transparent;
 }
 .heartbeatLoader .heartbeatLoader__pulse:nth-child(2) {
@@ -57,8 +57,8 @@ $heartbeatLoaderTiming: 1.2s;
     border-radius: 50%;
     position: absolute;
     background-color: white;
-    animation: heartbeatLoaderAnim $heartbeatLoaderTiming ease-in-out infinite;
-    transform: scale(0);
+    animation: heartbeatLoaderAnim $heartbeatLoaderTiming ease-in-out infinite backwards;
+    transform: scale(1);
     outline: 1px solid transparent;
     &:nth-child(2) {
       animation-delay: 0.22s;
@@ -96,8 +96,8 @@ $heartbeatLoaderTiming: 1.2s
     border-radius: 50%
     position: absolute
     background-color: white
-    animation: heartbeatLoaderAnim $heartbeatLoaderTiming ease-in-out infinite
-    transform: scale(0)
+    animation: heartbeatLoaderAnim $heartbeatLoaderTiming ease-in-out infinite backwards
+    transform: scale(1)
     outline: 1px solid transparent
     &:nth-child(2)
       animation-delay: 0.22s
@@ -130,8 +130,8 @@ $heartbeatLoaderTiming: 1.2s
     border-radius: 50%;
     position: absolute;
     background-color: white;
-    animation: heartbeatLoaderAnim @heartbeatLoaderTiming ease-in-out infinite;
-    transform: scale(0);
+    animation: heartbeatLoaderAnim @heartbeatLoaderTiming ease-in-out infinite backwards;
+    transform: scale(1);
     outline: 1px solid transparent;
     &:nth-child(2) {
       animation-delay: 0.22s;

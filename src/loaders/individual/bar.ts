@@ -12,7 +12,7 @@ const barLoader = {
 }
 .barLoader .barLoader__bar {
   width: 100%;
-  opacity: 0;
+  opacity: 1;
   height: 1.5em;
   background: #fefefe;
   animation: barLoaderAnim 2.5s infinite cubic-bezier(0.61, 0.33, 0.39, 0.79);
@@ -59,7 +59,7 @@ $barLoaderColor: #fefefe;
   width: $barLoaderMaxWidth;
   &__bar {
     width: 100%;
-    opacity: 0;
+    opacity: 1;
     height: $barLoaderHeight;
     background: $barLoaderColor;
     animation: barLoaderAnim $barLoaderTiming infinite cubic-bezier(0.61, 0.33, 0.39, 0.79);
@@ -107,7 +107,7 @@ $barLoaderColor: #fefefe
   width: $barLoaderMaxWidth
   &__bar
     width: 100%
-    opacity: 0
+    opacity: 1
     height: $barLoaderHeight
     background: $barLoaderColor
     animation: barLoaderAnim $barLoaderTiming infinite cubic-bezier(0.61, 0.33, 0.39, 0.79)
@@ -147,7 +147,7 @@ $barLoaderColor: #fefefe
   width: @barLoaderMaxWidth;
   &__bar {
     width: 100%;
-    opacity: 0;
+    opacity: 1;
     height: @barLoaderHeight;
     background: @barLoaderColor;
     animation: barLoaderAnim @barLoaderTiming infinite cubic-bezier(0.61, 0.33, 0.39, 0.79);

@@ -18,9 +18,9 @@ const threeDotLoader = {
   height: 1.4em;
   border-radius: 1.4em;
   background-color: white;
-  transform: scale(0);
+  transform: scale(1);
   display: inline-block;
-  animation: threedotloaderanim 1.6s infinite ease-in-out;
+  animation: threedotloaderanim 1.6s infinite backwards ease-in-out;
 }
 .threeDotLoader .threeDotLoader__dot:nth-child(1) {
   animation-delay: 0s;
@@ -69,9 +69,9 @@ $threeDotLoaderAnimDelay: 0.25s;
     height: $threeDotLoaderSize;
     border-radius: $threeDotLoaderSize;
     background-color: white;
-    transform: scale(0);
+    transform: scale(1);
     display: inline-block;
-    animation: threedotloaderanim 1.6s infinite ease-in-out;
+    animation: threedotloaderanim 1.6s infinite backwards ease-in-out;
     @for $i from 0 through 3 {
       &:nth-child(#{$i + 1}) {
         animation-delay: $threeDotLoaderAnimDelay * $i;
@@ -106,9 +106,9 @@ $threeDotLoaderAnimDelay: 0.25s
     height: $threeDotLoaderSize
     border-radius: $threeDotLoaderSize
     background-color: white
-    transform: scale(0)
+    transform: scale(1)
     display: inline-block
-    animation: threedotloaderanim 1.6s infinite ease-in-out
+    animation: threedotloaderanim 1.6s infinite backwards ease-in-out
     @for $i from 0 through 3
       &:nth-child(#{$i + 1})
         animation-delay: $threeDotLoaderAnimDelay * $i
@@ -141,9 +141,9 @@ $threeDotLoaderAnimDelay: 0.25s
     height: @threeDotLoaderSize;
     border-radius: @threeDotLoaderSize;
     background-color: white;
-    transform: scale(0);
+    transform: scale(1);
     display: inline-block;
-    animation: threedotloaderanim 1.6s infinite ease-in-out;
+    animation: threedotloaderanim 1.6s infinite backwards ease-in-out;
     each(range(4), {
       &:nth-child(@{value}) {
         animation-delay: @threeDotLoaderAnimDelay * (@value - 1);
