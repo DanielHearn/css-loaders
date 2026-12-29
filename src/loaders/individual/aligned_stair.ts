@@ -64,7 +64,9 @@ const stairLoader = {
     transition: none !important;
   }
 }`,
-    scss: `$alignedStairLoaderSize: 60px;
+    scss: `@use "sass:math";
+
+$alignedStairLoaderSize: 60px;
 
 .alignedStairLoader {
   width: $alignedStairLoaderSize;
@@ -77,9 +79,9 @@ const stairLoader = {
   &__line {
     background: white;
     display: inline-block;
-    height: $alignedStairLoaderSize / 4;
+    height: math.div($alignedStairLoaderSize, 4);
     width: 100%;
-    margin: $alignedStairLoaderSize / 16;
+    margin: math.div($alignedStairLoaderSize, 16);
     animation: alignedStairLoaderSizeAnim 5s linear infinite;
     &:nth-child(1) {
       animation-delay: 0s;
@@ -98,16 +100,16 @@ const stairLoader = {
     transform: 0;
   }
   16.666% {
-    transform: translate(-$alignedStairLoaderSize / 1.5);
+    transform: translate(math.div(-$alignedStairLoaderSize, 1.5));
   }
   33.333% {
-    transform: translate(-$alignedStairLoaderSize / 1.5);
+    transform: translate(math.div(-$alignedStairLoaderSize, 1.5));
   }
   66.666% {
-    transform: translate($alignedStairLoaderSize / 1.5);
+    transform: translate(math.div($alignedStairLoaderSize, 1.5));
   }
   83.333% {
-    transform: translate($alignedStairLoaderSize / 1.5);
+    transform: translate(math.div($alignedStairLoaderSize, 1.5));
   }
   100% {
     transform: 0

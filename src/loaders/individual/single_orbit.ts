@@ -46,7 +46,9 @@ const singleOrbitLoader = {
     transition: none !important;
   }
 }`,
-      scss: `$singleOrbitLoaderSize: 3em;
+      scss: `@use "sass:math";
+
+$singleOrbitLoaderSize: 3em;
 $singleOrbitLoaderColor: #fefefe;
 
 .singleOrbitLoader {
@@ -63,8 +65,8 @@ $singleOrbitLoaderColor: #fefefe;
   }
   &__orbit {
     position: absolute;
-    width: $singleOrbitLoaderSize / 2;
-    height: $singleOrbitLoaderSize / 2;
+    width: math.div($singleOrbitLoaderSize, 2);
+    height: math.div($singleOrbitLoaderSize, 2);
     background-color: $singleOrbitLoaderColor;
     border-radius: $singleOrbitLoaderSize;
     animation: 2s singleorbitloaderanim infinite linear;

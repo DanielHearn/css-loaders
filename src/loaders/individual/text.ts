@@ -52,7 +52,9 @@ const loader = {
     transition: none !important;
   }
 }`,
-    scss: `$textLoaderSize: 100px;
+    scss: `@use "sass:math";
+
+$textLoaderSize: 100px;
 
 .textLoader {
   width: $textLoaderSize * 1.5;
@@ -63,12 +65,12 @@ const loader = {
   opacity: 0.8;
   gap: 8px;
   &__title {
-    height: $textLoaderSize / 3;
+    height: math.div($textLoaderSize, 3);
     width: 60%;
     background: white;
   }
   &__text {
-    height: $textLoaderSize / 5;
+    height: math.div($textLoaderSize, 5);
     width: 100%;
     background: white;
   }

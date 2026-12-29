@@ -1,6 +1,6 @@
 import React from 'react';
 import Tabs from '../tabs';
-import { shallow } from 'enzyme';
+import { render, fireEvent } from '@testing-library/react';
 
 test('FilteredGrid content', () => {
   const tabItems = [
@@ -14,16 +14,19 @@ test('FilteredGrid content', () => {
       name: 'Tab 2',
       content: 'Text 2'
     }
-  ]  
-  const tabs = shallow(<Tabs tabs={tabItems}/>);
-  expect(tabs.find('.tab').length).toBe(tabItems.length);
-  expect(tabs.find('.tabs').childAt(0).hasClass('active')).toBe(true);
-  expect(tabs.find('.tabs').childAt(1).hasClass('active')).toBe(false);
-  expect(tabs.find('.tabs_content').text()).toBe(tabItems[0].content);
-  
-  tabs.find('.tabs').childAt(1).simulate('click')
-  expect(tabs.find('.tab').length).toBe(tabItems.length);
-  expect(tabs.find('.tabs').childAt(0).hasClass('active')).toBe(false);
-  expect(tabs.find('.tabs').childAt(1).hasClass('active')).toBe(true);
-  expect(tabs.find('.tabs_content').text()).toBe(tabItems[1].content);
+  ]
+  const { container } = render(<Tabs tabs={tabItems}/>);
+  const tabs = () => container.querySelector('.tabs') as HTMLElement;
+  const content = () => container.querySelector('.tabs_content')?.textContent;
+
+  expect(container.querySelectorAll('.tab').length).toBe(tabItems.length);
+  expect(tabs().children[0]).toHaveClass('active');
+  expect(tabs().children[1]).not.toHaveClass('active');
+  expect(content()).toBe(tabItems[0].content);
+
+  fireEvent.click(tabs().children[1]);
+  expect(container.querySelectorAll('.tab').length).toBe(tabItems.length);
+  expect(tabs().children[0]).not.toHaveClass('active');
+  expect(tabs().children[1]).toHaveClass('active');
+  expect(content()).toBe(tabItems[1].content);
 });

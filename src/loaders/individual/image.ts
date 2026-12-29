@@ -61,7 +61,9 @@ const imageLoader = {
     transition: none !important;
   }
 }`,
-    scss: `$imageLoaderSize: 100px;
+    scss: `@use "sass:math";
+
+$imageLoaderSize: 100px;
 
 .imageLoader {
   width: $imageLoaderSize * 1.5;
@@ -83,17 +85,17 @@ const imageLoader = {
     height: $imageLoaderSize;
     background: white;
     border-radius: 8px;
-    bottom: -($imageLoaderSize / 2 + 8px);
+    bottom: -(math.div($imageLoaderSize, 2) + 8px);
     right: 0;
   }
   &__sun {
     position: absolute;
-    width: $imageLoaderSize / 2.5; 
-    height: $imageLoaderSize / 2.5;
+    width: math.div($imageLoaderSize, 2.5); 
+    height: math.div($imageLoaderSize, 2.5);
     background: white;
     border-radius: 50%;
-    top: $imageLoaderSize / 4.5;
-    left: $imageLoaderSize / 5;
+    top: math.div($imageLoaderSize, 4.5);
+    left: math.div($imageLoaderSize, 5);
   }
 }
 
@@ -116,7 +118,9 @@ const imageLoader = {
     transition: none !important;
   }
 }`,
-    sass: `$imageLoaderSize: 100px
+    sass: `@use "sass:math"
+
+$imageLoaderSize: 100px
 
 .imageLoader
   width: $imageLoaderSize * 1.5
@@ -138,16 +142,16 @@ const imageLoader = {
     height: $imageLoaderSize
     background: white
     border-radius: 8px
-    bottom: -($imageLoaderSize / 2 + 8px)
+    bottom: -(math.div($imageLoaderSize, 2) + 8px)
     right: 0
   &__sun
     position: absolute
-    width: $imageLoaderSize / 2.5
-    height: $imageLoaderSize / 2.5
+    width: math.div($imageLoaderSize, 2.5)
+    height: math.div($imageLoaderSize, 2.5)
     background: white
     border-radius: 50%
-    top: $imageLoaderSize / 4.5
-    left: $imageLoaderSize / 5
+    top: math.div($imageLoaderSize, 4.5)
+    left: math.div($imageLoaderSize, 5)
 
 @keyframes imageLoaderAnim
   0%

@@ -1,8 +1,8 @@
 
 import React, { useState } from 'react';
 import {
-  useRouteMatch,
-  Redirect
+  useMatch,
+  Navigate
 } from "react-router-dom";
 import { useMedia } from 'react-media'
 import { ScreenTypes } from '../../store/actions'
@@ -53,8 +53,8 @@ export default function Loaders({
   screen = ScreenTypes.LARGE_SCREEN,
   reduceMotion = false,
   onToggleReducedMotion,
-} : Props) : JSX.Element {
-  const loaderMatch = useRouteMatch<{ loaderName: string }>('/:loaderName');
+} : Props) : React.JSX.Element {
+  const loaderMatch = useMatch('/:loaderName');
   let loaderName = 'square'
   if (loaderMatch) {
     loaderName = loaderMatch.params.loaderName;
@@ -190,7 +190,7 @@ export default function Loaders({
     }
   } else {
     return (
-      <Redirect to="/square"/>
+      <Navigate to="/square"/>
     );
   }
 }

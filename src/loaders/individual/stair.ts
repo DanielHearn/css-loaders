@@ -61,7 +61,9 @@ const stairLoader = {
     transition: none !important;
   }
 }`,
-    scss: `$stairLoaderSize: 60px;
+    scss: `@use "sass:math";
+
+$stairLoaderSize: 60px;
 
 .stairLoader {
   width: $stairLoaderSize;
@@ -74,9 +76,9 @@ const stairLoader = {
   &__line {
     background: white;
     display: inline-block;
-    height: $stairLoaderSize / 4;
+    height: math.div($stairLoaderSize, 4);
     width: 100%;
-    margin: $stairLoaderSize / 16;
+    margin: math.div($stairLoaderSize, 16);
     animation: stairLoaderAnim 1.5s linear infinite;
     &:nth-child(1) {
       animation-delay: 0.15s;
@@ -95,13 +97,13 @@ const stairLoader = {
     transform: 0;
   }
   25% {
-    transform: translate(-$stairLoaderSize / 2);
+    transform: translate(math.div(-$stairLoaderSize, 2));
   }
   50% {
     transform: 0
   }
   75% {
-    transform: translate($stairLoaderSize / 2);
+    transform: translate(math.div($stairLoaderSize, 2));
   }
   100% {
     transform: 0

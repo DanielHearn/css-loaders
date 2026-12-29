@@ -3,7 +3,9 @@
 import { mobile, desktop } from './../constants'
 import loaders from './../../src/loaders'
 
-const baseUrl = Cypress.config().baseUrl 
+const baseUrl = Cypress.config().baseUrl
+
+const firstLine = (code) => code.split('\n')[0]
 
 context('Loader', () => {
   describe('Desktop', () => {

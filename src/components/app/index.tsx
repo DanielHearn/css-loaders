@@ -1,6 +1,6 @@
 
 import React, { Suspense, useEffect, useState } from 'react'
-import { HashRouter as Router, Switch, Route, Redirect } from 'react-router-dom'
+import { HashRouter as Router, Routes, Route } from 'react-router-dom'
 import { Provider, connect } from 'react-redux'
 import { mediaQueries } from './../../constants'
 import { useMedia } from 'react-media'
@@ -53,19 +53,18 @@ function App({ screen, setSmallScreen, setMediumScreen, setLargeScreen }: any) {
   return (
     <div className={`app ${screen.toLowerCase()}${reduceMotion ? ' app_reduce_motion' : ''}`}>
       <Nav />
-      <Switch>
+      <Routes>
+        {/* Every path shows the loaders view, which picks the loader from the URL (and redirects unknown ones). */}
         <Route
-          path="/"
-          render={(routeProps) => (
+          path="*"
+          element={
             <ConnectedLoaders
-              {...routeProps}
               reduceMotion={reduceMotion}
               onToggleReducedMotion={setReduceMotion}
             />
-          )}
+          }
         />
-        <Redirect to="/" />
-      </Switch>
+      </Routes>
       <ToastContainer
         position={screen === ScreenTypes.SMALL_SCREEN ? 'bottom-left' : 'top-left'}
         limit={3}

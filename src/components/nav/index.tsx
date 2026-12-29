@@ -8,7 +8,7 @@ const loaderChangelog = loaders.slice().sort((a, b) =>
   b.date.localeCompare(a.date) || a.name.localeCompare(b.name)
 )
 
-export default function Nav(): JSX.Element {
+export default function Nav(): React.JSX.Element {
   const [changelogOpen, setChangelogOpen] = useState(false)
   const toolsRef = useRef<HTMLDivElement>(null)
 

@@ -61,14 +61,16 @@ const squareLoader = {
     transition: none !important;
   }
 }`,
-    scss: `$squareTiming: 0.3s;
+    scss: `@use "sass:math";
+
+$squareTiming: 0.3s;
 $squareSize: 4em;
 
 .squareLoader {
   max-width: $squareSize;
   &__square {
-    height: $squareSize/2;
-    width: $squareSize/2;
+    height: math.div($squareSize, 2);
+    width: math.div($squareSize, 2);
     background-color: white;
     float: right;
     animation: squareLoaderAnim 3s infinite; 

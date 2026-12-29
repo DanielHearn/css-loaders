@@ -1,6 +1,6 @@
 import React from 'react';
 import MobileNav from '../mobileNav';
-import { shallow } from 'enzyme';
+import { render, fireEvent } from '@testing-library/react';
 import { TiMediaPlay, TiCode, TiThSmall } from "react-icons/ti";
 
 test('FilteredGrid content', () => {
@@ -25,24 +25,27 @@ test('FilteredGrid content', () => {
       content: ('Tab 3 Content')
     }
   ]
-  const mobileNav = shallow(<MobileNav tabs={tabs}/>);
-  expect(mobileNav.find('.mobile_nav_tab').length).toBe(tabs.length);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(0).hasClass('active')).toBe(true);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(1).hasClass('active')).toBe(false);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(2).hasClass('active')).toBe(false);
-  expect(mobileNav.find('.mobile_nav_content').text()).toBe(tabs[0].content);
-  
-  mobileNav.find('.mobile_nav_tabs').childAt(1).simulate('click')
-  expect(mobileNav.find('.mobile_nav_tab').length).toBe(tabs.length);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(0).hasClass('active')).toBe(false);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(1).hasClass('active')).toBe(true);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(2).hasClass('active')).toBe(false);
-  expect(mobileNav.find('.mobile_nav_content').text()).toBe(tabs[1].content);
+  const { container } = render(<MobileNav tabs={tabs}/>);
+  const tabButtons = () => Array.from(container.querySelectorAll('.mobile_nav_tab'));
+  const content = () => container.querySelector('.mobile_nav_content')?.textContent;
 
-  mobileNav.find('.mobile_nav_tabs').childAt(2).simulate('click')
-  expect(mobileNav.find('.mobile_nav_tab').length).toBe(tabs.length);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(0).hasClass('active')).toBe(false);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(1).hasClass('active')).toBe(false);
-  expect(mobileNav.find('.mobile_nav_tabs').childAt(2).hasClass('active')).toBe(true);
-  expect(mobileNav.find('.mobile_nav_content').text()).toBe(tabs[2].content);
+  expect(tabButtons().length).toBe(tabs.length);
+  expect(tabButtons()[0]).toHaveClass('active');
+  expect(tabButtons()[1]).not.toHaveClass('active');
+  expect(tabButtons()[2]).not.toHaveClass('active');
+  expect(content()).toBe(tabs[0].content);
+
+  fireEvent.click(tabButtons()[1]);
+  expect(tabButtons().length).toBe(tabs.length);
+  expect(tabButtons()[0]).not.toHaveClass('active');
+  expect(tabButtons()[1]).toHaveClass('active');
+  expect(tabButtons()[2]).not.toHaveClass('active');
+  expect(content()).toBe(tabs[1].content);
+
+  fireEvent.click(tabButtons()[2]);
+  expect(tabButtons().length).toBe(tabs.length);
+  expect(tabButtons()[0]).not.toHaveClass('active');
+  expect(tabButtons()[1]).not.toHaveClass('active');
+  expect(tabButtons()[2]).toHaveClass('active');
+  expect(content()).toBe(tabs[2].content);
 });

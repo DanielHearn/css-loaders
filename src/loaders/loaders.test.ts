@@ -48,7 +48,7 @@ function canonical(css: string): string[] {
 function classNamesIn(css: string): string[] {
   const names = new Set<string>()
   postcss.parse(css).walkRules((rule) => {
-    const matches = rule.selector.match(/\.[A-Za-z_][\w-]*/g) || []
+    const matches: string[] = rule.selector.match(/\.[A-Za-z_][\w-]*/g) || []
     matches.forEach((match) => names.add(match.slice(1)))
   })
   return Array.from(names)

@@ -1,30 +1,25 @@
 import React from 'react';
 import LoaderSelection from '../loaderSelection';
 import loaders from './../../loaders';
-import { MemoryRouter } from 'react-router';
-import { mount } from 'enzyme';
-
-const resizeWindow = (x, y) => {
-  window.innerWidth = x;
-  window.innerHeight = y;
-  window.dispatchEvent(new Event('resize'));
-}
+import { MemoryRouter } from 'react-router-dom';
+import { render } from '@testing-library/react';
 
 test('LoaderSelection', () => {
   const sortedLoaders = loaders.slice().sort((a, b) =>
     b.date.localeCompare(a.date) || a.name.localeCompare(b.name)
   )
-  const loaderSelection = mount(
+  const { container } = render(
     <MemoryRouter initialEntries={[ '/' ]}>
       <LoaderSelection/>
     </MemoryRouter>
   );
-  expect(loaderSelection.find('.grid_item').length).toBe(loaders.length)
-  loaderSelection.find('.grid_item .grid_item_title').forEach((node, i) => {
-    expect(node.text()).toContain(sortedLoaders[i].name);
+  expect(container.querySelectorAll('.grid_item').length).toBe(loaders.length)
+  container.querySelectorAll('.grid_item .grid_item_title').forEach((node, i) => {
+    expect(node.textContent).toContain(sortedLoaders[i].name);
   });
-  expect(loaderSelection.find('.loader_new_banner').length).toBe(3)
-  expect(loaderSelection.find('.loader_new_banner').map((node) =>
-    node.closest('.grid_item').find('.grid_item_title').text()
+  const banners = container.querySelectorAll('.loader_new_banner');
+  expect(banners.length).toBe(3)
+  expect(Array.from(banners).map((node) =>
+    node.closest('.grid_item')?.querySelector('.grid_item_title')?.textContent
   )).toEqual(sortedLoaders.slice(0, 3).map((loader) => loader.name))
 });

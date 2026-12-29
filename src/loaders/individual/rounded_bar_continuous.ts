@@ -52,7 +52,9 @@ const loader = {
   }
   .roundedBarContinuousLoader__bar { width: 100% !important; left: 0 !important; transform: none !important; }
 }`,
-    scss: `$roundedBarContinuousLoaderTiming: 1.75s;
+    scss: `@use "sass:math";
+
+$roundedBarContinuousLoaderTiming: 1.75s;
 $roundedBarContinuousLoaderHeight: 1.5em;
 $roundedBarContinuousLoaderMaxWidth: 10em;
 $roundedBarContinuousLoaderColor: #fefefe;
@@ -75,10 +77,10 @@ $roundedBarContinuousLoaderColor: #fefefe;
     animation: roundedBarContinuousLoaderAnim $roundedBarContinuousLoaderTiming infinite linear;
     transform-origin: 0% 50%;
     &:nth-child(1) {
-      animation-delay: $roundedBarContinuousLoaderTiming / 3;
+      animation-delay: math.div($roundedBarContinuousLoaderTiming, 3);
     }
     &:nth-child(2) {
-      animation-delay: ($roundedBarContinuousLoaderTiming / 3) * 2;
+      animation-delay: (math.div($roundedBarContinuousLoaderTiming, 3)) * 2;
     }
   }
 }

@@ -110,7 +110,9 @@ const loader = {
     transition: none !important;
   }
 }`,
-    scss: `$squarePlusLoaderSize: 6em;
+    scss: `@use "sass:math";
+
+$squarePlusLoaderSize: 6em;
 
 .squarePlusLoader {
   max-width: $squarePlusLoaderSize;
@@ -119,8 +121,8 @@ const loader = {
   grid-template-rows: repeat(3, 1fr);
   .squarePlus {
     display: flex;
-    height: $squarePlusLoaderSize/3;
-    width: $squarePlusLoaderSize/3;
+    height: math.div($squarePlusLoaderSize, 3);
+    width: math.div($squarePlusLoaderSize, 3);
     background-color: white;
     transform: translate3d(0, 0, 0);
     animation: squareplusanim 3s infinite; 

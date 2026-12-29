@@ -1,50 +1,51 @@
 import React from 'react';
 import GridItem, { GridItemTitle } from '../gridItem';
-import { shallow } from 'enzyme';
+import { render, screen, fireEvent } from '@testing-library/react';
 
 test('GridItem content', () => {
   const content = <p>Content</p>
-  const gridItem = shallow(<GridItem>{content}</GridItem>);
-  expect(gridItem.containsMatchingElement(content)).toEqual(true);
+  render(<GridItem>{content}</GridItem>);
+  expect(screen.getByText('Content')).toBeInTheDocument();
 });
 
 test('GridItem content with Title', () => {
   const content = <p>Content</p>
-  const gridItem = shallow(<GridItem>{content}</GridItem>);
-  expect(gridItem.containsMatchingElement(content)).toEqual(true);
-}); 
+  render(<GridItem>{content}</GridItem>);
+  expect(screen.getByText('Content')).toBeInTheDocument();
+});
 
 test('GridItemTitle content', () => {
   const content = <p>Title content</p>
-  const gridItemTitle = shallow(<GridItemTitle>{content}</GridItemTitle>);
-  expect(gridItemTitle.containsMatchingElement(content)).toEqual(true);
+  render(<GridItemTitle>{content}</GridItemTitle>);
+  expect(screen.getByText('Title content')).toBeInTheDocument();
 });
 
 test('GridItemTitle mouseEnter', () => {
   const content = <p>Content</p>
   const enterFunction = jest.fn()
-  const gridItem = shallow(<GridItem onMouseEnter={enterFunction}>{content}</GridItem>);
-  gridItem.simulate("mouseenter");
-  expect(enterFunction).toBeCalledTimes(1)
+  const { container } = render(<GridItem onMouseEnter={enterFunction}>{content}</GridItem>);
+  fireEvent.mouseEnter(container.firstChild as HTMLElement);
+  expect(enterFunction).toHaveBeenCalledTimes(1)
 });
 
 test('GridItemTitle mouseLeave', () => {
   const content = <p>Content</p>
   const leaveFunction = jest.fn()
-  const gridItem = shallow(<GridItem onMouseLeave={leaveFunction}>{content}</GridItem>);
-  gridItem.simulate("mouseleave");
-  expect(leaveFunction).toBeCalledTimes(1)
+  const { container } = render(<GridItem onMouseLeave={leaveFunction}>{content}</GridItem>);
+  fireEvent.mouseLeave(container.firstChild as HTMLElement);
+  expect(leaveFunction).toHaveBeenCalledTimes(1)
 });
 
 test('GridItemTitle mouseEnter and mouseLeave', () => {
   const content = <p>Content</p>
   const enterFunction = jest.fn()
   const leaveFunction = jest.fn()
-  const gridItem = shallow(<GridItem onMouseEnter={enterFunction} onMouseLeave={leaveFunction}>{content}</GridItem>);
-  gridItem.simulate("mouseenter");
-  expect(enterFunction).toBeCalledTimes(1)
-  expect(leaveFunction).toBeCalledTimes(0)
-  gridItem.simulate("mouseleave");
-  expect(enterFunction).toBeCalledTimes(1)
-  expect(leaveFunction).toBeCalledTimes(1)
+  const { container } = render(<GridItem onMouseEnter={enterFunction} onMouseLeave={leaveFunction}>{content}</GridItem>);
+  const item = container.firstChild as HTMLElement;
+  fireEvent.mouseEnter(item);
+  expect(enterFunction).toHaveBeenCalledTimes(1)
+  expect(leaveFunction).toHaveBeenCalledTimes(0)
+  fireEvent.mouseLeave(item);
+  expect(enterFunction).toHaveBeenCalledTimes(1)
+  expect(leaveFunction).toHaveBeenCalledTimes(1)
 });

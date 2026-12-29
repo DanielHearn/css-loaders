@@ -62,7 +62,9 @@ const loader = {
     transition: none !important;
   }
 }`,
-    scss: `$arcFillLoaderSize: 60px;
+    scss: `@use "sass:math";
+
+$arcFillLoaderSize: 60px;
 
 .arcFillLoader {
   width: $arcFillLoaderSize;
@@ -72,13 +74,13 @@ const loader = {
     position: absolute;
     top: 0;
     left: 0;
-    border: $arcFillLoaderSize / 10 solid white;
+    border: math.div($arcFillLoaderSize, 10) solid white;
     border-bottom-color: transparent;
     border-left-color: transparent; 
     display: inline-block;
-    min-width: $arcFillLoaderSize / 4;
-    min-height: $arcFillLoaderSize / 4;
-    padding: $arcFillLoaderSize / 8;
+    min-width: math.div($arcFillLoaderSize, 4);
+    min-height: math.div($arcFillLoaderSize, 4);
+    padding: math.div($arcFillLoaderSize, 8);
     border-radius: 100%;
     border-bottom-color: transparent; 
     animation: arcFillLoaderAnim 1.6s linear infinite;
@@ -89,13 +91,13 @@ const loader = {
     top: 0;
     left: 0;
     opacity: 0.4;
-    border: $arcFillLoaderSize / 10 solid white;
+    border: math.div($arcFillLoaderSize, 10) solid white;
     border-bottom-color: transparent;
     border-left-color: transparent; 
     display: inline-block;
-    min-width: $arcFillLoaderSize / 4;
-    min-height: $arcFillLoaderSize / 4;
-    padding: $arcFillLoaderSize / 8;
+    min-width: math.div($arcFillLoaderSize, 4);
+    min-height: math.div($arcFillLoaderSize, 4);
+    padding: math.div($arcFillLoaderSize, 8);
     border-radius: 100%;
     border-bottom-color: transparent;
     &--2 {

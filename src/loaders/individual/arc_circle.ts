@@ -50,7 +50,9 @@ const arcCircleLoader = {
     transition: none !important;
   }
 }`,
-    scss: `$arcCircleLoaderSize: 60px;
+    scss: `@use "sass:math";
+
+$arcCircleLoaderSize: 60px;
 
 .arcCircleLoader {
   width: $arcCircleLoaderSize;
@@ -61,13 +63,13 @@ const arcCircleLoader = {
   justify-content: center;
   &__arc {
     position: absolute;
-    border: $arcCircleLoaderSize / 10 solid white;
+    border: math.div($arcCircleLoaderSize, 10) solid white;
     border-bottom-color: transparent;
     border-left-color: transparent; 
     display: inline-block;
-    min-width: $arcCircleLoaderSize / 4;
-    min-height: $arcCircleLoaderSize / 4;
-    padding: $arcCircleLoaderSize / 8;
+    min-width: math.div($arcCircleLoaderSize, 4);
+    min-height: math.div($arcCircleLoaderSize, 4);
+    padding: math.div($arcCircleLoaderSize, 8);
     border-radius: 100%;
     border-bottom-color: transparent; 
     animation: arcCircleLoaderAnim 1.6s linear infinite;
@@ -76,8 +78,8 @@ const arcCircleLoader = {
     position: absolute;
     border-radius: 50%;
     background: white;
-    width: $arcCircleLoaderSize / 3;
-    height: $arcCircleLoaderSize / 3;
+    width: math.div($arcCircleLoaderSize, 3);
+    height: math.div($arcCircleLoaderSize, 3);
   }
 }
 

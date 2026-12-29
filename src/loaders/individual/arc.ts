@@ -40,7 +40,9 @@ const arcLoader = {
     transition: none !important;
   }
 }`,
-    scss: `$arcLoaderSize: 60px;
+    scss: `@use "sass:math";
+
+$arcLoaderSize: 60px;
 
 .arcLoader {
   width: $arcLoaderSize;
@@ -49,13 +51,13 @@ const arcLoader = {
   align-items: center;
   justify-content: center;
   &__arc {
-    border: $arcLoaderSize / 10 solid white;
+    border: math.div($arcLoaderSize, 10) solid white;
     border-bottom-color: transparent;
     border-left-color: transparent; 
     display: inline-block;
-    min-width: $arcLoaderSize / 4;
-    min-height: $arcLoaderSize / 4;
-    padding: $arcLoaderSize / 8;
+    min-width: math.div($arcLoaderSize, 4);
+    min-height: math.div($arcLoaderSize, 4);
+    padding: math.div($arcLoaderSize, 8);
     border-radius: 100%;
     border-bottom-color: transparent; 
     animation: arcLoaderAnim 1.6s linear infinite;

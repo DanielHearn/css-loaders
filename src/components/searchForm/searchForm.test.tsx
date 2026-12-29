@@ -1,10 +1,10 @@
 import React from 'react';
 import SearchForm from '../searchForm';
-import { mount } from 'enzyme';
+import { render, screen, fireEvent } from '@testing-library/react';
 
 test('SearchForm', () => {
   const onSubmit = jest.fn()
-  const searchForm = mount(<SearchForm onSubmit={onSubmit}/>);
-  searchForm.find('input').simulate('change', {target: {value: 'test'}})
-  expect(onSubmit).toBeCalledTimes(1)
+  render(<SearchForm onSubmit={onSubmit}/>);
+  fireEvent.change(screen.getByRole('textbox'), { target: { value: 'test' } })
+  expect(onSubmit).toHaveBeenCalledTimes(1)
 });
