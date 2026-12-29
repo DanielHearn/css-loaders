@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom'
 import loaders from '../../loaders'
 import './nav.scss';
@@ -10,11 +10,25 @@ const loaderChangelog = loaders.slice().sort((a, b) =>
 
 export default function Nav(): JSX.Element {
   const [changelogOpen, setChangelogOpen] = useState(false)
+  const toolsRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (!changelogOpen) return
+
+    const handlePointerDown = (event: PointerEvent) => {
+      if (toolsRef.current && !toolsRef.current.contains(event.target as Node)) {
+        setChangelogOpen(false)
+      }
+    }
+
+    document.addEventListener('pointerdown', handlePointerDown)
+    return () => document.removeEventListener('pointerdown', handlePointerDown)
+  }, [changelogOpen])
 
   return (
     <nav className="nav">
       <span className="nav_title">CSS Loaders</span>
-      <div className="nav_tools">
+      <div className="nav_tools" ref={toolsRef}>
         <button
           type="button"
           className="nav_changelog_button"
