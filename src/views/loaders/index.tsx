@@ -16,7 +16,7 @@ import CodeBlock from './../../components/codeBlock'
 import { slugify, unslugify, capitaliseWords, capitaliseAll } from './../../helpers'
 import { useTitle, useLoaderDrafts } from './../../hooks'
 import type { CodeLanguage } from './../../hooks'
-import loaders from './../../loaders'
+import loaders, { defaultLoader } from './../../loaders'
 import { titleRoot, compactTabsQuery } from './../../constants'
 import type { Loader as LoaderType } from './../../loaders'
 import './loaders.scss'
@@ -55,7 +55,7 @@ export default function Loaders({
   onToggleReducedMotion,
 } : Props) : React.JSX.Element {
   const loaderMatch = useMatch('/:loaderName');
-  let loaderName = 'square'
+  let loaderName = defaultLoader.key
   if (loaderMatch) {
     loaderName = loaderMatch.params.loaderName;
   }
@@ -190,7 +190,7 @@ export default function Loaders({
     }
   } else {
     return (
-      <Navigate to="/square"/>
+      <Navigate to={`/${defaultLoader.key}`}/>
     );
   }
 }

@@ -2,7 +2,7 @@
 
 import { links } from './../../src/constants'
 import { mobile, desktop } from './../constants'
-import loaders from './../../src/loaders'
+import loaders, { defaultLoader } from './../../src/loaders'
 
 const baseUrl = Cypress.config().baseUrl 
 
@@ -16,7 +16,7 @@ context('Home', () => {
       cy.url().should('eq', `${baseUrl}/`);
     }) 
     it('page title', () => {
-      cy.title().should('eq', 'Square - CSS Loaders');
+      cy.title().should('eq', `${defaultLoader.name} - CSS Loaders`);
     })
     describe('header content', () => {
       it('creator link', () => {
@@ -55,7 +55,7 @@ context('Home', () => {
       cy.url().should('eq', `${baseUrl}/`);
     }) 
     it('page title', () => {
-      cy.title().should('eq', 'Square - CSS Loaders');
+      cy.title().should('eq', `${defaultLoader.name} - CSS Loaders`);
     })
     describe('header content', () => {
       it('creator link', () => {
@@ -85,7 +85,7 @@ context('Home', () => {
       })
       it('filtered loaders click', () => {
         cy.get('.grid_item').first().click()
-        cy.url().should('eq', `${baseUrl}/square`);
+        cy.url().should('eq', `${baseUrl}/${defaultLoader.key}`);
       })
     })
   })

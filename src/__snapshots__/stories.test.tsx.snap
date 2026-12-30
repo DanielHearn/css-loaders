@@ -50,6 +50,32 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
             <li>
               <a
                 data-discover="true"
+                href="#/moon"
+              >
+                Moon
+              </a>
+              <time
+                datetime="2026-12-30T12:00"
+              >
+                30 Dec 2026
+              </time>
+            </li>
+            <li>
+              <a
+                data-discover="true"
+                href="#/merging"
+              >
+                Merging
+              </a>
+              <time
+                datetime="2026-12-29T12:00"
+              >
+                29 Dec 2026
+              </time>
+            </li>
+            <li>
+              <a
+                data-discover="true"
                 href="#/bounce"
               >
                 Bounce
@@ -550,6 +576,302 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
                               style="grid-template-columns: repeat(1, 1fr);"
                             >
                               <div
+                                class="grid_item active"
+                              >
+                                <a
+                                  data-discover="true"
+                                  href="#/moon"
+                                  style="margin: 0px;"
+                                >
+                                  <div
+                                    class="loader_container"
+                                    style="background: rgb(76, 91, 166); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+                                  >
+                                    <span
+                                      class="loader_new_banner"
+                                    >
+                                      New
+                                    </span>
+                                    <div
+                                      class="loader"
+                                    >
+                                      <style>
+                                        .moonLoader {
+  position: relative;
+  width: 4em;
+  height: 4em;
+  -webkit-mask: radial-gradient(circle closest-side, black calc(100% - 1px), transparent);
+  mask: radial-gradient(circle closest-side, black calc(100% - 1px), transparent);
+}
+.moonLoader__halves {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #2b3566 50%, white 50%);
+  animation: moonFlip 4s step-end infinite;
+}
+.moonLoader__shadow {
+  position: absolute;
+  inset: -0.05em;
+  border-radius: 50%;
+  background-color: #2b3566;
+  animation: moonShadow 4s infinite, moonShade 4s step-end infinite;
+}
+.moonLoader__craters {
+  position: absolute;
+  top: 0.9em;
+  left: 1em;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  color: rgba(0, 0, 0, 0.1);
+  background-color: currentColor;
+  box-shadow: 1.4em 1em 0 0.1em currentColor, 0.2em 1.6em 0 -0.15em currentColor, 1.3em -0.3em 0 -0.2em currentColor;
+}
+
+@keyframes moonFlip {
+  0% {
+    transform: rotate(0deg);
+  }
+  50%, 100% {
+    transform: rotate(180deg);
+  }
+}
+
+@keyframes moonShadow {
+  0%, 50% {
+    transform: scaleX(1);
+    animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0);
+  }
+  25%, 75% {
+    transform: scaleX(0);
+    animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes moonShade {
+  0%, 75%, 100% {
+    background-color: #2b3566;
+  }
+  25% {
+    background-color: white;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moonLoader,
+  .moonLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .moonLoader__shadow {
+    transform: scaleX(0.5) !important;
+  }
+}
+                                      </style>
+                                      <div>
+                                        <div
+                                          aria-label="Loading"
+                                          class="moonLoader"
+                                          role="status"
+                                        >
+                                          
+  
+                                          <div
+                                            class="moonLoader__halves"
+                                          />
+                                          
+  
+                                          <div
+                                            class="moonLoader__shadow"
+                                          />
+                                          
+  
+                                          <div
+                                            class="moonLoader__craters"
+                                          />
+                                          
+
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div
+                                    class="grid_item_title"
+                                  >
+                                    <p
+                                      class="text bold"
+                                      style="margin: 0px;"
+                                    >
+                                      Moon
+                                    </p>
+                                  </div>
+                                </a>
+                              </div>
+                              <div
+                                class="grid_item "
+                              >
+                                <a
+                                  data-discover="true"
+                                  href="#/merging"
+                                  style="margin: 0px;"
+                                >
+                                  <div
+                                    class="loader_container"
+                                    style="background: rgb(124, 92, 214); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+                                  >
+                                    <span
+                                      class="loader_new_banner"
+                                    >
+                                      New
+                                    </span>
+                                    <div
+                                      class="loader"
+                                    >
+                                      <style>
+                                        .mergingLoader {
+  position: relative;
+  width: 6em;
+  height: 3em;
+  margin: 0 auto;
+}
+.mergingLoader__filter {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.mergingLoader__blobs {
+  position: absolute;
+  inset: 0;
+  filter: url(#mergingGoo);
+}
+.mergingLoader__blob {
+  position: absolute;
+  top: 50%;
+  width: 2em;
+  height: 2em;
+  margin-top: -1em;
+  border-radius: 50%;
+  background-color: white;
+}
+.mergingLoader__blob:nth-child(1) {
+  left: 0;
+  animation: mergingRight 1.74s ease-in-out infinite;
+}
+.mergingLoader__blob:nth-child(2) {
+  right: 0;
+  animation: mergingLeft 1.74s ease-in-out infinite;
+}
+@keyframes mergingRight {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(1.32em);
+  }
+}
+@keyframes mergingLeft {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-1.32em);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mergingLoader,
+  .mergingLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                                      </style>
+                                      <div>
+                                        <div
+                                          aria-label="Loading"
+                                          class="mergingLoader"
+                                          role="status"
+                                        >
+                                          
+  
+                                          <svg
+                                            aria-hidden="true"
+                                            class="mergingLoader__filter"
+                                            focusable="false"
+                                          >
+                                            
+    
+                                            <defs>
+                                              
+      
+                                              <filter
+                                                id="mergingGoo"
+                                              >
+                                                
+        
+                                                <fegaussianblur
+                                                  in="SourceGraphic"
+                                                  result="blur"
+                                                  stdDeviation="6"
+                                                />
+                                                
+        
+                                                <fecolormatrix
+                                                  in="blur"
+                                                  mode="matrix"
+                                                  values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9"
+                                                />
+                                                
+      
+                                              </filter>
+                                              
+    
+                                            </defs>
+                                            
+  
+                                          </svg>
+                                          
+  
+                                          <div
+                                            class="mergingLoader__blobs"
+                                          >
+                                            
+    
+                                            <span
+                                              aria-hidden="true"
+                                              class="mergingLoader__blob"
+                                            />
+                                            
+    
+                                            <span
+                                              aria-hidden="true"
+                                              class="mergingLoader__blob"
+                                            />
+                                            
+  
+                                          </div>
+                                          
+
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div
+                                    class="grid_item_title"
+                                  >
+                                    <p
+                                      class="text bold"
+                                      style="margin: 0px;"
+                                    >
+                                      Merging
+                                    </p>
+                                  </div>
+                                </a>
+                              </div>
+                              <div
                                 class="grid_item "
                               >
                                 <a
@@ -690,11 +1012,6 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
                                     class="loader_container"
                                     style="background: rgb(185, 79, 135); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
                                   >
-                                    <span
-                                      class="loader_new_banner"
-                                    >
-                                      New
-                                    </span>
                                     <div
                                       class="loader"
                                     >
@@ -1068,11 +1385,6 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
                                     class="loader_container"
                                     style="background: rgb(73, 105, 177); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
                                   >
-                                    <span
-                                      class="loader_new_banner"
-                                    >
-                                      New
-                                    </span>
                                     <div
                                       class="loader"
                                     >
@@ -3223,9 +3535,9 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
   height: 1.4em;
   border-radius: 1.4em;
   background-color: white;
-  transform: scale(0);
+  transform: scale(1);
   display: inline-block;
-  animation: threedotloaderanim 1.6s infinite ease-in-out;
+  animation: threedotloaderanim 1.6s infinite backwards ease-in-out;
 }
 .threeDotLoader .threeDotLoader__dot:nth-child(1) {
   animation-delay: 0s;
@@ -3678,7 +3990,7 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
 }
 .barLoader .barLoader__bar {
   width: 100%;
-  opacity: 0;
+  opacity: 1;
   height: 1.5em;
   background: #fefefe;
   animation: barLoaderAnim 2.5s infinite cubic-bezier(0.61, 0.33, 0.39, 0.79);
@@ -3773,8 +4085,8 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
   border-radius: 50%;
   position: absolute;
   background-color: white;
-  animation: heartbeatLoaderAnim 1.2s ease-in-out infinite;
-  transform: scale(0);
+  animation: heartbeatLoaderAnim 1.2s ease-in-out infinite backwards;
+  transform: scale(1);
   outline: 1px solid transparent;
 }
 .heartbeatLoader .heartbeatLoader__pulse:nth-child(2) {
@@ -4115,7 +4427,7 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
                                 </a>
                               </div>
                               <div
-                                class="grid_item active"
+                                class="grid_item "
                               >
                                 <a
                                   data-discover="true"
@@ -5773,6 +6085,302 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
           style="grid-template-columns: repeat(1, 1fr);"
         >
           <div
+            class="grid_item active"
+          >
+            <a
+              data-discover="true"
+              href="/moon"
+              style="margin: 0px;"
+            >
+              <div
+                class="loader_container"
+                style="background: rgb(76, 91, 166); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+              >
+                <span
+                  class="loader_new_banner"
+                >
+                  New
+                </span>
+                <div
+                  class="loader"
+                >
+                  <style>
+                    .moonLoader {
+  position: relative;
+  width: 4em;
+  height: 4em;
+  -webkit-mask: radial-gradient(circle closest-side, black calc(100% - 1px), transparent);
+  mask: radial-gradient(circle closest-side, black calc(100% - 1px), transparent);
+}
+.moonLoader__halves {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #2b3566 50%, white 50%);
+  animation: moonFlip 4s step-end infinite;
+}
+.moonLoader__shadow {
+  position: absolute;
+  inset: -0.05em;
+  border-radius: 50%;
+  background-color: #2b3566;
+  animation: moonShadow 4s infinite, moonShade 4s step-end infinite;
+}
+.moonLoader__craters {
+  position: absolute;
+  top: 0.9em;
+  left: 1em;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  color: rgba(0, 0, 0, 0.1);
+  background-color: currentColor;
+  box-shadow: 1.4em 1em 0 0.1em currentColor, 0.2em 1.6em 0 -0.15em currentColor, 1.3em -0.3em 0 -0.2em currentColor;
+}
+
+@keyframes moonFlip {
+  0% {
+    transform: rotate(0deg);
+  }
+  50%, 100% {
+    transform: rotate(180deg);
+  }
+}
+
+@keyframes moonShadow {
+  0%, 50% {
+    transform: scaleX(1);
+    animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0);
+  }
+  25%, 75% {
+    transform: scaleX(0);
+    animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes moonShade {
+  0%, 75%, 100% {
+    background-color: #2b3566;
+  }
+  25% {
+    background-color: white;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moonLoader,
+  .moonLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .moonLoader__shadow {
+    transform: scaleX(0.5) !important;
+  }
+}
+                  </style>
+                  <div>
+                    <div
+                      aria-label="Loading"
+                      class="moonLoader"
+                      role="status"
+                    >
+                      
+  
+                      <div
+                        class="moonLoader__halves"
+                      />
+                      
+  
+                      <div
+                        class="moonLoader__shadow"
+                      />
+                      
+  
+                      <div
+                        class="moonLoader__craters"
+                      />
+                      
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="grid_item_title"
+              >
+                <p
+                  class="text bold"
+                  style="margin: 0px;"
+                >
+                  Moon
+                </p>
+              </div>
+            </a>
+          </div>
+          <div
+            class="grid_item "
+          >
+            <a
+              data-discover="true"
+              href="/merging"
+              style="margin: 0px;"
+            >
+              <div
+                class="loader_container"
+                style="background: rgb(124, 92, 214); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+              >
+                <span
+                  class="loader_new_banner"
+                >
+                  New
+                </span>
+                <div
+                  class="loader"
+                >
+                  <style>
+                    .mergingLoader {
+  position: relative;
+  width: 6em;
+  height: 3em;
+  margin: 0 auto;
+}
+.mergingLoader__filter {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.mergingLoader__blobs {
+  position: absolute;
+  inset: 0;
+  filter: url(#mergingGoo);
+}
+.mergingLoader__blob {
+  position: absolute;
+  top: 50%;
+  width: 2em;
+  height: 2em;
+  margin-top: -1em;
+  border-radius: 50%;
+  background-color: white;
+}
+.mergingLoader__blob:nth-child(1) {
+  left: 0;
+  animation: mergingRight 1.74s ease-in-out infinite;
+}
+.mergingLoader__blob:nth-child(2) {
+  right: 0;
+  animation: mergingLeft 1.74s ease-in-out infinite;
+}
+@keyframes mergingRight {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(1.32em);
+  }
+}
+@keyframes mergingLeft {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-1.32em);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mergingLoader,
+  .mergingLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                  </style>
+                  <div>
+                    <div
+                      aria-label="Loading"
+                      class="mergingLoader"
+                      role="status"
+                    >
+                      
+  
+                      <svg
+                        aria-hidden="true"
+                        class="mergingLoader__filter"
+                        focusable="false"
+                      >
+                        
+    
+                        <defs>
+                          
+      
+                          <filter
+                            id="mergingGoo"
+                          >
+                            
+        
+                            <fegaussianblur
+                              in="SourceGraphic"
+                              result="blur"
+                              stdDeviation="6"
+                            />
+                            
+        
+                            <fecolormatrix
+                              in="blur"
+                              mode="matrix"
+                              values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9"
+                            />
+                            
+      
+                          </filter>
+                          
+    
+                        </defs>
+                        
+  
+                      </svg>
+                      
+  
+                      <div
+                        class="mergingLoader__blobs"
+                      >
+                        
+    
+                        <span
+                          aria-hidden="true"
+                          class="mergingLoader__blob"
+                        />
+                        
+    
+                        <span
+                          aria-hidden="true"
+                          class="mergingLoader__blob"
+                        />
+                        
+  
+                      </div>
+                      
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="grid_item_title"
+              >
+                <p
+                  class="text bold"
+                  style="margin: 0px;"
+                >
+                  Merging
+                </p>
+              </div>
+            </a>
+          </div>
+          <div
             class="grid_item "
           >
             <a
@@ -5913,11 +6521,6 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
                 class="loader_container"
                 style="background: rgb(185, 79, 135); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
               >
-                <span
-                  class="loader_new_banner"
-                >
-                  New
-                </span>
                 <div
                   class="loader"
                 >
@@ -6291,11 +6894,6 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
                 class="loader_container"
                 style="background: rgb(73, 105, 177); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
               >
-                <span
-                  class="loader_new_banner"
-                >
-                  New
-                </span>
                 <div
                   class="loader"
                 >
@@ -8446,9 +9044,9 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
   height: 1.4em;
   border-radius: 1.4em;
   background-color: white;
-  transform: scale(0);
+  transform: scale(1);
   display: inline-block;
-  animation: threedotloaderanim 1.6s infinite ease-in-out;
+  animation: threedotloaderanim 1.6s infinite backwards ease-in-out;
 }
 .threeDotLoader .threeDotLoader__dot:nth-child(1) {
   animation-delay: 0s;
@@ -8901,7 +9499,7 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
 }
 .barLoader .barLoader__bar {
   width: 100%;
-  opacity: 0;
+  opacity: 1;
   height: 1.5em;
   background: #fefefe;
   animation: barLoaderAnim 2.5s infinite cubic-bezier(0.61, 0.33, 0.39, 0.79);
@@ -8996,8 +9594,8 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
   border-radius: 50%;
   position: absolute;
   background-color: white;
-  animation: heartbeatLoaderAnim 1.2s ease-in-out infinite;
-  transform: scale(0);
+  animation: heartbeatLoaderAnim 1.2s ease-in-out infinite backwards;
+  transform: scale(1);
   outline: 1px solid transparent;
 }
 .heartbeatLoader .heartbeatLoader__pulse:nth-child(2) {
@@ -9338,7 +9936,7 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
             </a>
           </div>
           <div
-            class="grid_item active"
+            class="grid_item "
           >
             <a
               data-discover="true"
@@ -9740,6 +10338,32 @@ exports[`components\\nav\\nav.stories.tsx WithContent 1`] = `
           Loader changelog
         </h2>
         <ol>
+          <li>
+            <a
+              data-discover="true"
+              href="/moon"
+            >
+              Moon
+            </a>
+            <time
+              datetime="2026-12-30T12:00"
+            >
+              30 Dec 2026
+            </time>
+          </li>
+          <li>
+            <a
+              data-discover="true"
+              href="/merging"
+            >
+              Merging
+            </a>
+            <time
+              datetime="2026-12-29T12:00"
+            >
+              29 Dec 2026
+            </time>
+          </li>
           <li>
             <a
               data-discover="true"
@@ -10486,10 +11110,10 @@ exports[`views\\loaders\\loaders.stories.tsx WithContent 1`] = `
           class="heading text-center text-white"
           style="position: absolute; top: 20%; width: 100%;"
         >
-          Square
+          Moon
         </h1>
         <div
-          style="display: flex; flex: 1; justify-content: center; align-items: center; background: rgb(215, 75, 72);"
+          style="display: flex; flex: 1; justify-content: center; align-items: center; background: rgb(76, 91, 166);"
         >
           <div
             class="loader loader_preview"
@@ -10520,65 +11144,87 @@ body {
 
 </style>
 <style>
-.squareLoader {
-    max-width: 4em;
+.moonLoader {
+  position: relative;
+  width: 4em;
+  height: 4em;
+  -webkit-mask: radial-gradient(circle closest-side, black calc(100% - 1px), transparent);
+  mask: radial-gradient(circle closest-side, black calc(100% - 1px), transparent);
 }
-.squareLoader .squareLoader__square {
-  height: 2em;
-  width: 2em;
-  background-color: white;
-  float: right;
-  animation: squareLoaderAnim 3s infinite;
+.moonLoader__halves {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #2b3566 50%, white 50%);
+  animation: moonFlip 4s step-end infinite;
 }
-.squareLoader .squareLoader__square:nth-child(1) {
-  float: left;
+.moonLoader__shadow {
+  position: absolute;
+  inset: -0.05em;
+  border-radius: 50%;
+  background-color: #2b3566;
+  animation: moonShadow 4s infinite, moonShade 4s step-end infinite;
 }
-.squareLoader .squareLoader__square:nth-child(1) {
-  animation-delay: 0.3s;
+.moonLoader__craters {
+  position: absolute;
+  top: 0.9em;
+  left: 1em;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  color: rgba(0, 0, 0, 0.1);
+  background-color: currentColor;
+  box-shadow: 1.4em 1em 0 0.1em currentColor, 0.2em 1.6em 0 -0.15em currentColor, 1.3em -0.3em 0 -0.2em currentColor;
 }
-.squareLoader .squareLoader__square:nth-child(2) {
-  animation-delay: 0.6s;
-}
-.squareLoader .squareLoader__square:nth-child(3) {
-  animation-delay: 0.9s;
-}
-.squareLoader .squareLoader__square:nth-child(4) {
-  animation-delay: 1.2s;
-}
-  
-@keyframes squareLoaderAnim {
+
+@keyframes moonFlip {
   0% {
-    opacity: 1;
+    transform: rotate(0deg);
   }
-  40% {
-    opacity: 0;
+  50%, 100% {
+    transform: rotate(180deg);
   }
-  50% {
-    opacity: 0;
+}
+
+@keyframes moonShadow {
+  0%, 50% {
+    transform: scaleX(1);
+    animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0);
   }
-  90% {
-    opacity: 1;
+  25%, 75% {
+    transform: scaleX(0);
+    animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
   }
   100% {
-    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes moonShade {
+  0%, 75%, 100% {
+    background-color: #2b3566;
+  }
+  25% {
+    background-color: white;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .squareLoader,
-  .squareLoader * {
+  .moonLoader,
+  .moonLoader * {
     animation: none !important;
     transition: none !important;
+  }
+  .moonLoader__shadow {
+    transform: scaleX(0.5) !important;
   }
 }
 </style>
 </head>
 <body>
-<div class=\\"squareLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
-  <div class=\\"squareLoader__square\\"></div>
-  <div class=\\"squareLoader__square\\"></div>
-  <div class=\\"squareLoader__square\\"></div>
-  <div class=\\"squareLoader__square\\"></div>
+<div class=\\"moonLoader\\" role=\\"status\\" aria-label=\\"Loading\\">
+  <div class=\\"moonLoader__halves\\"></div>
+  <div class=\\"moonLoader__shadow\\"></div>
+  <div class=\\"moonLoader__craters\\"></div>
 </div>
 </body>
 </html>"
@@ -10650,6 +11296,302 @@ body {
                     class="grid"
                     style="grid-template-columns: repeat(1, 1fr);"
                   >
+                    <div
+                      class="grid_item active"
+                    >
+                      <a
+                        data-discover="true"
+                        href="/moon"
+                        style="margin: 0px;"
+                      >
+                        <div
+                          class="loader_container"
+                          style="background: rgb(76, 91, 166); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+                        >
+                          <span
+                            class="loader_new_banner"
+                          >
+                            New
+                          </span>
+                          <div
+                            class="loader"
+                          >
+                            <style>
+                              .moonLoader {
+  position: relative;
+  width: 4em;
+  height: 4em;
+  -webkit-mask: radial-gradient(circle closest-side, black calc(100% - 1px), transparent);
+  mask: radial-gradient(circle closest-side, black calc(100% - 1px), transparent);
+}
+.moonLoader__halves {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #2b3566 50%, white 50%);
+  animation: moonFlip 4s step-end infinite;
+}
+.moonLoader__shadow {
+  position: absolute;
+  inset: -0.05em;
+  border-radius: 50%;
+  background-color: #2b3566;
+  animation: moonShadow 4s infinite, moonShade 4s step-end infinite;
+}
+.moonLoader__craters {
+  position: absolute;
+  top: 0.9em;
+  left: 1em;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  color: rgba(0, 0, 0, 0.1);
+  background-color: currentColor;
+  box-shadow: 1.4em 1em 0 0.1em currentColor, 0.2em 1.6em 0 -0.15em currentColor, 1.3em -0.3em 0 -0.2em currentColor;
+}
+
+@keyframes moonFlip {
+  0% {
+    transform: rotate(0deg);
+  }
+  50%, 100% {
+    transform: rotate(180deg);
+  }
+}
+
+@keyframes moonShadow {
+  0%, 50% {
+    transform: scaleX(1);
+    animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0);
+  }
+  25%, 75% {
+    transform: scaleX(0);
+    animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes moonShade {
+  0%, 75%, 100% {
+    background-color: #2b3566;
+  }
+  25% {
+    background-color: white;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moonLoader,
+  .moonLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .moonLoader__shadow {
+    transform: scaleX(0.5) !important;
+  }
+}
+                            </style>
+                            <div>
+                              <div
+                                aria-label="Loading"
+                                class="moonLoader"
+                                role="status"
+                              >
+                                
+  
+                                <div
+                                  class="moonLoader__halves"
+                                />
+                                
+  
+                                <div
+                                  class="moonLoader__shadow"
+                                />
+                                
+  
+                                <div
+                                  class="moonLoader__craters"
+                                />
+                                
+
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="grid_item_title"
+                        >
+                          <p
+                            class="text bold"
+                            style="margin: 0px;"
+                          >
+                            Moon
+                          </p>
+                        </div>
+                      </a>
+                    </div>
+                    <div
+                      class="grid_item "
+                    >
+                      <a
+                        data-discover="true"
+                        href="/merging"
+                        style="margin: 0px;"
+                      >
+                        <div
+                          class="loader_container"
+                          style="background: rgb(124, 92, 214); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+                        >
+                          <span
+                            class="loader_new_banner"
+                          >
+                            New
+                          </span>
+                          <div
+                            class="loader"
+                          >
+                            <style>
+                              .mergingLoader {
+  position: relative;
+  width: 6em;
+  height: 3em;
+  margin: 0 auto;
+}
+.mergingLoader__filter {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.mergingLoader__blobs {
+  position: absolute;
+  inset: 0;
+  filter: url(#mergingGoo);
+}
+.mergingLoader__blob {
+  position: absolute;
+  top: 50%;
+  width: 2em;
+  height: 2em;
+  margin-top: -1em;
+  border-radius: 50%;
+  background-color: white;
+}
+.mergingLoader__blob:nth-child(1) {
+  left: 0;
+  animation: mergingRight 1.74s ease-in-out infinite;
+}
+.mergingLoader__blob:nth-child(2) {
+  right: 0;
+  animation: mergingLeft 1.74s ease-in-out infinite;
+}
+@keyframes mergingRight {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(1.32em);
+  }
+}
+@keyframes mergingLeft {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-1.32em);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mergingLoader,
+  .mergingLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+                            </style>
+                            <div>
+                              <div
+                                aria-label="Loading"
+                                class="mergingLoader"
+                                role="status"
+                              >
+                                
+  
+                                <svg
+                                  aria-hidden="true"
+                                  class="mergingLoader__filter"
+                                  focusable="false"
+                                >
+                                  
+    
+                                  <defs>
+                                    
+      
+                                    <filter
+                                      id="mergingGoo"
+                                    >
+                                      
+        
+                                      <fegaussianblur
+                                        in="SourceGraphic"
+                                        result="blur"
+                                        stdDeviation="6"
+                                      />
+                                      
+        
+                                      <fecolormatrix
+                                        in="blur"
+                                        mode="matrix"
+                                        values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9"
+                                      />
+                                      
+      
+                                    </filter>
+                                    
+    
+                                  </defs>
+                                  
+  
+                                </svg>
+                                
+  
+                                <div
+                                  class="mergingLoader__blobs"
+                                >
+                                  
+    
+                                  <span
+                                    aria-hidden="true"
+                                    class="mergingLoader__blob"
+                                  />
+                                  
+    
+                                  <span
+                                    aria-hidden="true"
+                                    class="mergingLoader__blob"
+                                  />
+                                  
+  
+                                </div>
+                                
+
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="grid_item_title"
+                        >
+                          <p
+                            class="text bold"
+                            style="margin: 0px;"
+                          >
+                            Merging
+                          </p>
+                        </div>
+                      </a>
+                    </div>
                     <div
                       class="grid_item "
                     >
@@ -10791,11 +11733,6 @@ body {
                           class="loader_container"
                           style="background: rgb(185, 79, 135); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
                         >
-                          <span
-                            class="loader_new_banner"
-                          >
-                            New
-                          </span>
                           <div
                             class="loader"
                           >
@@ -11169,11 +12106,6 @@ body {
                           class="loader_container"
                           style="background: rgb(73, 105, 177); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
                         >
-                          <span
-                            class="loader_new_banner"
-                          >
-                            New
-                          </span>
                           <div
                             class="loader"
                           >
@@ -13324,9 +14256,9 @@ body {
   height: 1.4em;
   border-radius: 1.4em;
   background-color: white;
-  transform: scale(0);
+  transform: scale(1);
   display: inline-block;
-  animation: threedotloaderanim 1.6s infinite ease-in-out;
+  animation: threedotloaderanim 1.6s infinite backwards ease-in-out;
 }
 .threeDotLoader .threeDotLoader__dot:nth-child(1) {
   animation-delay: 0s;
@@ -13779,7 +14711,7 @@ body {
 }
 .barLoader .barLoader__bar {
   width: 100%;
-  opacity: 0;
+  opacity: 1;
   height: 1.5em;
   background: #fefefe;
   animation: barLoaderAnim 2.5s infinite cubic-bezier(0.61, 0.33, 0.39, 0.79);
@@ -13874,8 +14806,8 @@ body {
   border-radius: 50%;
   position: absolute;
   background-color: white;
-  animation: heartbeatLoaderAnim 1.2s ease-in-out infinite;
-  transform: scale(0);
+  animation: heartbeatLoaderAnim 1.2s ease-in-out infinite backwards;
+  transform: scale(1);
   outline: 1px solid transparent;
 }
 .heartbeatLoader .heartbeatLoader__pulse:nth-child(2) {
@@ -14216,7 +15148,7 @@ body {
                       </a>
                     </div>
                     <div
-                      class="grid_item active"
+                      class="grid_item "
                     >
                       <a
                         data-discover="true"
@@ -14513,7 +15445,7 @@ body {
                     <div
                       aria-hidden="true"
                       class="cm-gutters cm-gutters-before"
-                      style="min-height: 154px; position: sticky;"
+                      style="min-height: 126px; position: sticky;"
                     >
                       <div
                         class="cm-gutter cm-lineNumbers"
@@ -14526,39 +15458,33 @@ body {
                         </div>
                         <div
                           class="cm-gutterElement"
-                          style="height: 32.32618025751073px;"
+                          style="height: 31.956521739130437px;"
                         >
                           1
                         </div>
                         <div
                           class="cm-gutterElement"
-                          style="height: 26.618025751072963px;"
+                          style="height: 26.17391304347826px;"
                         >
                           2
                         </div>
                         <div
                           class="cm-gutterElement"
-                          style="height: 26.618025751072963px;"
+                          style="height: 26.17391304347826px;"
                         >
                           3
                         </div>
                         <div
                           class="cm-gutterElement"
-                          style="height: 26.618025751072963px;"
+                          style="height: 26.47826086956522px;"
                         >
                           4
                         </div>
                         <div
                           class="cm-gutterElement"
-                          style="height: 26.618025751072963px;"
+                          style="height: 15.826086956521738px;"
                         >
                           5
-                        </div>
-                        <div
-                          class="cm-gutterElement"
-                          style="height: 15.802575107296137px;"
-                        >
-                          6
                         </div>
                       </div>
                     </div>
@@ -14589,7 +15515,7 @@ body {
                         <span
                           class="ͼe"
                         >
-                          "squareLoader"
+                          "moonLoader"
                         </span>
                          role=
                         <span
@@ -14618,7 +15544,7 @@ body {
                         <span
                           class="ͼe"
                         >
-                          "squareLoader__square"
+                          "moonLoader__halves"
                         </span>
                         &gt;&lt;/
                         <span
@@ -14641,7 +15567,7 @@ body {
                         <span
                           class="ͼe"
                         >
-                          "squareLoader__square"
+                          "moonLoader__shadow"
                         </span>
                         &gt;&lt;/
                         <span
@@ -14664,30 +15590,7 @@ body {
                         <span
                           class="ͼe"
                         >
-                          "squareLoader__square"
-                        </span>
-                        &gt;&lt;/
-                        <span
-                          class="ͼi"
-                        >
-                          div
-                        </span>
-                        &gt;
-                      </div>
-                      <div
-                        class="cm-line"
-                      >
-                          &lt;
-                        <span
-                          class="ͼi"
-                        >
-                          div
-                        </span>
-                         class=
-                        <span
-                          class="ͼe"
-                        >
-                          "squareLoader__square"
+                          "moonLoader__craters"
                         </span>
                         &gt;&lt;/
                         <span

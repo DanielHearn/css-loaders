@@ -98,4 +98,11 @@ const loaders: Loader[] = [
   moon_loader,
 ]
 
+export const sortedLoaders = loaders.slice().sort((a, b) =>
+  b.date.localeCompare(a.date) || a.name.localeCompare(b.name)
+)
+
+// Shown when the URL doesn't name a loader.
+export const defaultLoader = sortedLoaders[0]
+
 export default loaders

@@ -6,7 +6,7 @@ import {
 } from "react-router-dom";
 
 import { useContainerDimensions } from './../../hooks'
-import loaders from './../../loaders'
+import { sortedLoaders, defaultLoader } from './../../loaders'
 import type {Loader as LoaderType } from './../../loaders'
 
 import Loader from './../loader'
@@ -15,9 +15,6 @@ import GridItem, { GridItemTitle} from './../gridItem'
 
 import './loaderSelection.scss';
 
-const sortedLoaders = loaders.slice().sort((a, b) =>
-  b.date.localeCompare(a.date) || a.name.localeCompare(b.name)
-)
 const newestLoaders = sortedLoaders.slice(0, 3)
 
 type ItemProps = {
@@ -54,7 +51,7 @@ export default function LoaderSelection({showActive = true, initialActiveLoader 
   const rootRef = useRef(null)
   const { width } = useContainerDimensions(rootRef)
   const columns = width < 600 ? 1 : width < 800 ? 2 : 3
-  const [activeLoader, setActiveLoader] = useState(initialActiveLoader || loaders[0].key)
+  const [activeLoader, setActiveLoader] = useState(initialActiveLoader || defaultLoader.key)
 
   useEffect(() => {
     if (!showActive) {
