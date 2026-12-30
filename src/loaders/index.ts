@@ -32,6 +32,7 @@ import retro_tunnel_loader from './individual/retro_tunnel'
 import circular_pixel_dissolve_loader from './individual/circular_pixel_dissolve'
 import bounce_loader from './individual/bounce'
 import merging_loader from './individual/merging'
+import moon_loader from './individual/moon'
 
 // Formatting for css loader objects
 /* {
@@ -94,6 +95,7 @@ const loaders: Loader[] = [
   circular_pixel_dissolve_loader,
   bounce_loader,
   merging_loader,
+  moon_loader,
 ]
 
 export default loaders
