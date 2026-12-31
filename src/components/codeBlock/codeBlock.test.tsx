@@ -36,16 +36,20 @@ test('CodeBlock shows new code without reporting it as typing', () => {
   expect(onChange).not.toHaveBeenCalled();
 });
 
-test('CodeBlock hides reset when unmodified', () => {
-  const onReset = jest.fn();
-  render(<CodeBlock language={'css'} code={'a{}'} onReset={onReset}/>);
-  expect(screen.queryByTitle('Reset to the original code')).toBeNull();
+test('CodeBlock disables resets when unmodified', () => {
+  render(<CodeBlock language={'css'} code={'a{}'} onResetTab={jest.fn()} onResetLoader={jest.fn()}/>);
+  expect(screen.getByRole('button', { name: 'Reset tab' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Reset loader' })).toBeDisabled();
 });
 
-test('CodeBlock reset and error', () => {
-  const onReset = jest.fn();
-  render(<CodeBlock language={'scss'} code={'a{}'} onReset={onReset} modified error={'Undefined variable.'}/>);
-  fireEvent.click(screen.getByTitle('Reset to the original code'));
-  expect(onReset).toHaveBeenCalledTimes(1);
+test('CodeBlock resets the tab and the whole loader separately', () => {
+  const onResetTab = jest.fn();
+  const onResetLoader = jest.fn();
+  render(<CodeBlock language={'scss'} code={'a{}'} onResetTab={onResetTab} tabModified onResetLoader={onResetLoader} modified error={'Undefined variable.'}/>);
+  fireEvent.click(screen.getByRole('button', { name: 'Reset tab' }));
+  expect(onResetTab).toHaveBeenCalledTimes(1);
+  expect(onResetLoader).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByRole('button', { name: 'Reset loader' }));
+  expect(onResetLoader).toHaveBeenCalledTimes(1);
   expect(screen.getByRole('alert')).toHaveTextContent('Undefined variable.');
 });

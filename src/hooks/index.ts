@@ -138,5 +138,15 @@ export function useLoaderDrafts() {
     })
   }, [])
 
-  return { getDraft, edit, reset }
+  // Restores one language to its original code. A stylesheet's preview is recompiled from it.
+  const resetTab = useCallback((loader: Loader, language: CodeLanguage) => {
+    setDrafts((prev) => {
+      const current = prev[loader.key]
+      if (!current) return prev
+      return { ...prev, [loader.key]: { ...current, errors: { ...current.errors, [language]: undefined } } }
+    })
+    edit(loader, language, loader.code[language])
+  }, [edit])
+
+  return { getDraft, edit, reset, resetTab }
 }

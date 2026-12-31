@@ -5000,6 +5000,24 @@ exports[`components\\codeBlock\\codeBlock.stories.tsx WithContent 1`] = `
           />
         </svg>
       </button>
+      <button
+        class="button primary"
+        disabled=""
+        title="Reset SCSS to the original code"
+      >
+        Reset tab
+      </button>
+      <div
+        class="code_actions_end"
+      >
+        <button
+          class="button primary"
+          disabled=""
+          title="Reset the whole loader to its original code"
+        >
+          Reset loader
+        </button>
+      </div>
     </div>
     <div
       class="code_content"
@@ -15832,6 +15850,24 @@ body {
                   />
                 </svg>
               </button>
+              <button
+                class="button primary"
+                disabled=""
+                title="Reset HTML to the original code"
+              >
+                Reset tab
+              </button>
+              <div
+                class="code_actions_end"
+              >
+                <button
+                  class="button primary"
+                  disabled=""
+                  title="Reset the whole loader to its original code"
+                >
+                  Reset loader
+                </button>
+              </div>
             </div>
             <div
               class="code_content"

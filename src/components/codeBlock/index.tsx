@@ -43,7 +43,11 @@ type Props = {
   language: CodeLanguage,
   code: string,
   onChange?: (code: string) => void,
-  onReset?: () => void,
+  // Restores only this language's code.
+  onResetTab?: () => void,
+  tabModified?: boolean,
+  // Restores every language of the loader.
+  onResetLoader?: () => void,
   modified?: boolean,
   error?: string,
 }
@@ -52,7 +56,9 @@ export default function CodeContainer({
   language,
   code,
   onChange,
-  onReset,
+  onResetTab,
+  tabModified = false,
+  onResetLoader,
   modified = false,
   error,
 } : Props) {
@@ -112,9 +118,10 @@ export default function CodeContainer({
           }}>
         <Button type="primary" title={`Copy ${label}`}><FaRegClipboard/></Button>
       </CopyToClipboard>
-      {modified && onReset && (
-        <Button type="primary" title="Reset to the original code" onClick={onReset}>Reset</Button>
-      )}
+      <Button type="primary" title={`Reset ${label} to the original code`} onClick={onResetTab} disabled={!tabModified || !onResetTab}>Reset tab</Button>
+      <div className="code_actions_end">
+        <Button type="primary" title="Reset the whole loader to its original code" onClick={onResetLoader} disabled={!modified || !onResetLoader}>Reset loader</Button>
+      </div>
     </div>
     <div className="code_content">
       <div className="code_block" ref={editorRef}></div>

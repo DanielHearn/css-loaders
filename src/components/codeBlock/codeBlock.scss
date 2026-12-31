@@ -17,15 +17,28 @@
     padding: 0.5em;
     background: $off-white;
     font-weight: 600;
+    // Darker than the brand green so the white label passes contrast (about 4.8:1 at rest, 6.8:1 on hover).
     button {
       display: flex;
       padding: 0.7em;
-      background: $action;
+      background: #2a7f72;
       margin-right: 0.5em;
       height: 42px;
       align-items: center;
       &:hover {
-        background: $action-dark;
+        background: #1f655b;
+      }
+      &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        background: #2a7f72;
+      }
+    }
+    .code_actions_end {
+      display: flex;
+      margin-left: auto;
+      button {
+        margin-right: 0;
       }
     }
   }

@@ -65,7 +65,7 @@ test('Reset restores the original code and clears the preview changes', async ()
   await waitFor(() => expect(previewDocument(container)).toContain('Changed'), previewTimeout);
 
   act(() => {
-    fireEvent.click(screen.getByTitle('Reset to the original code'));
+    fireEvent.click(screen.getByRole('button', { name: 'Reset tab' }));
   });
   await waitFor(() => expect(previewDocument(container)).not.toContain('Changed'), previewTimeout);
 }, 30000);
@@ -77,7 +77,7 @@ test('the code editor stays up to date on small screens', () => {
   });
 
   typeInto(container, 'Changed');
-  expect(screen.getByTitle('Reset to the original code')).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Reset tab' })).toBeEnabled();
 
   const select = screen.getByRole('combobox') as HTMLSelectElement;
   act(() => {

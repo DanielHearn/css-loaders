@@ -131,7 +131,9 @@
       gap: 0.6rem;
     }
     .nav_changelog_button {
-      padding: 0.4rem 0.55rem;
+      min-height: 32px;
+      padding: 0.3rem 0.5rem;
+      font-size: 0.75rem;
     }
     .nav_changelog {
       right: 1rem;

@@ -16,16 +16,18 @@
       display: flex;
       flex: 1;
       flex-direction: column;
-      height: 4.2em;
+      height: 3.6em;
+      padding: 0.2em 0;
       font-family: $font-family;
-      font-size: $size-s;
+      font-size: $size-xs;
       font-weight: $weight-semi-bold;
       background: $darkest;
       color: $white;
       cursor: pointer;
       text-align: center;
       align-items: center;
-      justify-content: space-evenly;
+      justify-content: center;
+      gap: 0.1em;
       transition:
         background-color $transition-time ease-in-out,
         color $transition-time ease-in-out;
@@ -48,12 +50,12 @@
       .mobile_nav_tab_icon {
         display: flex;
         svg {
-          font-size: 1.6em;
+          font-size: 1.5em;
         }
       }
       .mobile_nav_tab_name {
-        font-size: 0.8rem;
-        line-height: $size-xs;
+        font-size: 0.75rem;
+        line-height: 1.1;
         font-weight: $weight-regular;
         margin: 0;
       }

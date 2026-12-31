@@ -82,7 +82,9 @@ export default function Loaders({
           language={language}
           code={draft.code[language]}
           onChange={(code) => drafts.edit(storedLoader, language, code)}
-          onReset={() => drafts.reset(storedLoader)}
+          onResetTab={() => drafts.resetTab(storedLoader, language)}
+          tabModified={draft.code[language] !== storedLoader.code[language]}
+          onResetLoader={() => drafts.reset(storedLoader)}
           modified={draft.modified}
           error={draft.errors[language]}
         />
