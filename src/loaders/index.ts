@@ -33,6 +33,7 @@ import circular_pixel_dissolve_loader from './individual/circular_pixel_dissolve
 import bounce_loader from './individual/bounce'
 import merging_loader from './individual/merging'
 import moon_loader from './individual/moon'
+import book_loader from './individual/book'
 
 // Formatting for css loader objects
 /* {
@@ -96,6 +97,7 @@ const loaders: Loader[] = [
   bounce_loader,
   merging_loader,
   moon_loader,
+  book_loader,
 ]
 
 export const sortedLoaders = loaders.slice().sort((a, b) =>
