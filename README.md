@@ -17,7 +17,7 @@ In the project directory, you can run:
 
 Runs the app in the development mode.<br />
 
-### `yarn test`
+### `yarn test:unit`
 
 Launches the test runner in the interactive watch mode.<br />
 
