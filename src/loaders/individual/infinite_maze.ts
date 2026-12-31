@@ -1,5 +1,5 @@
 const infiniteMazeLoader = {
-  name: 'Infinite Maze',
+  name: 'Maze',
   date: '2026-12-02',
   key: 'infinite_maze',
   color: '#4787ae',
@@ -8,12 +8,12 @@ const infiniteMazeLoader = {
   <svg class="infiniteMazeLoader__svg" viewBox="0 0 100 100" aria-hidden="true">
     <path
       class="infiniteMazeLoader__track"
-      d="M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86"
+      d="M 22 8 H 92 M 8 22 H 36 M 50 22 H 78 M 8 36 H 22 M 22 64 H 78 M 22 78 H 50 M 64 78 H 78 M 8 92 H 78 M 8 8 V 92 M 22 50 V 64 M 36 22 V 64 M 50 8 V 50 M 50 78 V 92 M 64 36 V 64 M 78 22 V 50 M 78 64 V 78 M 92 8 V 92"
     />
     <path
       class="infiniteMazeLoader__trace"
       pathLength="100"
-      d="M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86"
+      d="M 15 8 L 15 15 L 29 15 L 43 15 L 43 29 L 43 43 L 43 57 L 57 57 L 57 43 L 57 29 L 71 29 L 71 43 L 71 57 L 85 57 L 85 71 L 85 85 L 85 92"
     />
   </svg>
 </div>`,
@@ -30,7 +30,7 @@ const infiniteMazeLoader = {
   fill: none;
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-width: 4;
+  stroke-width: 3;
 }
 .infiniteMazeLoader__track {
   stroke: rgba(255, 255, 255, 0.25);
@@ -74,7 +74,7 @@ $infiniteMazeLoaderTiming: 3.2s;
     fill: none;
     stroke-linecap: round;
     stroke-linejoin: round;
-    stroke-width: 4;
+    stroke-width: 3;
   }
 
   &__track {
@@ -121,7 +121,7 @@ $infiniteMazeLoaderTiming: 3.2s
     fill: none
     stroke-linecap: round
     stroke-linejoin: round
-    stroke-width: 4
+    stroke-width: 3
   &__track
     stroke: rgba(255, 255, 255, 0.25)
   &__trace
@@ -157,7 +157,7 @@ $infiniteMazeLoaderTiming: 3.2s
     fill: none;
     stroke-linecap: round;
     stroke-linejoin: round;
-    stroke-width: 4;
+    stroke-width: 3;
   }
   &__track {
     stroke: rgba(255, 255, 255, 0.25);

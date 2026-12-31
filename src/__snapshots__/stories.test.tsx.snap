@@ -128,9 +128,9 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
             <li>
               <a
                 data-discover="true"
-                href="#/infinite_maze"
+                href="#/liquid"
               >
-                Infinite Maze
+                Liquid
               </a>
               <time
                 datetime="2026-12-02"
@@ -141,9 +141,9 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
             <li>
               <a
                 data-discover="true"
-                href="#/liquid"
+                href="#/infinite_maze"
               >
-                Liquid
+                Maze
               </a>
               <time
                 datetime="2026-12-02"
@@ -1674,110 +1674,6 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
                               >
                                 <a
                                   data-discover="true"
-                                  href="#/infinite_maze"
-                                  style="margin: 0px;"
-                                >
-                                  <div
-                                    class="loader_container"
-                                    style="background: rgb(71, 135, 174); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
-                                  >
-                                    <div
-                                      class="loader"
-                                    >
-                                      <style>
-                                        .infiniteMazeLoader {
-  width: 5.5em;
-  height: 5.5em;
-}
-.infiniteMazeLoader__svg {
-  width: 100%;
-  height: 100%;
-}
-.infiniteMazeLoader__track,
-.infiniteMazeLoader__trace {
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 4;
-}
-.infiniteMazeLoader__track {
-  stroke: rgba(255, 255, 255, 0.25);
-}
-.infiniteMazeLoader__trace {
-  stroke: white;
-  stroke-dasharray: 12 88;
-  stroke-dashoffset: 100;
-  animation: infiniteMazeLoaderTrace 3.2s linear infinite;
-}
-@keyframes infiniteMazeLoaderTrace {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .infiniteMazeLoader,
-  .infiniteMazeLoader * {
-    animation: none !important;
-    transition: none !important;
-  }
-  .infiniteMazeLoader__trace {
-    stroke-dasharray: none;
-    stroke-dashoffset: 0;
-  }
-}
-                                      </style>
-                                      <div>
-                                        <div
-                                          aria-label="Loading"
-                                          class="infiniteMazeLoader"
-                                          role="status"
-                                        >
-                                          
-  
-                                          <svg
-                                            aria-hidden="true"
-                                            class="infiniteMazeLoader__svg"
-                                            viewBox="0 0 100 100"
-                                          >
-                                            
-    
-                                            <path
-                                              class="infiniteMazeLoader__track"
-                                              d="M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86"
-                                            />
-                                            
-    
-                                            <path
-                                              class="infiniteMazeLoader__trace"
-                                              d="M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86"
-                                              pathLength="100"
-                                            />
-                                            
-  
-                                          </svg>
-                                          
-
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div
-                                    class="grid_item_title"
-                                  >
-                                    <p
-                                      class="text bold"
-                                      style="margin: 0px;"
-                                    >
-                                      Infinite Maze
-                                    </p>
-                                  </div>
-                                </a>
-                              </div>
-                              <div
-                                class="grid_item "
-                              >
-                                <a
-                                  data-discover="true"
                                   href="#/liquid"
                                   style="margin: 0px;"
                                 >
@@ -1932,6 +1828,110 @@ exports[`components\\app\\app.stories.tsx WithContent 1`] = `
                                       style="margin: 0px;"
                                     >
                                       Liquid
+                                    </p>
+                                  </div>
+                                </a>
+                              </div>
+                              <div
+                                class="grid_item "
+                              >
+                                <a
+                                  data-discover="true"
+                                  href="#/infinite_maze"
+                                  style="margin: 0px;"
+                                >
+                                  <div
+                                    class="loader_container"
+                                    style="background: rgb(71, 135, 174); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+                                  >
+                                    <div
+                                      class="loader"
+                                    >
+                                      <style>
+                                        .infiniteMazeLoader {
+  width: 5.5em;
+  height: 5.5em;
+}
+.infiniteMazeLoader__svg {
+  width: 100%;
+  height: 100%;
+}
+.infiniteMazeLoader__track,
+.infiniteMazeLoader__trace {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+.infiniteMazeLoader__track {
+  stroke: rgba(255, 255, 255, 0.25);
+}
+.infiniteMazeLoader__trace {
+  stroke: white;
+  stroke-dasharray: 12 88;
+  stroke-dashoffset: 100;
+  animation: infiniteMazeLoaderTrace 3.2s linear infinite;
+}
+@keyframes infiniteMazeLoaderTrace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .infiniteMazeLoader,
+  .infiniteMazeLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .infiniteMazeLoader__trace {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+}
+                                      </style>
+                                      <div>
+                                        <div
+                                          aria-label="Loading"
+                                          class="infiniteMazeLoader"
+                                          role="status"
+                                        >
+                                          
+  
+                                          <svg
+                                            aria-hidden="true"
+                                            class="infiniteMazeLoader__svg"
+                                            viewBox="0 0 100 100"
+                                          >
+                                            
+    
+                                            <path
+                                              class="infiniteMazeLoader__track"
+                                              d="M 22 8 H 92 M 8 22 H 36 M 50 22 H 78 M 8 36 H 22 M 22 64 H 78 M 22 78 H 50 M 64 78 H 78 M 8 92 H 78 M 8 8 V 92 M 22 50 V 64 M 36 22 V 64 M 50 8 V 50 M 50 78 V 92 M 64 36 V 64 M 78 22 V 50 M 78 64 V 78 M 92 8 V 92"
+                                            />
+                                            
+    
+                                            <path
+                                              class="infiniteMazeLoader__trace"
+                                              d="M 15 8 L 15 15 L 29 15 L 43 15 L 43 29 L 43 43 L 43 57 L 57 57 L 57 43 L 57 29 L 71 29 L 71 43 L 71 57 L 85 57 L 85 71 L 85 85 L 85 92"
+                                              pathLength="100"
+                                            />
+                                            
+  
+                                          </svg>
+                                          
+
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div
+                                    class="grid_item_title"
+                                  >
+                                    <p
+                                      class="text bold"
+                                      style="margin: 0px;"
+                                    >
+                                      Maze
                                     </p>
                                   </div>
                                 </a>
@@ -7331,110 +7331,6 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
           >
             <a
               data-discover="true"
-              href="/infinite_maze"
-              style="margin: 0px;"
-            >
-              <div
-                class="loader_container"
-                style="background: rgb(71, 135, 174); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
-              >
-                <div
-                  class="loader"
-                >
-                  <style>
-                    .infiniteMazeLoader {
-  width: 5.5em;
-  height: 5.5em;
-}
-.infiniteMazeLoader__svg {
-  width: 100%;
-  height: 100%;
-}
-.infiniteMazeLoader__track,
-.infiniteMazeLoader__trace {
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 4;
-}
-.infiniteMazeLoader__track {
-  stroke: rgba(255, 255, 255, 0.25);
-}
-.infiniteMazeLoader__trace {
-  stroke: white;
-  stroke-dasharray: 12 88;
-  stroke-dashoffset: 100;
-  animation: infiniteMazeLoaderTrace 3.2s linear infinite;
-}
-@keyframes infiniteMazeLoaderTrace {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .infiniteMazeLoader,
-  .infiniteMazeLoader * {
-    animation: none !important;
-    transition: none !important;
-  }
-  .infiniteMazeLoader__trace {
-    stroke-dasharray: none;
-    stroke-dashoffset: 0;
-  }
-}
-                  </style>
-                  <div>
-                    <div
-                      aria-label="Loading"
-                      class="infiniteMazeLoader"
-                      role="status"
-                    >
-                      
-  
-                      <svg
-                        aria-hidden="true"
-                        class="infiniteMazeLoader__svg"
-                        viewBox="0 0 100 100"
-                      >
-                        
-    
-                        <path
-                          class="infiniteMazeLoader__track"
-                          d="M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86"
-                        />
-                        
-    
-                        <path
-                          class="infiniteMazeLoader__trace"
-                          d="M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86"
-                          pathLength="100"
-                        />
-                        
-  
-                      </svg>
-                      
-
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="grid_item_title"
-              >
-                <p
-                  class="text bold"
-                  style="margin: 0px;"
-                >
-                  Infinite Maze
-                </p>
-              </div>
-            </a>
-          </div>
-          <div
-            class="grid_item "
-          >
-            <a
-              data-discover="true"
               href="/liquid"
               style="margin: 0px;"
             >
@@ -7589,6 +7485,110 @@ exports[`components\\loaderSelection\\loaderSelection.stories.tsx Element 1`] = 
                   style="margin: 0px;"
                 >
                   Liquid
+                </p>
+              </div>
+            </a>
+          </div>
+          <div
+            class="grid_item "
+          >
+            <a
+              data-discover="true"
+              href="/infinite_maze"
+              style="margin: 0px;"
+            >
+              <div
+                class="loader_container"
+                style="background: rgb(71, 135, 174); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+              >
+                <div
+                  class="loader"
+                >
+                  <style>
+                    .infiniteMazeLoader {
+  width: 5.5em;
+  height: 5.5em;
+}
+.infiniteMazeLoader__svg {
+  width: 100%;
+  height: 100%;
+}
+.infiniteMazeLoader__track,
+.infiniteMazeLoader__trace {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+.infiniteMazeLoader__track {
+  stroke: rgba(255, 255, 255, 0.25);
+}
+.infiniteMazeLoader__trace {
+  stroke: white;
+  stroke-dasharray: 12 88;
+  stroke-dashoffset: 100;
+  animation: infiniteMazeLoaderTrace 3.2s linear infinite;
+}
+@keyframes infiniteMazeLoaderTrace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .infiniteMazeLoader,
+  .infiniteMazeLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .infiniteMazeLoader__trace {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+}
+                  </style>
+                  <div>
+                    <div
+                      aria-label="Loading"
+                      class="infiniteMazeLoader"
+                      role="status"
+                    >
+                      
+  
+                      <svg
+                        aria-hidden="true"
+                        class="infiniteMazeLoader__svg"
+                        viewBox="0 0 100 100"
+                      >
+                        
+    
+                        <path
+                          class="infiniteMazeLoader__track"
+                          d="M 22 8 H 92 M 8 22 H 36 M 50 22 H 78 M 8 36 H 22 M 22 64 H 78 M 22 78 H 50 M 64 78 H 78 M 8 92 H 78 M 8 8 V 92 M 22 50 V 64 M 36 22 V 64 M 50 8 V 50 M 50 78 V 92 M 64 36 V 64 M 78 22 V 50 M 78 64 V 78 M 92 8 V 92"
+                        />
+                        
+    
+                        <path
+                          class="infiniteMazeLoader__trace"
+                          d="M 15 8 L 15 15 L 29 15 L 43 15 L 43 29 L 43 43 L 43 57 L 57 57 L 57 43 L 57 29 L 71 29 L 71 43 L 71 57 L 85 57 L 85 71 L 85 85 L 85 92"
+                          pathLength="100"
+                        />
+                        
+  
+                      </svg>
+                      
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="grid_item_title"
+              >
+                <p
+                  class="text bold"
+                  style="margin: 0px;"
+                >
+                  Maze
                 </p>
               </div>
             </a>
@@ -10710,9 +10710,9 @@ exports[`components\\nav\\nav.stories.tsx WithContent 1`] = `
           <li>
             <a
               data-discover="true"
-              href="/infinite_maze"
+              href="/liquid"
             >
-              Infinite Maze
+              Liquid
             </a>
             <time
               datetime="2026-12-02"
@@ -10723,9 +10723,9 @@ exports[`components\\nav\\nav.stories.tsx WithContent 1`] = `
           <li>
             <a
               data-discover="true"
-              href="/liquid"
+              href="/infinite_maze"
             >
-              Liquid
+              Maze
             </a>
             <time
               datetime="2026-12-02"
@@ -12678,110 +12678,6 @@ body {
                     >
                       <a
                         data-discover="true"
-                        href="/infinite_maze"
-                        style="margin: 0px;"
-                      >
-                        <div
-                          class="loader_container"
-                          style="background: rgb(71, 135, 174); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
-                        >
-                          <div
-                            class="loader"
-                          >
-                            <style>
-                              .infiniteMazeLoader {
-  width: 5.5em;
-  height: 5.5em;
-}
-.infiniteMazeLoader__svg {
-  width: 100%;
-  height: 100%;
-}
-.infiniteMazeLoader__track,
-.infiniteMazeLoader__trace {
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 4;
-}
-.infiniteMazeLoader__track {
-  stroke: rgba(255, 255, 255, 0.25);
-}
-.infiniteMazeLoader__trace {
-  stroke: white;
-  stroke-dasharray: 12 88;
-  stroke-dashoffset: 100;
-  animation: infiniteMazeLoaderTrace 3.2s linear infinite;
-}
-@keyframes infiniteMazeLoaderTrace {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .infiniteMazeLoader,
-  .infiniteMazeLoader * {
-    animation: none !important;
-    transition: none !important;
-  }
-  .infiniteMazeLoader__trace {
-    stroke-dasharray: none;
-    stroke-dashoffset: 0;
-  }
-}
-                            </style>
-                            <div>
-                              <div
-                                aria-label="Loading"
-                                class="infiniteMazeLoader"
-                                role="status"
-                              >
-                                
-  
-                                <svg
-                                  aria-hidden="true"
-                                  class="infiniteMazeLoader__svg"
-                                  viewBox="0 0 100 100"
-                                >
-                                  
-    
-                                  <path
-                                    class="infiniteMazeLoader__track"
-                                    d="M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86"
-                                  />
-                                  
-    
-                                  <path
-                                    class="infiniteMazeLoader__trace"
-                                    d="M 14 14 H 32 V 32 H 14 V 50 H 32 V 68 H 50 V 50 H 68 V 32 H 86 V 68 H 68 V 86 H 86"
-                                    pathLength="100"
-                                  />
-                                  
-  
-                                </svg>
-                                
-
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          class="grid_item_title"
-                        >
-                          <p
-                            class="text bold"
-                            style="margin: 0px;"
-                          >
-                            Infinite Maze
-                          </p>
-                        </div>
-                      </a>
-                    </div>
-                    <div
-                      class="grid_item "
-                    >
-                      <a
-                        data-discover="true"
                         href="/liquid"
                         style="margin: 0px;"
                       >
@@ -12936,6 +12832,110 @@ body {
                             style="margin: 0px;"
                           >
                             Liquid
+                          </p>
+                        </div>
+                      </a>
+                    </div>
+                    <div
+                      class="grid_item "
+                    >
+                      <a
+                        data-discover="true"
+                        href="/infinite_maze"
+                        style="margin: 0px;"
+                      >
+                        <div
+                          class="loader_container"
+                          style="background: rgb(71, 135, 174); display: flex; align-items: center; justify-content: center; height: 10em; flex: 1;"
+                        >
+                          <div
+                            class="loader"
+                          >
+                            <style>
+                              .infiniteMazeLoader {
+  width: 5.5em;
+  height: 5.5em;
+}
+.infiniteMazeLoader__svg {
+  width: 100%;
+  height: 100%;
+}
+.infiniteMazeLoader__track,
+.infiniteMazeLoader__trace {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+.infiniteMazeLoader__track {
+  stroke: rgba(255, 255, 255, 0.25);
+}
+.infiniteMazeLoader__trace {
+  stroke: white;
+  stroke-dasharray: 12 88;
+  stroke-dashoffset: 100;
+  animation: infiniteMazeLoaderTrace 3.2s linear infinite;
+}
+@keyframes infiniteMazeLoaderTrace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .infiniteMazeLoader,
+  .infiniteMazeLoader * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .infiniteMazeLoader__trace {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+  }
+}
+                            </style>
+                            <div>
+                              <div
+                                aria-label="Loading"
+                                class="infiniteMazeLoader"
+                                role="status"
+                              >
+                                
+  
+                                <svg
+                                  aria-hidden="true"
+                                  class="infiniteMazeLoader__svg"
+                                  viewBox="0 0 100 100"
+                                >
+                                  
+    
+                                  <path
+                                    class="infiniteMazeLoader__track"
+                                    d="M 22 8 H 92 M 8 22 H 36 M 50 22 H 78 M 8 36 H 22 M 22 64 H 78 M 22 78 H 50 M 64 78 H 78 M 8 92 H 78 M 8 8 V 92 M 22 50 V 64 M 36 22 V 64 M 50 8 V 50 M 50 78 V 92 M 64 36 V 64 M 78 22 V 50 M 78 64 V 78 M 92 8 V 92"
+                                  />
+                                  
+    
+                                  <path
+                                    class="infiniteMazeLoader__trace"
+                                    d="M 15 8 L 15 15 L 29 15 L 43 15 L 43 29 L 43 43 L 43 57 L 57 57 L 57 43 L 57 29 L 71 29 L 71 43 L 71 57 L 85 57 L 85 71 L 85 85 L 85 92"
+                                    pathLength="100"
+                                  />
+                                  
+  
+                                </svg>
+                                
+
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="grid_item_title"
+                        >
+                          <p
+                            class="text bold"
+                            style="margin: 0px;"
+                          >
+                            Maze
                           </p>
                         </div>
                       </a>
