@@ -35,6 +35,7 @@ import merging_loader from './individual/merging'
 import moon_loader from './individual/moon'
 import book_loader from './individual/book'
 import metronome_loader from './individual/metronome'
+import eyes_loader from './individual/eyes'
 
 // Formatting for css loader objects
 /* {
@@ -100,6 +101,7 @@ const loaders: Loader[] = [
   moon_loader,
   book_loader,
   metronome_loader,
+  eyes_loader,
 ]
 
 export const sortedLoaders = loaders.slice().sort((a, b) =>
